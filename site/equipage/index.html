@@ -41,24 +41,30 @@ body {
 }
 .wrap { max-width: none; width: 100%; margin: 0; display: flex; flex-direction: column; gap: 18px; }
 
-/* tête */
-.top { display: flex; gap: 6px; align-items: stretch; min-height: 84px; }
+/* tête : un seul cadre, le coude couvre les trois lignes (barre, titre + série, démonstration) */
+.top {
+  --coude: clamp(92px, 20vw, 170px);
+  display: grid; grid-template-columns: var(--coude) minmax(0, 1fr) 34px; gap: 6px 6px;
+  grid-template-rows: 22px auto auto;
+}
 .elbow {
-  flex: 0 0 clamp(92px, 20vw, 170px); background: var(--c1); color: var(--ink);
+  grid-row: 1 / span 3; background: var(--c1); color: var(--ink);
   border-radius: 48px 0 0 0; padding: 14px 14px 10px; display: flex; align-items: flex-end;
   font: 700 .9rem/1.1 var(--display); letter-spacing: .12em; text-transform: uppercase;
 }
-.bar { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
-.bar .line { height: 22px; background: var(--c2); }
-.bar h1 {
+.top .line { grid-column: 2; background: var(--c2); }
+.cap { grid-column: 3; background: var(--c3); border-radius: 0 999px 999px 0; }
+.titre {
+  grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center;
+  justify-content: space-between; padding: 6px 0;
+}
+.titre h1 {
   margin: 0; font: 700 clamp(1.7rem, 5.5vw, 2.8rem)/1 var(--display); letter-spacing: .06em;
   text-transform: uppercase; color: var(--c1); text-wrap: balance;
 }
-.cap { flex: 0 0 34px; background: var(--c3); border-radius: 0 999px 999px 0; }
 
 /* sélecteur */
 .switch { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-.switch .lead { flex: 0 0 clamp(92px, 20vw, 170px); height: 34px; background: var(--c4); border-radius: 0 0 0 48px; }
 .switch button {
   appearance: none; border: 0; cursor: pointer; font: 700 1rem/1 var(--display); letter-spacing: .14em;
   text-transform: uppercase; padding: 0 22px; height: 44px; min-width: 44px; color: var(--ink);
@@ -140,16 +146,16 @@ body {
 
 
 @media (max-width: 480px) {
-  .top { min-height: 72px; }
-  .elbow { border-radius: 32px 0 0 0; font-size: .75rem; padding: 10px; }
+  .top { --coude: 84px; }
+  .elbow { border-radius: 32px 0 0 0; font-size: .68rem; letter-spacing: .06em; padding: 10px 8px; }
   .switch .ship { margin-left: 0; flex-basis: 100%; }
-  .switch .lead { display: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .name, .station { transition: color .25s, background-color .25s; }
 }
 /* bandeau « démonstration » : toujours en tête, donc visible sans défilement */
 .demo-label {
+  grid-column: 2 / -1;
   display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 0; padding: 8px 14px;
   background: var(--panel); border-left: 6px solid var(--c3); border-radius: 0 14px 14px 0;
   font: 500 .95rem/1.3 var(--mono); color: var(--fg);
@@ -225,24 +231,24 @@ noscript p { padding: 12px 16px; background: var(--panel); border-radius: 12px; 
 <body>
 <div class="wrap">
   <p class="retour"><a href="/">← Retour à l'accueil</a></p>
-  <p class="demo-label" id="demoLabel">
-    <span class="lamp on" aria-hidden="true"></span>
-    <span class="txt">Démonstration animée, pas un affichage en direct</span>
-    <button id="pause" type="button" aria-pressed="false">Pause</button>
-  </p>
-
   <header class="top">
     <div class="elbow" id="elbow">Pont</div>
-    <div class="bar"><div class="line"></div><h1 id="title">Équipage</h1></div>
+    <div class="line"></div>
     <div class="cap"></div>
+    <div class="titre">
+      <h1 id="title">Équipage</h1>
+      <div class="switch" role="group" aria-label="Choix de la série">
+        <button id="b-voy" type="button" aria-pressed="true">Voyager</button>
+        <button id="b-tng" type="button" aria-pressed="false">Next Generation</button>
+        <span class="ship" id="ship"></span>
+      </div>
+    </div>
+    <p class="demo-label" id="demoLabel">
+      <span class="lamp on" aria-hidden="true"></span>
+      <span class="txt">Démonstration animée, pas un affichage en direct</span>
+      <button id="pause" type="button" aria-pressed="false">Pause</button>
+    </p>
   </header>
-
-  <div class="switch" role="group" aria-label="Choix de la série">
-    <div class="lead"></div>
-    <button id="b-voy" type="button" aria-pressed="true">Voyager</button>
-    <button id="b-tng" type="button" aria-pressed="false">Next Generation</button>
-    <span class="ship" id="ship"></span>
-  </div>
 
   <section class="intro">
     <p>Chaque poste de bord est un rôle dans la méthode de travail. Un <em>skill</em> est un savoir-faire appliqué à chaque tâche concernée, un <em>agent</em> est un spécialiste lancé pour une mission précise, un <em>audit</em> est un contrôle qui produit un rapport relu par l'amiral. Choisissez un officier pour voir ce que fait son poste.</p>
