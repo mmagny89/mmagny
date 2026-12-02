@@ -11,6 +11,7 @@ const CONTENEURS = {
     'featured', 'perso-pub', 'perso-wip', 'ia-projects', 'loisirs'],
   'projets.html': ['pgrid'],
   'competences.html': ['c-tech', 'c-ia', 'c-trans'],
+  'equipage.html': ['grid', 'legend', 'script'],
 };
 
 // Seuls les fichiers du site se chargent : ni tarteaucitron, ni Matomo, ni polices.
@@ -42,7 +43,9 @@ function remplacer(html, id, contenu) {
       pretendToBeVisual: true,
       virtualConsole: (() => { const v = new VirtualConsole(); if (process.env.DEBUG_PRERENDU) v.sendTo(console); return v; })(),
       beforeParse(w) {
-        w.matchMedia = w.matchMedia || (() => ({ matches: false, addEventListener() {}, removeEventListener() {} }));
+        // equipage.html : mouvement réduit simulé, pour que le pré-rendu ne fige pas l'étape animée de la démonstration.
+        const reduit = page === 'equipage.html';
+        w.matchMedia = w.matchMedia || (() => ({ matches: reduit, addEventListener() {}, removeEventListener() {} }));
       },
     });
     await new Promise((r) => dom.window.addEventListener('load', r));
