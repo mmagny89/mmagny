@@ -291,30 +291,42 @@
       <div class="split">
         <div class="term">
           <div class="tb"><b></b><b></b><b></b><span>.claude/ , mon outillage</span></div>
-<pre><span class="ta">agents/</span>
+<pre><span class="ta">agents/</span> 8
   symfony-docker
   drupal-docker
   wordpress-docker
+  react-frontend-docker
   stack-env-config
-<span class="ta">rules/</span>
+  executant-fiche
+  testeur-intrusion
+  auditeur-site
+<span class="ta">rules/</span> 9
   stack-manifeste.md
+  stack-environnements.md
+  stack-reseau.md
   tests.md
-  securite-audit.md
-<span class="ta">skills/</span>
+  audits.md
+  …
+<span class="ta">skills/</span> 29
   symfony-coding-standards
-  drupal-coding-standards
   web-security-checklist
   web-accessibility-a11y
+  seo-geo-standards
+  …
+<span class="ta">scripts/</span>
+  audit-seo.sh, audit-rgaa.sh
+  setup-symfony.sh, deployer.sh
   …</pre>
         </div>
-        <div style="display:grid;gap:20px;align-content:start">
+        <div style="display:grid;gap:20px;grid-template-rows:auto 1fr">
           <div class="rule ia"><span class="label">Mes propres agents et skills Claude Code</span>
             <ul>
               <li><svg class="ic" data-i="box"></svg><span>Des agents qui génèrent le socle Docker, les environnements et les contrôles qualité d’un projet Symfony, Drupal ou WordPress</span></li>
               <li><svg class="ic" data-i="book"></svg><span>Des règles d’infrastructure et des skills de standards de code que j’écris et que je maintiens</span></li>
               <li><svg class="ic" data-i="repeat"></svg><span>2 générations successives donnent la même arborescence, les mêmes noms, les mêmes ports</span></li>
               <li><svg class="ic" data-i="users"></svg><span>Mes conventions s’appliquent de la même façon sur chaque projet, y compris ceux que je ne démarre pas moi-même</span></li>
-            </ul></div>
+            </ul>
+            <a class="btn sm" href="/equipage/" style="margin-top:14px">Découvrir mon équipage <svg class="ic" data-i="arrow" aria-hidden="true"></svg></a></div>
           <div class="rule"><span class="label">Ce que je ne délègue pas</span>
             <ul>
               <li><svg class="ic" data-i="chat"></svg><span>Comprendre le métier de quelqu’un</span></li>
