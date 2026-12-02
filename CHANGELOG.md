@@ -9,7 +9,17 @@ refonte visible par le visiteur, et non comme un changement d'API.
 
 ## [Non publié]
 
+### Ajouté
+
+- Page `/equipage/` : l'équipage de mes agents et skills Claude Code, en
+  démonstration animée (importée de ma bibliothèque par
+  `outils/importer-equipage.sh`, non indexée), avec un lien de retour à
+  l'accueil et un bouton depuis la section « L'IA dans ma pratique ».
+
 ### Modifié
+
+- Accueil : le bloc `.claude/ , mon outillage` reprend l'inventaire réel
+  (8 agents, 9 règles, 29 skills, scripts) et s'aligne sur la colonne voisine.
 
 - Statut : disponible dès maintenant (site, `llms.txt`, données structurées,
   CV PDF) ; le poste chez Net.Com est daté « 2017 à 2026 ».
