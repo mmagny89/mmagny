@@ -5,8 +5,8 @@
 #
 # La page est générée dans la bibliothèque partagée (claude/subagent, script
 # generer-equipage-pages.sh) : elle y reste la source, on ne la modifie pas ici.
-# Cet import ne fait qu'ajouter le lien « Retour à l'accueil » (absent de la page
-# d'origine, qui s'ouvre aussi seule). La page est déjà autonome (aucune ressource
+# Cet import ajoute le lien « Retour à l'accueil » (absent de la page d'origine,
+# qui s'ouvre aussi seule) et les balises description, canonical et partage social. La page est déjà autonome (aucune ressource
 # externe) et porte « noindex » : elle n'entre ni dans le sitemap ni dans l'index.
 set -eu
 
@@ -33,8 +33,20 @@ awk '
     css = 1
   }
   { print }
+  /^<meta name="robots"/ && !meta {
+    print "<meta name=\"description\" content=\"Les skills, agents et audits de mon quotidien de développeuse : l&#39;équipage de mon espace de travail Claude Code.\">"
+    print "<link rel=\"canonical\" href=\"https://mmagny.fr/equipage/\">"
+    print "<meta property=\"og:type\" content=\"website\">"
+    print "<meta property=\"og:locale\" content=\"fr_FR\">"
+    print "<meta property=\"og:url\" content=\"https://mmagny.fr/equipage/\">"
+    print "<meta property=\"og:title\" content=\"L&#39;équipage : skills, agents et audits\">"
+    print "<meta property=\"og:description\" content=\"Les skills, agents et audits de mon quotidien de développeuse : l&#39;équipage de mon espace de travail Claude Code.\">"
+    print "<meta property=\"og:image\" content=\"https://mmagny.fr/assets/img/og-image.png\">"
+    print "<meta name=\"twitter:card\" content=\"summary_large_image\">"
+    meta = 1
+  }
   /^<div class="wrap">$/ && !lien {
-    print "  <p class=\"retour\"><a href=\"/\">← Retour à l'"'"'accueil</a></p>"
+    print "  <nav class=\"retour\" aria-label=\"Retour au site\"><a href=\"/\">← Retour à l'"'"'accueil</a></nav>"
     lien = 1
   }
 ' "$source" > "$tmp"
