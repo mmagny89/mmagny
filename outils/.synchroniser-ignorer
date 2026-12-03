@@ -1,0 +1,4 @@
+# Variantes statiques propres au projet (voir CLAUDE.md), jamais écrasées
+deployer.sh
+ci-local.sh
+renseigner-secrets.sh
