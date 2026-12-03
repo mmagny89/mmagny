@@ -4,13 +4,13 @@ const nbP=PROJECTS.length;
 /* ───── Fiche projet (panneau + fenêtre) ───── */
 function fiche(p){
   const d=DOM[p.domain]||[],fm=(p.format||[]).map(f=>FMT[f]).filter(Boolean);
-  return `<header><div class="tags"><span class="chip php">${svg(TECH[p.tech][1])}${TECH[p.tech][0]}</span>${d[0]?`<span class="chip">${svg(d[1])}${d[0]}</span>`:''}${fm.map(f=>`<span class="chip">${f}</span>`).join('')}</div>
+  return `<header><ul class="tags"><li class="chip php">${svg(TECH[p.tech][1])}${TECH[p.tech][0]}</li>${d[0]?`<li class="chip">${svg(d[1])}${d[0]}</li>`:''}${fm.map(f=>`<li class="chip">${f}</li>`).join('')}</ul>
    <h2 style="font-size:clamp(1.5rem,3vw,2rem)">${p.title}</h2>${p.subtitle?`<p class="note">${p.subtitle.replace(/ • /g,' / ')}</p>`:''}</header>
-  <div class="sec"><span class="label">${svg('map')}Contexte</span><p class="body">${tx(p.context)}</p></div>
-  <div class="sec"><span class="label">${svg('users')}Mon rôle</span><p><b>${p.role}</b></p>${p.contribution?`<p class="body">${tx(p.contribution)}</p>`:''}</div>
-  <div class="sec"><span class="label">${svg('gears')}Actions et livrables</span><ul class="act">${p.actions.map(a=>`<li><span class="tile sm">${fa(a.icon)}</span><span>${tx(a.text)}</span></li>`).join('')}</ul></div>
-  <div class="sec"><span class="label">${svg('terminal')}Stack et outils</span><div class="tags">${p.stack.map(s=>`<span class="chip">${s}</span>`).join('')}</div></div>
-  <div class="sec"><span class="label">${svg('rocket')}Résultat</span><p class="result">${tx(p.highlight)}</p></div>`;
+  <div class="sec"><h3 class="label">${svg('map')}Contexte</h3><p class="body">${tx(p.context)}</p></div>
+  <div class="sec"><h3 class="label">${svg('users')}Mon rôle</h3><p><b>${p.role}</b></p>${p.contribution?`<p class="body">${tx(p.contribution)}</p>`:''}</div>
+  <div class="sec"><h3 class="label">${svg('gears')}Actions et livrables</h3><ul class="act">${p.actions.map(a=>`<li><span class="tile sm">${fa(a.icon)}</span><span>${tx(a.text)}</span></li>`).join('')}</ul></div>
+  <div class="sec"><h3 class="label">${svg('terminal')}Stack et outils</h3><ul class="tags">${p.stack.map(s=>`<li class="chip">${s}</li>`).join('')}</ul></div>
+  <div class="sec"><h3 class="label">${svg('rocket')}Résultat</h3><p class="result">${tx(p.highlight)}</p></div>`;
 }
 const modal=$('#modal');
 let navIds=[],navI=0;
