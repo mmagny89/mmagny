@@ -34,11 +34,11 @@ body{background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--f-body);paddin
 a{color:inherit}
 :focus-visible{outline:2px solid var(--php);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1120px;margin:0 auto}
-h1,h2,h3,h4{font-family:var(--f-display);line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1,h2,h3,h4,h5{font-family:var(--f-display);line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.02em}
 h1{font-size:clamp(2.4rem,6.4vw,4.4rem);font-weight:800}
 h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:700}
 h3{font-size:1.1rem;font-weight:700;letter-spacing:-.01em}
-h4{font-size:1rem;font-weight:700}
+h4,h5{font-size:1rem;font-weight:700}
 p{margin:0}
 .mono{font-family:var(--f-mono)}
 .label{font:500 .72rem/1.2 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:inline-flex;align-items:center;gap:8px}

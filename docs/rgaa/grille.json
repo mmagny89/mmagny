@@ -85,9 +85,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 2 <img> du bandeau tarteaucitron (alt=\"tarteaucitron.io\", alt=\"Cookies (fenêtre modale)\"), 0 <img> dans le contenu du site, tous deux avec alt non vide ; 2 <svg> (logo et bouton de thème), tous aria-hidden=\"true\" ; 0 canvas, object, embed, area, input[type=image], [role=img].",
+    "remarque": "Images du bandeau : composants tiers, alt présent ; pertinence relève du 1.3.",
     "source": "ia"
    }
   },
@@ -123,9 +123,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 2 <svg>, tous aria-hidden=\"true\", sans title, desc, aria-label ni role ; le logo est dans un lien dont le texte « Mylène Magny » est visible, l'icône du bouton de thème est doublée par aria-label=\"Changer de thème\" sur le <button>. 0 image de décoration en <img>.",
+    "remarque": "Qualification « décoration » faite sur le contexte (texte ou nom accessible voisin).",
     "source": "ia"
    }
   },
@@ -162,8 +162,8 @@
    },
    "plan": {
     "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 2 <img> du bandeau tarteaucitron (alt=\"tarteaucitron.io\", alt=\"Cookies (fenêtre modale)\"), 0 <img> dans le contenu du site. Aucune image informative dans le contenu du site.",
+    "remarque": "Pertinence de l'alt des deux images du bandeau tiers (logo « tarteaucitron.io » dont l'alt diffère peut-être du texte affiché, icône cookies) : jugement humain.",
     "source": "ia"
    }
   },
@@ -199,8 +199,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 0 formulaire, 0 input, 0 canvas, 0 object, 0 embed, 0 area : aucun CAPTCHA ni image-test.",
     "remarque": "",
     "source": "ia"
    }
@@ -237,8 +237,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 0 formulaire, 0 input : aucun CAPTCHA.",
     "remarque": "",
     "source": "ia"
    }
@@ -275,8 +275,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. Aucune image informative du site nécessitant une description détaillée (0 <img> hors bandeau tiers, 0 figure, 0 longdesc).",
     "remarque": "",
     "source": "ia"
    }
@@ -313,8 +313,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 0 description détaillée (0 longdesc, 0 figure, 0 aria-describedby sur image) ; critère lié au 1.6, non applicable.",
     "remarque": "",
     "source": "ia"
    }
@@ -351,8 +351,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. Aucune image-texte dans le contenu du site (0 <img> hors bandeau, 0 canvas, 0 object, 0 embed, aucun fond image : 0 élément avec background-image hors bandeau). Le texte du logo est un <text> SVG, non une image bitmap.",
     "remarque": "",
     "source": "ia"
    }
@@ -389,8 +389,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 0 <figure>, 0 <figcaption>, aucune légende d'image.",
     "remarque": "",
     "source": "ia"
    }
@@ -427,8 +427,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 0 <iframe>, 0 <frame> (querySelectorAll).",
     "remarque": "",
     "source": "ia"
    }
@@ -465,8 +465,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 0 <iframe>, 0 <frame> (voir 2.1).",
     "remarque": "",
     "source": "ia"
    }
@@ -503,9 +503,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. Informations possiblement portées par la couleur : liens du plan dans <main> (text-decoration-line: underline, couleur #16181D = couleur du texte), liens du pied de page soulignés (4 sur 4, mesure sur styles calculés), lien de page courante en pied (aria-current=\"page\") sans distinction par la couleur seule ; liens de navigation de l'en-tête non soulignés mais regroupés dans <nav aria-label=\"Navigation\">, aria-current non utilisé. Aucun état, erreur, graphique ni légende par la couleur.",
+    "remarque": "Identification des liens du bloc de navigation relève du 10.6, pas du 3.1.",
     "source": "ia"
    }
   },
@@ -541,47 +541,47 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Ratios calculés sur styles calculés (couleur du texte avec opacité, fond composé sur la chaîne d'ancêtres, seuils 4,5:1 ou 3:1 si ≥24 px ou ≥18,66 px gras), 31 textes visibles hors bandeau, thèmes clair et sombre : 0 échec, 0 fond image ou dégradé ; minimum 6,31:1 (clair), 7,26:1 (sombre). Logo SVG exclu (logo). Bandeau tarteaucitron non mesuré sur cette page (composant identique aux autres pages, déjà mesuré).",
+    "remarque": "Les 31 textes incluent l'en-tête (fond rgba 0,9 sur fond de page).",
     "source": "ia"
    }
   },
   "3.3": {
    "accueil": {
-    "statut": "NC",
-    "preuve": "Indicateur de focus .focus-visible (outline 2px var(--php) = #4F5BA6) sur les zones sombres du thème clair : #4F5BA6 contre #12141A = 2,96:1, sous 3:1, sur button#snipnext (.term), les liens de la zone .contact (page Projets, contact@mmagny.fr, CV en PDF, LinkedIn). Mesuré en parcourant 46 éléments à la touche Tab (Playwright, pw/comp.cjs). Thème sombre : anneau #9AA6F2, conforme ; mais bordure du bouton a.btn « CV en PDF » à 2,96:1 du fond .contact.",
-    "remarque": "Correctif : anneau clair (par exemple var(--term-fg)) dans .term et .contact. Cas limite (2,96 pour 3,00) mais sous le seuil.",
+    "statut": "C",
+    "preuve": "Parcours à la touche Tab (46 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 7,69:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré. Zones sombres .term et .contact : règle .term :focus-visible,.contact :focus-visible{outline-color:var(--term-fg)} (site.css:275) ; button#snipnext : l'anneau (5 px autour du bouton) reste dans .term{overflow:hidden} (marge de 1 px en haut, aucun rognage). Bordures de composants en zone sombre (fond #12141A) : .contact a.btn « LinkedIn » rgb(255,255,255) 18,41:1, « CV en PDF » rgb(214,217,224) 13,03:1, .term .tb button rgb(214,217,224) 13,03:1 (thème sombre : 19,67 / 13,92 / 13,92:1) ; les deux défauts relevés (anneau 2,96:1 et bordure 2,96:1) sont corrigés.",
+    "remarque": "Seuls les défauts relevés à la première évaluation et les anneaux de focus ont été re-mesurés ; le reste des composants reste sur le constat antérieur.",
     "source": "ia"
    },
    "projets": {
     "statut": "C",
-    "preuve": "Parcours à la touche Tab de 57 éléments focalisables en thème clair et en thème sombre : anneau de focus 2px solide, ratio contre le fond adjacent au moins 3:1 pour tous (0 échec) ; contours des composants à bordure (bouton thème var(--ctl), champs et boutons de filtre, bouton de fermeture et boutons de la modale) au moins 3:1 contre le fond ; états survol : bordure var(--php) (5,7:1). Mesures Playwright sur styles calculés (pw/comp.cjs, pw/misc.cjs).",
-    "remarque": "Hypothèse : boutons du bandeau tarteaucitron (fond #FFD700 sur blanc, 1,43:1) considérés comme identifiés par leur libellé (noir sur jaune supérieur à 14:1) et non par la couleur de fond ; leur focus (3px pointillé #3D86D8) est à 3,75:1. Pas de composant tiers autre. À confirmer à la relecture.",
+    "preuve": "Parcours à la touche Tab (57 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 8,26:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré. Contours des composants à bordure : constats antérieurs inchangés (aucune modification des styles concernés hormis les zones sombres de l'accueil).",
+    "remarque": "Boutons du bandeau tarteaucitron : hypothèse antérieure inchangée (identifiés par le libellé).",
     "source": "ia"
    },
    "competences": {
     "statut": "C",
-    "preuve": "Parcours à la touche Tab de 48 éléments focalisables en thème clair et en thème sombre : anneau de focus 2px solide, ratio contre le fond adjacent au moins 3:1 pour tous (0 échec) ; contours des composants à bordure (bouton thème var(--ctl), champs et boutons de filtre) au moins 3:1 contre le fond ; états survol : bordure var(--php) (5,7:1). Mesures Playwright sur styles calculés (pw/comp.cjs, pw/misc.cjs).",
-    "remarque": "Hypothèse : boutons du bandeau tarteaucitron (fond #FFD700 sur blanc, 1,43:1) considérés comme identifiés par leur libellé (noir sur jaune supérieur à 14:1) et non par la couleur de fond ; leur focus (3px pointillé #3D86D8) est à 3,75:1. Pas de composant tiers autre. À confirmer à la relecture.",
+    "preuve": "Parcours à la touche Tab (48 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 7,69:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré. Contours des composants à bordure : constats antérieurs inchangés (aucune modification des styles concernés hormis les zones sombres de l'accueil).",
+    "remarque": "Boutons du bandeau tarteaucitron : hypothèse antérieure inchangée (identifiés par le libellé).",
     "source": "ia"
    },
    "mentions": {
     "statut": "C",
-    "preuve": "Parcours à la touche Tab de 20 éléments focalisables en thème clair et en thème sombre : anneau de focus 2px solide, ratio contre le fond adjacent au moins 3:1 pour tous (0 échec) ; contours des composants à bordure (bouton thème var(--ctl), champs et boutons de filtre) au moins 3:1 contre le fond ; états survol : bordure var(--php) (5,7:1). Mesures Playwright sur styles calculés (pw/comp.cjs, pw/misc.cjs).",
-    "remarque": "Hypothèse : boutons du bandeau tarteaucitron (fond #FFD700 sur blanc, 1,43:1) considérés comme identifiés par leur libellé (noir sur jaune supérieur à 14:1), leur focus (3px pointillé #3D86D8) est à 3,75:1. À confirmer à la relecture.",
+    "preuve": "Parcours à la touche Tab (20 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 8,26:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré. Contours des composants à bordure : constats antérieurs inchangés (aucune modification des styles concernés hormis les zones sombres de l'accueil).",
+    "remarque": "Boutons du bandeau tarteaucitron : hypothèse antérieure inchangée (identifiés par le libellé).",
     "source": "ia"
    },
    "accessibilite": {
     "statut": "C",
-    "preuve": "Parcours à la touche Tab de 16 éléments focalisables en thème clair et en thème sombre : anneau de focus 2px solide, ratio contre le fond adjacent au moins 3:1 pour tous (0 échec) ; contours des composants à bordure (bouton thème var(--ctl), champs et boutons de filtre) au moins 3:1 contre le fond ; états survol : bordure var(--php) (5,7:1). Mesures Playwright sur styles calculés (pw/comp.cjs, pw/misc.cjs).",
-    "remarque": "Hypothèse : boutons du bandeau tarteaucitron (fond #FFD700 sur blanc, 1,43:1) considérés comme identifiés par leur libellé (noir sur jaune supérieur à 14:1), leur focus (3px pointillé #3D86D8) est à 3,75:1. À confirmer à la relecture.",
+    "preuve": "Parcours à la touche Tab (16 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 8,26:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré. Contours des composants à bordure : constats antérieurs inchangés (aucune modification des styles concernés hormis les zones sombres de l'accueil).",
+    "remarque": "Boutons du bandeau tarteaucitron : hypothèse antérieure inchangée (identifiés par le libellé).",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. Composants d'interface : anneau de focus 2px solid #4F5BA6 (clair) contre fond #F5F5F1 environ 6:1 ; #9AA6F2 (sombre) contre #0E1015 environ 8:1, parcours de 24 éléments à la touche Tab sur chaque thème, aucun sur zone sombre (pas de .term ni .contact sur cette page) ; bouton de thème : bordure 1px #7A7F8A sur #F5F5F1 environ 3,5:1 (clair), #6B7385 sur #0E1015 environ 4:1 (sombre), icône #16181D / #ECEDF1 ; liens textuels sans bordure ni fond porteurs de sens.",
+    "remarque": "Rapports calculés à partir des valeurs relevées, formule WCAG.",
     "source": "ia"
    }
   },
@@ -617,8 +617,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -655,8 +655,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -693,8 +693,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -731,8 +731,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -769,8 +769,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -807,8 +807,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -845,8 +845,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -883,8 +883,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -921,8 +921,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -959,8 +959,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -997,8 +997,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -1035,8 +1035,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -1073,8 +1073,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau ; scripts : icons.js, theme.js, tarteaucitron (aucun média).",
     "remarque": "",
     "source": "ia"
    }
@@ -1111,8 +1111,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau (document.querySelectorAll('table').length = 0).",
     "remarque": "",
     "source": "ia"
    }
@@ -1149,8 +1149,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau (document.querySelectorAll('table').length = 0).",
     "remarque": "",
     "source": "ia"
    }
@@ -1187,8 +1187,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau (document.querySelectorAll('table').length = 0).",
     "remarque": "",
     "source": "ia"
    }
@@ -1225,8 +1225,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau (document.querySelectorAll('table').length = 0).",
     "remarque": "",
     "source": "ia"
    }
@@ -1263,8 +1263,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau (document.querySelectorAll('table').length = 0).",
     "remarque": "",
     "source": "ia"
    }
@@ -1301,8 +1301,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau (document.querySelectorAll('table').length = 0).",
     "remarque": "",
     "source": "ia"
    }
@@ -1339,8 +1339,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau (document.querySelectorAll('table').length = 0).",
     "remarque": "",
     "source": "ia"
    }
@@ -1377,8 +1377,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright sur /plan-du-site.html (DOM rendu après 2,5 s) : table:0 video:0 audio:0 object:0 embed:0 iframe:0 canvas:0 ; aucun média ni tableau (document.querySelectorAll('table').length = 0).",
     "remarque": "",
     "source": "ia"
    }
@@ -1416,8 +1416,8 @@
    },
    "plan": {
     "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "preuve": "29 liens relevés dans le DOM rendu : les 24 liens du site ont un intitulé explicite (Accueil, Compétences, Projets, Mentions légales, Accessibilité, Plan du site, contact@mmagny.fr…) ; le logo (svg aria-hidden) a le texte « Mylène Magny ».",
+    "remarque": "Liens du bandeau tarteaucitron (tiers) : « En savoir plus » et « Voir le site officiel » répétés, intitulé précisé seulement par l'attribut title ; pertinence à juger par un humain.",
     "source": "ia"
    }
   },
@@ -1453,8 +1453,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "29 liens relevés dans le DOM rendu, aucun sans intitulé : 28 ont un texte visible ; le lien de crédit tarteaucitron (texte vide) porte title=\"tarteaucitron (nouvelle fenêtre)\".",
     "remarque": "",
     "source": "ia"
    }
@@ -1492,8 +1492,8 @@
    },
    "plan": {
     "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "preuve": "Composants contrôlés par script : bouton de thème (button natif, aria-label « Changer de thème »), bandeau et panneau tarteaucitron (composant tiers, 52 button au total, 2 role=dialog). Noms et rôles natifs relevés au DOM. Playwright 1.65.1 (Chromium, Docker) sur http://host.docker.internal:8089/plan-du-site.html, DOM rendu après chargement de tarteaucitron.",
+    "remarque": "7.1.1 et 7.1.2 demandent un test avec un lecteur d'écran, non reproduit ici ; le bouton de thème n'expose pas son état (pas d'aria-pressed). À trancher par un humain avec VoiceOver ou NVDA.",
     "source": "ia"
    }
   },
@@ -1529,47 +1529,47 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "0 balise noscript dans le source et le DOM rendu (grep + querySelectorAll), 0 object/embed/canvas ; aucun script de la page ne porte d'alternative. Playwright 1.65.1 (Chromium, Docker) sur http://host.docker.internal:8089/plan-du-site.html, DOM rendu après chargement de tarteaucitron.",
     "remarque": "",
     "source": "ia"
    }
   },
   "7.3": {
    "accueil": {
-    "statut": "NC",
-    "preuve": "Navigateur, apres showModal() puis clic sur « Suivant » du <dialog> (focus mis sur #pnav [data-step=1] avant le clic) : document.activeElement = BODY#top et le bouton n'est plus dans le DOM (nx.isConnected = false). Cause : fiche.js showProject() reecrit $('#pnav').innerHTML a chaque pas, ce qui detruit le bouton focalise.",
-    "remarque": "Le focus d'un controle active est perdu : l'utilisateur clavier doit retabuler depuis le debut du document. Lecture de 7.3.2 a confirmer par un humain (7.3.1 : tous les gestionnaires sont sur des elements natifs, Echap et bouton Fermer fonctionnent).",
+    "statut": "C",
+    "preuve": "[7.3.1] Gestionnaires : click sur boutons/liens natifs ([data-open], #pnav [data-step], #mx), keydown ArrowLeft/ArrowRight sur le <dialog> (touches de navigation) ; aucun div/span cliquable, #snipnext (button) et bouton de thème. [7.3.2] Fiche ouverte (Chromium) : Entrée sur « Suivant » => document.activeElement = BUTTON data-step=1 dans le dialog, compteur « 2 / 7 » ; clic sur « Suivant » => même bouton, « 3 / 7 » ; Entrée sur « Précédent » => BUTTON data-step=-1 ; flèche droite => focus conservé dans le dialog ; Échap => focus rendu à BUTTON[data-open=polytechnique], dialog fermé. #snipnext après Entrée : connecté, focus conservé ; bouton de thème : focus conservé.",
+    "remarque": "Correction constatée dans fiche.js (showProject() restaure le focus sur data-step).",
     "source": "ia"
    },
    "projets": {
-    "statut": "NC",
-    "preuve": "Navigateur, apres showModal() puis clic sur « Suivant » du <dialog> (focus mis sur #pnav [data-step=1] avant le clic) : document.activeElement = BODY#top et le bouton n'est plus dans le DOM (nx.isConnected = false). Cause : fiche.js showProject() reecrit $('#pnav').innerHTML a chaque pas, ce qui detruit le bouton focalise.",
-    "remarque": "Le focus d'un controle active est perdu : l'utilisateur clavier doit retabuler depuis le debut du document. Lecture de 7.3.2 a confirmer par un humain (7.3.1 : tous les gestionnaires sont sur des elements natifs, Echap et bouton Fermer fonctionnent).",
+    "statut": "C",
+    "preuve": "[7.3.1] Gestionnaires : click sur boutons/liens natifs ([data-open], #pnav [data-step], #mx), keydown ArrowLeft/ArrowRight sur le <dialog> (touches de navigation) ; aucun div/span cliquable, boutons de filtre (button), champ #q et bouton de thème. [7.3.2] Fiche ouverte (Chromium) : Entrée sur « Suivant » => document.activeElement = BUTTON data-step=1 dans le dialog, compteur « 2 / 27 » ; clic sur « Suivant » => même bouton, « 3 / 27 » ; Entrée sur « Précédent » => BUTTON data-step=-1 ; flèche droite => focus conservé dans le dialog ; Échap => focus rendu à BUTTON[data-open=polytechnique], dialog fermé. Bouton de filtre « Drupal » après Entrée : focus conservé (isConnected = true).",
+    "remarque": "Correction constatée dans fiche.js (showProject() restaure le focus sur data-step).",
     "source": "ia"
    },
    "competences": {
     "statut": "C",
-    "preuve": "Gestionnaires d'evenement de la page : bouton de theme (button natif) et composant tarteaucitron (49 button natifs, 0 div/span avec onclick ou role=button, 0 element cursor:pointer non natif). 7.3.2 : aucun blur()/outline:none dans site/assets/js (grep) ; focus conserve apres clic sur un bouton du site.",
-    "remarque": "Composant tarteaucitron controle au DOM seulement, pas par un parcours clavier complet.",
+    "preuve": "[7.3.1] Gestionnaires de la page : click du bouton de thème (theme.js, button natif) ; competences.js ne pose aucun gestionnaire ; pas de fiche.js ni de dialog sur cette page. [7.3.2] aucun blur()/outline:none dans site/assets/js (grep) ; focus conservé après activation du bouton de thème (mesuré sur accueil, même theme.js).",
+    "remarque": "Composant tarteaucitron contrôlé seulement au DOM et sur le parcours clavier de plan/projets.",
     "source": "ia"
    },
    "mentions": {
     "statut": "C",
-    "preuve": "Gestionnaires d'evenement de la page : bouton de theme (button natif) et composant tarteaucitron (49 button natifs, 0 div/span avec onclick ou role=button, 0 element cursor:pointer non natif). 7.3.2 : aucun blur()/outline:none dans site/assets/js (grep) ; focus conserve apres clic sur un bouton du site.",
-    "remarque": "Composant tarteaucitron controle au DOM seulement, pas par un parcours clavier complet.",
+    "preuve": "[7.3.1] Gestionnaires de la page : click du bouton de thème (theme.js, button natif) ; pas de fiche.js ni de dialog sur cette page. [7.3.2] aucun blur()/outline:none dans site/assets/js (grep) ; focus conservé après activation du bouton de thème (mesuré sur accueil, même theme.js).",
+    "remarque": "Composant tarteaucitron contrôlé seulement au DOM et sur le parcours clavier de plan/projets.",
     "source": "ia"
    },
    "accessibilite": {
     "statut": "C",
-    "preuve": "Gestionnaires d'evenement de la page : bouton de theme (button natif) et composant tarteaucitron (49 button natifs, 0 div/span avec onclick ou role=button, 0 element cursor:pointer non natif). 7.3.2 : aucun blur()/outline:none dans site/assets/js (grep) ; focus conserve apres clic sur un bouton du site.",
-    "remarque": "Composant tarteaucitron controle au DOM seulement, pas par un parcours clavier complet.",
+    "preuve": "[7.3.1] Gestionnaires de la page : click du bouton de thème (theme.js, button natif) ; pas de fiche.js ni de dialog sur cette page. [7.3.2] aucun blur()/outline:none dans site/assets/js (grep) ; focus conservé après activation du bouton de thème (mesuré sur accueil, même theme.js).",
+    "remarque": "Composant tarteaucitron contrôlé seulement au DOM et sur le parcours clavier de plan/projets.",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Gestionnaires d'événements : un seul listener du site (click sur le bouton de thème, button natif, theme.js ligne 4), 0 attribut on* inline, 0 propriété onclick/onkeydown. 38 éléments cursor:pointer, tous à l'intérieur de button, a[href] ou label (0 orphelin). Touche Entrée sur le bouton de thème : data-theme passe à « dark », URL inchangée. 0 [draggable=true], aucun geste complexe. Playwright 1.65.1 (Chromium, Docker) sur http://host.docker.internal:8089/plan-du-site.html, DOM rendu après chargement de tarteaucitron.",
+    "remarque": "Composant tarteaucitron contrôlé au DOM, pas par un parcours clavier complet. Le bandeau piège le Tab dans ses 3 boutons tant qu'il est ouvert (comportement de dialogue modal, fermable par Tout refuser).",
     "source": "ia"
    }
   },
@@ -1605,8 +1605,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Aucun script de la page ne change le contexte : theme.js ne fait que basculer data-theme (URL et élément focalisé inchangés après activation) ; 0 formulaire, 0 select, 0 meta refresh, 0 window.open/location dans site/assets/js/theme.js et icons.js (grep). Les 5 liens target sont des liens ordinaires du bandeau tiers, sans script. Playwright 1.65.1 (Chromium, Docker) sur http://host.docker.internal:8089/plan-du-site.html, DOM rendu après chargement de tarteaucitron.",
     "remarque": "",
     "source": "ia"
    }
@@ -1614,38 +1614,38 @@
   "7.5": {
    "accueil": {
     "statut": "NA",
-    "preuve": "Aucun message de statut : querySelectorAll('[role=status],[role=alert],[role=log],[aria-live],[role=progressbar]').length = 0 hors tarteaucitron ; le seul contenu mis a jour par script est l'extrait de code de l'accueil (remplace sur clic du bouton, contenu et non message de statut).",
-    "remarque": "",
+    "preuve": "Aucun message de statut : querySelectorAll('[role=status],[role=alert],[role=log],[aria-live]') hors tarteaucitron = 0 sur la page ; le compteur « n / N » du dialog de fiche et l'extrait du terminal ne sont pas des messages de statut (contenu remplacé à la demande).",
+    "remarque": "Objet absent.",
     "source": "ia"
    },
    "projets": {
-    "statut": "NC",
-    "preuve": "Navigateur apres clic sur un filtre de technologie : #count passe de « 27 projets affiches sur 27 » a « 21 projets affiches sur 27 » ; attributs de #count = class, id seulement ; aucun ancetre aria-live/role=status ; document.querySelectorAll('[role=status],[role=alert],[role=log],[aria-live]').length = 0. Idem #pempty (« Aucun projet pour ce filtre. », attribut hidden retire, sans role).",
-    "remarque": "Message de statut (resultat du filtre/de la recherche) non restitue : ajouter role=status sur #count et #pempty.",
+    "statut": "C",
+    "preuve": "[7.5.1] #count (p.count) porte role=status dès le HTML source ; sa valeur est réécrite par apply() : clic sur le filtre « Drupal » => « 21 projets affichés sur 27 » (focus resté sur le bouton) ; saisie « zzzzqqq » dans #q => « 0 projet affiché sur 27 ». #pempty (« Aucun projet pour ce filtre. ») porte aussi role=status, affiché par retrait de l'attribut hidden. [7.5.2/7.5.3] pas d'erreur ni de progression.",
+    "remarque": "Restitution réelle par un lecteur d'écran non testée (rôle vérifié au DOM) ; #pempty, masqué au départ, peut être annoncé moins sûrement, mais l'information est aussi portée par #count.",
     "source": "ia"
    },
    "competences": {
     "statut": "NA",
-    "preuve": "Aucun message de statut genere par script : pas de formulaire ni de filtre, seul theme.js (bascule) ; zones role=status/alert/log/progressbar = 0 dans le DOM hors tarteaucitron.",
-    "remarque": "",
+    "preuve": "Aucun message de statut : querySelectorAll('[role=status],[role=alert],[role=log],[aria-live]') hors tarteaucitron = 0 sur la page ; pas de formulaire, ni de filtre.",
+    "remarque": "Objet absent.",
     "source": "ia"
    },
    "mentions": {
     "statut": "NA",
-    "preuve": "Aucun message de statut genere par script : pas de formulaire ni de filtre, seul theme.js (bascule) ; zones role=status/alert/log/progressbar = 0 dans le DOM hors tarteaucitron.",
-    "remarque": "",
+    "preuve": "Aucun message de statut : querySelectorAll('[role=status],[role=alert],[role=log],[aria-live]') hors tarteaucitron = 0 sur la page ; pas de formulaire, ni de filtre.",
+    "remarque": "Objet absent.",
     "source": "ia"
    },
    "accessibilite": {
     "statut": "NA",
-    "preuve": "Aucun message de statut genere par script : pas de formulaire ni de filtre, seul theme.js (bascule) ; zones role=status/alert/log/progressbar = 0 dans le DOM hors tarteaucitron.",
-    "remarque": "",
+    "preuve": "Aucun message de statut : querySelectorAll('[role=status],[role=alert],[role=log],[aria-live]') hors tarteaucitron = 0 sur la page ; pas de formulaire, ni de filtre.",
+    "remarque": "Objet absent.",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "0 élément role=status/alert/log ou aria-live dans le DOM rendu ; aucun script du site n'affiche de message de statut (theme.js et icons.js ne créent aucun texte visible). 0 erreur JS (pageerror) au chargement. Playwright 1.65.1 (Chromium, Docker) sur http://host.docker.internal:8089/plan-du-site.html, DOM rendu après chargement de tarteaucitron.",
+    "remarque": "Messages de statut éventuels de tarteaucitron (après enregistrement des préférences) non déclenchés dans ce test.",
     "source": "ia"
    }
   },
@@ -1681,8 +1681,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Source servi (curl) : première ligne <!doctype html> ; DOM rendu : document.doctype.name = html.",
     "remarque": "",
     "source": "ia"
    }
@@ -1719,9 +1719,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NC",
+    "preuve": "DOM rendu enregistré puis passé à html-validate 9 avec .htmlvalidate.json du dépôt : 1 erreur de modèle de contenu « <div> element is not permitted as content under <span> » (element-permitted-content), plus des erreurs de style (no-implicit-button-type sur 2 button). 0 id dupliqué sur 115 id. Le source servi passe sans erreur `npx html-validate@9 site/plan-du-site.html`. Playwright 1.65.1 (Chromium, Docker) sur http://host.docker.internal:8089/plan-du-site.html, DOM rendu après chargement de tarteaucitron.",
+    "remarque": "div.tarteaucitronPartnersList dans span#tarteaucitronDisclaimerAlert, injecté par tarteaucitron (mêmes constat et statut que sur les autres pages). Contenu tiers : exemption à arbitrer par un humain. Contrôle fait avec html-validate, pas avec le validateur W3C Nu.",
     "source": "ia"
    }
   },
@@ -1757,8 +1757,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "<html lang=\"fr\"> présent dans le source servi (curl) et dans le DOM rendu (documentElement.lang = fr).",
     "remarque": "",
     "source": "ia"
    }
@@ -1795,8 +1795,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "lang=\"fr\" : code valide (BCP 47), correspond au contenu rédigé en français.",
     "remarque": "",
     "source": "ia"
    }
@@ -1833,8 +1833,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Une seule balise <title> non vide dans le head : « Plan du site · Mylène Magny ».",
     "remarque": "",
     "source": "ia"
    }
@@ -1871,8 +1871,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Le titre « Plan du site · Mylène Magny » décrit la page (h1 « Plan du site ») et diffère des titres des 5 autres pages.",
     "remarque": "",
     "source": "ia"
    }
@@ -1909,9 +1909,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Texte rendu de la page (plan, pied de page, bandeau tarteaucitron en français) : aucun passage en langue étrangère hors terme technique « back-end » (nom d'usage exclu par la méthode). Seul attribut lang hors <html> : div lang=\"fr\" du bandeau tiers.",
+    "remarque": "Relecture du texte du bandeau faite par lecture du DOM, pas de revue humaine.",
     "source": "ia"
    }
   },
@@ -1947,8 +1947,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Aucun changement de langue dans la page : attributs lang du DOM rendu = HTML:fr et DIV:fr (bandeau tiers), aucun autre.",
     "remarque": "",
     "source": "ia"
    }
@@ -1985,9 +1985,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Source du site : 0 table de mise en page, 0 role=presentation/none, 0 br, 0 b/i/u/font/center/marquee ; seuls <b> et <br> du DOM rendu viennent du bandeau tarteaucitron (<b>Nos partenaires…</b>). Un seul h1, listes ul/li pour le plan. Playwright 1.65.1 (Chromium, Docker) sur http://host.docker.internal:8089/plan-du-site.html, DOM rendu après chargement de tarteaucitron.",
+    "remarque": "Le <b> du bandeau tiers relève de tarteaucitron ; à confirmer par un humain si on l'inclut dans le périmètre.",
     "source": "ia"
    }
   },
@@ -2023,8 +2023,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "0 attribut dir dans le DOM rendu (document et éléments) ; contenu entièrement en français, sens de lecture gauche-droite, aucun passage dans une langue RTL.",
     "remarque": "",
     "source": "ia"
    }
@@ -2032,114 +2032,114 @@
   "9.1": {
    "accueil": {
     "statut": "NC",
-    "preuve": "[9.1.1] Plan de titres du DOM rendu (querySelectorAll('h1,h2,h3,h4,h5,h6,[role=heading]') hors tarteaucitron) : h1 ×1, h2 ×8, h3 ×36, h4 ×21 ; rupture de rattachement constatée dans la section « Parcours ». | [9.1.2] Relecture de tous les titres du DOM rendu : ceux du site sont pertinents ; dans #tarteaucitronRoot, 3 titres de niveau 4 dont un est un paragraphe, et titres doublés (document.querySelectorAll('#tarteaucitronRoot [role=heading]')). | [9.1.3] Recherche des textes courts visuellement titres sans balise de titre (span.label qui introduit une liste ou un bloc) dans le DOM rendu et dans la fiche ouverte (clic sur une carte de projet phare). Captures : la fiche affiche « CONTEXTE », « MON RÔLE »… comme sous-titres.",
-    "remarque": "[9.1.1] Hiérarchie : h3 « Formations et certifications » (h3.sub, index.html:248) suivi des cartes de certification en h3 (Git, Docker, Symfony, index.html:250-252), donc au même niveau que leur titre parent ; les h4 « Consolidation », « Élargissement » et ceux de la frise des études (Baccalauréat STG, Licence, BTS, Licence pro) s'y rattachent sous « Symfony ». Les certifications devraient être h4. | [9.1.2] Panneau tarteaucitron (ouvert via le lien « ouvrir le panneau » ou l'icône cadenas) : <span role=heading aria-level=4> contient une phrase entière (« Ce site utilise des cookies nécessaires à son bon fonctionnement. Ils ne peuvent pas être désactivés. »), et chaque titre h2/h3 existe en double (un <div role=heading> masqué et un <span role=heading> visible, même texte). Contenu tiers (script tarteaucitron injecté dans le DOM) : exemption à arbitrer par un humain. Les titres propres au site sont pertinents. | [9.1.3] Intitulés de section en <span class=\"label\"> (majuscules, petite police) sans balise de titre : « Responsabilités techniques », « Rôle transverse », « Stack et production », « Relation et gestion », « Autres formations », « Ce que je ne délègue pas », « Mes propres agents et skills Claude Code », « Là où je l'intègre dans mes projets » (index.html). Fiche de projet (dialog#modal, fiche.js:9-13) : « Contexte », « Mon rôle », « Actions et livrables », « Stack et outils », « Résultat » également en span.label sous le h2 de la fiche. En plus : `b` « Je cadre », « Il dégrossit », « Je relis », « Les contrôles tranchent » (div.flow) sont des titres d'étapes sans balise de titre.",
+    "preuve": "[9.1.1] Plan de titres du DOM rendu hors tarteaucitron : h1 ×1, h2 ×8, h3 puis h4 sans niveau sauté (0 saut) ; les certifications Git, Docker, Symfony sont désormais h4 sous h3 « Formations et certifications » ; fiche ouverte : h2 puis h3 Contexte, Mon rôle, Actions et livrables, Stack et outils, Résultat. Mais h4 « En cours chez Dyma » (index.html:249) a pour enfants h4 « Consolidation » et « Élargissement » (:251-255), et h4 « Études, du développement web… » (:258) a pour enfants h4 « Baccalauréat STG », « Licence », « BTS Informatique de gestion », « Licence professionnelle » (:260-263) : titres enfants au même niveau que leur titre parent. | [9.1.2] Titres du site pertinents (noms accessibles du type « Mon quotidien Architecture, arbitrages, transmission »). | [9.1.3] Texte de titre sans balise de titre : span.label « Relation et gestion » (index.html:224) introduit une liste alors que son vis-à-vis « Stack et production » est un h4. Autres span.label restants (surtitres au-dessus d'un h2, étiquettes Drupal/WordPress/Certification) : balises d'étiquette, non titres ; div.where role=group « Où et comment » : étiquette visuelle de groupe, à arbitrer.",
+    "remarque": "[9.1.1] Passer les enfants de « En cours chez Dyma » et de « Études… » en h5. [9.1.3] Passer « Relation et gestion » en h4. Les autres faux titres relevés (Responsabilités techniques, Rôle transverse, Stack et production, Autres formations, Je cadre…, Contexte, Mon rôle…) sont corrigés. Le panneau tarteaucitron garde ses défauts propres (voir 9.1 des autres pages).",
     "source": "ia"
    },
    "projets": {
     "statut": "NC",
-    "preuve": "[9.1.1] Plan de titres du DOM rendu : h1 « 27 projets détaillés… », h2 sr-only « Liste des projets », 27 h3 (un par projet) ; dans la fiche ouverte : h2 de la fiche (dialog). | [9.1.2] Relecture de tous les titres du DOM rendu : ceux du site sont pertinents ; dans #tarteaucitronRoot, 3 titres de niveau 4 dont un est un paragraphe, et titres doublés (document.querySelectorAll('#tarteaucitronRoot [role=heading]')). | [9.1.3] Fiche de projet ouverte (clic sur la carte « École Polytechnique », #polytechnique) : sections « Contexte », « Mon rôle », « Actions et livrables », « Stack et outils », « Résultat » = span.label, mises en forme comme sous-titres (capture), non balisées en titres.",
-    "remarque": "[9.1.1] Le panneau tarteaucitron ajoute un h2 visuellement masqué (« Panneau de gestion des cookies ») avant le h1 : voir 9.1.2. | [9.1.2] Panneau tarteaucitron (ouvert via le lien « ouvrir le panneau » ou l'icône cadenas) : <span role=heading aria-level=4> contient une phrase entière (« Ce site utilise des cookies nécessaires à son bon fonctionnement. Ils ne peuvent pas être désactivés. »), et chaque titre h2/h3 existe en double (un <div role=heading> masqué et un <span role=heading> visible, même texte). Contenu tiers (script tarteaucitron injecté dans le DOM) : exemption à arbitrer par un humain. Les titres propres au site sont pertinents. | [9.1.3] fiche.js:9-13. Même défaut dans la fiche ouverte depuis l'accueil.",
+    "preuve": "[9.1.1] Plan de titres du DOM rendu hors tarteaucitron : h1, h2 sr-only « Liste des projets », 27 h3 (un par projet), aucun saut ; fiche ouverte : h2 puis h3 Contexte, Mon rôle, Actions et livrables, Stack et outils, Résultat (corrigé : étaient des span.label). | [9.1.3] span.label restant dans les cartes = nom de technologie sous le h3, non un titre. | [9.1.2] Titres du site pertinents. Panneau tarteaucitron (composant tiers, inchangé) : span role=heading aria-level=4 contenant une phrase entière (« Ce site utilise des cookies nécessaires… ») et chaque titre h2/h3 en double (div masqué + span visible, 24 role=heading au total, mesuré après openPanel()) ; h2 masqué « Panneau de gestion des cookies » placé avant le h1.",
+    "remarque": "Statut maintenu à cause du seul composant tarteaucitron (non corrigé, exemption à arbitrer par un humain) : le contenu propre au site est conforme sur cette page.",
     "source": "ia"
    },
    "competences": {
     "statut": "NC",
-    "preuve": "[9.1.1] Plan de titres du DOM rendu : h1, h2 ×4 (Expertise technique, IA appliquée, Compétences transverses, Outillage), h3 ×16 sous les trois premiers h2 ; aucun niveau sauté. | [9.1.2] Relecture de tous les titres du DOM rendu : ceux du site sont pertinents ; dans #tarteaucitronRoot, 3 titres de niveau 4 dont un est un paragraphe, et titres doublés (document.querySelectorAll('#tarteaucitronRoot [role=heading]')). | [9.1.3] Balayage des textes courts en gras ou grande taille hors titres (getComputedStyle, fontSize ≥ 1,25 × corps ou font-weight ≥ 600 en bloc) dans le DOM rendu : aucun candidat ; le seul span.label est le surtitre au-dessus du h1.",
-    "remarque": "[9.1.1] Le panneau tarteaucitron ajoute un h2 visuellement masqué (« Panneau de gestion des cookies ») avant le h1 : voir 9.1.2. | [9.1.2] Panneau tarteaucitron (ouvert via le lien « ouvrir le panneau » ou l'icône cadenas) : <span role=heading aria-level=4> contient une phrase entière (« Ce site utilise des cookies nécessaires à son bon fonctionnement. Ils ne peuvent pas être désactivés. »), et chaque titre h2/h3 existe en double (un <div role=heading> masqué et un <span role=heading> visible, même texte). Contenu tiers (script tarteaucitron injecté dans le DOM) : exemption à arbitrer par un humain. Les titres propres au site sont pertinents.",
+    "preuve": "[9.1.1] Plan de titres du DOM rendu hors tarteaucitron : h1, h2 ×4, h3 ×16 sous les trois premiers h2, aucun saut. | [9.1.3] Seul span.label = surtitre au-dessus du h1. | [9.1.2] Titres du site pertinents. Panneau tarteaucitron (composant tiers, inchangé) : span role=heading aria-level=4 contenant une phrase entière (« Ce site utilise des cookies nécessaires… ») et chaque titre h2/h3 en double (div masqué + span visible, 24 role=heading au total, mesuré après openPanel()) ; h2 masqué « Panneau de gestion des cookies » placé avant le h1.",
+    "remarque": "Statut maintenu à cause du seul composant tarteaucitron (non corrigé, exemption à arbitrer par un humain) : le contenu propre au site est conforme sur cette page.",
     "source": "ia"
    },
    "mentions": {
     "statut": "NC",
-    "preuve": "[9.1.1] Plan de titres du DOM rendu : h1 puis 5 h2, aucun niveau sauté. | [9.1.2] Relecture de tous les titres du DOM rendu : ceux du site sont pertinents ; dans #tarteaucitronRoot, 3 titres de niveau 4 dont un est un paragraphe, et titres doublés (document.querySelectorAll('#tarteaucitronRoot [role=heading]')). | [9.1.3] Balayage des textes courts en gras ou grande taille hors titres dans le DOM rendu : aucun candidat ; les sections sont des h2 ; le seul span est le surtitre au-dessus du h1.",
-    "remarque": "[9.1.1] Le panneau tarteaucitron ajoute un h2 visuellement masqué (« Panneau de gestion des cookies ») avant le h1 : voir 9.1.2. | [9.1.2] Panneau tarteaucitron (ouvert via le lien « ouvrir le panneau » ou l'icône cadenas) : <span role=heading aria-level=4> contient une phrase entière (« Ce site utilise des cookies nécessaires à son bon fonctionnement. Ils ne peuvent pas être désactivés. »), et chaque titre h2/h3 existe en double (un <div role=heading> masqué et un <span role=heading> visible, même texte). Contenu tiers (script tarteaucitron injecté dans le DOM) : exemption à arbitrer par un humain. Les titres propres au site sont pertinents.",
+    "preuve": "[9.1.1] h1 puis 5 h2, aucun saut. | [9.1.3] Seul span.label = surtitre au-dessus du h1 ; sections en h2. | [9.1.2] Titres du site pertinents. Panneau tarteaucitron (composant tiers, inchangé) : span role=heading aria-level=4 contenant une phrase entière (« Ce site utilise des cookies nécessaires… ») et chaque titre h2/h3 en double (div masqué + span visible, 24 role=heading au total, mesuré après openPanel()) ; h2 masqué « Panneau de gestion des cookies » placé avant le h1.",
+    "remarque": "Statut maintenu à cause du seul composant tarteaucitron (non corrigé, exemption à arbitrer par un humain) : le contenu propre au site est conforme sur cette page.",
     "source": "ia"
    },
    "accessibilite": {
     "statut": "NC",
-    "preuve": "[9.1.1] Plan de titres du DOM rendu : h1 puis 4 h2, aucun niveau sauté. | [9.1.2] Relecture de tous les titres du DOM rendu : ceux du site sont pertinents ; dans #tarteaucitronRoot, 3 titres de niveau 4 dont un est un paragraphe, et titres doublés (document.querySelectorAll('#tarteaucitronRoot [role=heading]')). | [9.1.3] Balayage des textes courts en gras ou grande taille hors titres dans le DOM rendu : aucun candidat ; les sections sont des h2 ; le seul span est le surtitre au-dessus du h1.",
-    "remarque": "[9.1.1] Le panneau tarteaucitron ajoute un h2 visuellement masqué (« Panneau de gestion des cookies ») avant le h1 : voir 9.1.2. | [9.1.2] Panneau tarteaucitron (ouvert via le lien « ouvrir le panneau » ou l'icône cadenas) : <span role=heading aria-level=4> contient une phrase entière (« Ce site utilise des cookies nécessaires à son bon fonctionnement. Ils ne peuvent pas être désactivés. »), et chaque titre h2/h3 existe en double (un <div role=heading> masqué et un <span role=heading> visible, même texte). Contenu tiers (script tarteaucitron injecté dans le DOM) : exemption à arbitrer par un humain. Les titres propres au site sont pertinents.",
+    "preuve": "[9.1.1] h1 puis 4 h2, aucun saut. | [9.1.3] Seul span.label = surtitre au-dessus du h1 ; sections en h2. | [9.1.2] Titres du site pertinents. Panneau tarteaucitron (composant tiers, inchangé) : span role=heading aria-level=4 contenant une phrase entière (« Ce site utilise des cookies nécessaires… ») et chaque titre h2/h3 en double (div masqué + span visible, 24 role=heading au total, mesuré après openPanel()) ; h2 masqué « Panneau de gestion des cookies » placé avant le h1.",
+    "remarque": "Statut maintenu à cause du seul composant tarteaucitron (non corrigé, exemption à arbitrer par un humain) : le contenu propre au site est conforme sur cette page.",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NC",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [9.1.1] Titres hors tarteaucitron : h1 ×1 (« Plan du site »), aucun autre ; hiérarchie correcte pour le site. | [9.1.2] Titre du site pertinent. Dans #tarteaucitronRoot : 24 éléments role=heading, dont un span aria-level=4 qui contient une phrase entière et chaque titre h3 en double (div masqué + span visible) ; un h2 masqué « Panneau de gestion des cookies » précède le h1. | [9.1.3] span.label « Navigation » est un surtitre du h1 ; aucun autre texte court en titre visuel sans balise.",
+    "remarque": "[9.1.1/9.1.2] Panneau de consentement tarteaucitron : h2 masqué avant le h1, titres doublés, phrase balisée en titre de niveau 4. Même défaut que sur les autres pages (contenu tiers, exemption à arbitrer par un humain).",
     "source": "ia"
    }
   },
   "9.2": {
    "accueil": {
-    "statut": "NC",
-    "preuve": "[9.2.1] Source (grep -n '<main\\|</main\\|<footer' site/*.html) : <header class=top> > <nav aria-label=Navigation>, un seul <main id=contenu>, mais <footer> ouvert à l'intérieur de <main> (ex. index.html:387 puis </main> en :388 ; mentions-legales.html:182-183) ; document.querySelectorAll('main footer').length = 1 sur les 5 pages. header, nav, main unique et visible : conformes.",
-    "remarque": "[9.2.1] Le pied de page est dans <main> : il n'expose pas de landmark contentinfo et la zone de contenu principal englobe le pied de page. Sortir <footer> de <main>.",
+    "statut": "C",
+    "preuve": "[9.2.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; header.top > nav[aria-label=Navigation] ; document.querySelectorAll('main').length = 1 (visible, #contenu) ; footer hors de main ; nav utilisé seulement pour le menu ; navigation « Autres projets » dans le <dialog> (nav secondaire de la fiche).",
+    "remarque": "",
     "source": "ia"
    },
    "projets": {
-    "statut": "NC",
-    "preuve": "[9.2.1] Source (grep -n '<main\\|</main\\|<footer' site/*.html) : <header class=top> > <nav aria-label=Navigation>, un seul <main id=contenu>, mais <footer> ouvert à l'intérieur de <main> (ex. index.html:387 puis </main> en :388 ; mentions-legales.html:182-183) ; document.querySelectorAll('main footer').length = 1 sur les 5 pages. header, nav, main unique et visible : conformes.",
-    "remarque": "[9.2.1] Le pied de page est dans <main> : il n'expose pas de landmark contentinfo et la zone de contenu principal englobe le pied de page. Sortir <footer> de <main>.",
+    "statut": "C",
+    "preuve": "[9.2.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; header.top > nav[aria-label=Navigation] ; document.querySelectorAll('main').length = 1 (visible, #contenu) ; footer hors de main ; nav utilisé seulement pour le menu ; navigation « Autres projets » dans le <dialog> (nav secondaire de la fiche).",
+    "remarque": "",
     "source": "ia"
    },
    "competences": {
-    "statut": "NC",
-    "preuve": "[9.2.1] Source (grep -n '<main\\|</main\\|<footer' site/*.html) : <header class=top> > <nav aria-label=Navigation>, un seul <main id=contenu>, mais <footer> ouvert à l'intérieur de <main> (ex. index.html:387 puis </main> en :388 ; mentions-legales.html:182-183) ; document.querySelectorAll('main footer').length = 1 sur les 5 pages. header, nav, main unique et visible : conformes.",
-    "remarque": "[9.2.1] Le pied de page est dans <main> : il n'expose pas de landmark contentinfo et la zone de contenu principal englobe le pied de page. Sortir <footer> de <main>.",
+    "statut": "C",
+    "preuve": "[9.2.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; header.top > nav[aria-label=Navigation] ; document.querySelectorAll('main').length = 1 (visible, #contenu) ; footer hors de main ; nav utilisé seulement pour le menu.",
+    "remarque": "",
     "source": "ia"
    },
    "mentions": {
-    "statut": "NC",
-    "preuve": "[9.2.1] Source (grep -n '<main\\|</main\\|<footer' site/*.html) : <header class=top> > <nav aria-label=Navigation>, un seul <main id=contenu>, mais <footer> ouvert à l'intérieur de <main> (ex. index.html:387 puis </main> en :388 ; mentions-legales.html:182-183) ; document.querySelectorAll('main footer').length = 1 sur les 5 pages. header, nav, main unique et visible : conformes.",
-    "remarque": "[9.2.1] Le pied de page est dans <main> : il n'expose pas de landmark contentinfo et la zone de contenu principal englobe le pied de page. Sortir <footer> de <main>.",
+    "statut": "C",
+    "preuve": "[9.2.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; header.top > nav[aria-label=Navigation] ; document.querySelectorAll('main').length = 1 (visible, #contenu) ; footer hors de main ; nav utilisé seulement pour le menu.",
+    "remarque": "",
     "source": "ia"
    },
    "accessibilite": {
-    "statut": "NC",
-    "preuve": "[9.2.1] Source (grep -n '<main\\|</main\\|<footer' site/*.html) : <header class=top> > <nav aria-label=Navigation>, un seul <main id=contenu>, mais <footer> ouvert à l'intérieur de <main> (ex. index.html:387 puis </main> en :388 ; mentions-legales.html:182-183) ; document.querySelectorAll('main footer').length = 1 sur les 5 pages. header, nav, main unique et visible : conformes.",
-    "remarque": "[9.2.1] Le pied de page est dans <main> : il n'expose pas de landmark contentinfo et la zone de contenu principal englobe le pied de page. Sortir <footer> de <main>.",
+    "statut": "C",
+    "preuve": "[9.2.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; header.top > nav[aria-label=Navigation] ; document.querySelectorAll('main').length = 1 (visible, #contenu) ; footer hors de main ; nav utilisé seulement pour le menu.",
+    "remarque": "",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [9.2.1] Source et DOM : header > nav[aria-label=Navigation] ; 1 seul <main id=contenu> ; <footer> enfant direct de <body> (document.querySelectorAll('main footer').length = 0, footer.parentElement = BODY) ; 1 main.",
     "remarque": "",
     "source": "ia"
    }
   },
   "9.3": {
    "accueil": {
-    "statut": "NC",
-    "preuve": "[9.3.1] Recherche des éléments frères répétés non contenus dans ul/ol (DOM rendu) : `div.tags > span.chip` ×38, `div.stackrow > span.chip` ×37, `div.facts > div` ×3 (chiffres clés), `div.edu` ×4 (« Autres formations »), `div.flow` ×4 (étapes), `div.where-item` ×2. | [9.3.2] La frise des études est correcte (ol.frise > li ×4). Les 4 étapes de `div.flow` (Je cadre, Il dégrossit, Je relis, Les contrôles tranchent) forment une séquence en div, sans <ol>. | [9.3.3] Paires année + description (`div.edu`, `.tl > div > span.yr`) ressemblent à des listes de description ; aucun <dl> dans la page (0).",
-    "remarque": "[9.3.1] Groupes visuels de pastilles/mots-clés ou de liens en div > span.chip sans ul/li : `div.tags` (hero, tags de niveaux), `div.stackrow` (cartes), `div.skill .meta`, `.links`. Sans CSS ils se collent (« PHPDrupal 8+SymfonyWordPress… » dans body.innerText feuilles de style retirées). Autres : `.facts`, `.edu`, `.flow`. Les listes `ul.plain` et `ol.frise` sont, elles, correctes. | [9.3.2] Séquence ordonnée ou simple juxtaposition ? Jugement à arbitrer ; lié à 9.3.1. | [9.3.3] Ces paires sont-elles des listes de description au sens du critère ? Jugement à arbitrer.",
+    "statut": "NE",
+    "preuve": "[9.3.1] DOM rendu : les groupes de pastilles (div.tags, div.stackrow), les chiffres clés (ul.facts), « Autres formations » (ul.edus), les listes de compétences et de projets sont en ul/li ; plus aucun span.chip hors ul. Restent hors liste : div.where > div.where-item ×2 (icône + phrase), div.actions > a.btn (2 boutons côte à côte), rangée de 4 liens du pied de page (footer > a.mono), grilles de cartes dont chaque carte a son titre (div.grid3/grid2 > div.card, div.tl > div ×3). | [9.3.2] Étapes de l'IA : ol.flow > li ×4 ; frise des études : ol.frise > li ×4 : conformes. | [9.3.3] Paires année + description : ul.edus > li (span.yr + div), 0 <dl> ; pas de liste terme/définition à convertir.",
+    "remarque": "Les pastilles, faits, formations et étapes (défauts antérieurs) sont corrigés. Reste à trancher : une rangée de liens de pied de page, deux boutons voisins, deux items « Où et comment » et des grilles de cartes titrées sont-ils des listes visuelles au sens du critère ? Jugement humain.",
     "source": "ia"
    },
    "projets": {
-    "statut": "NC",
-    "preuve": "[9.3.1] Recherche des éléments frères répétés non contenus dans ul/ol (DOM rendu) : `div.stackrow > span.chip` ×81 (27 cartes), `div.grid3#pgrid > article.card` ×27 (liste de projets), `div.filters > button` ×15 (3 groupes). | [9.3.2] Aucune liste ordonnée : querySelectorAll('ol').length = 0 hors tarteaucitron et aucune séquence numérotée ou chronologique dans le texte rendu. | [9.3.3] Aucun <dl> et aucune liste terme/description dans le texte rendu : querySelectorAll('dl').length = 0.",
-    "remarque": "[9.3.1] Groupes visuels de pastilles/mots-clés ou de liens en div > span.chip sans ul/li : `div.tags` (hero, tags de niveaux), `div.stackrow` (cartes), `div.skill .meta`, `.links`. Sans CSS ils se collent (« PHPDrupal 8+SymfonyWordPress… » dans body.innerText feuilles de style retirées). La grille de 27 cartes article et les boutons de filtre (role=group nommés) sont à arbitrer à part.",
+    "statut": "NE",
+    "preuve": "[9.3.1] DOM rendu : ul.stackrow > li.chip dans chaque carte (27 ul), plus de span.chip hors liste. Restent hors liste : div.filters > button (groupes role=group « Technologie » ×4 boutons et « Domaine » ×11), 27 article.card dans div.grid3 (chacune titrée par un h3), rangée de 4 liens du pied de page. | [9.3.2] Aucune liste ordonnée (ol = 0). | [9.3.3] Aucun <dl> et aucune liste terme/description.",
+    "remarque": "Pastilles corrigées. Rangée de boutons de filtre, grille de cartes titrées et liens de pied de page : liste visuelle ou non ? Jugement humain.",
     "source": "ia"
    },
    "competences": {
     "statut": "NC",
-    "preuve": "[9.3.1] Recherche des éléments frères répétés non contenus dans ul/ol (DOM rendu) : `div.meta > span` ×17, `div.links > a` ×21, `div.tags > span.chip` ×10, grilles `article.card.skill` ×16. | [9.3.2] Aucune liste ordonnée : querySelectorAll('ol').length = 0 hors tarteaucitron et aucune séquence numérotée ou chronologique dans le texte rendu. | [9.3.3] Aucun <dl> et aucune liste terme/description dans le texte rendu : querySelectorAll('dl').length = 0.",
-    "remarque": "[9.3.1] Groupes visuels de pastilles/mots-clés ou de liens en div > span.chip sans ul/li : `div.tags` (hero, tags de niveaux), `div.stackrow` (cartes), `div.skill .meta`, `.links`. Sans CSS ils se collent (« PHPDrupal 8+SymfonyWordPress… » dans body.innerText feuilles de style retirées).",
+    "preuve": "[9.3.1] DOM rendu : article.card.skill > ul.meta et ul.links en ul/li (corrigés) ; mais div.tags > span.chip ×11 (rubrique « Outillage », competences.html:188 : Git GitHub / GitLab, Docker, CI/CD, Composer, Drush, Bash, Twig, JavaScript…) reste en div/span, hors ul/li. | [9.3.2] Aucune liste ordonnée. | [9.3.3] Aucun <dl> ni liste terme/description.",
+    "remarque": "[9.3.1] Passer div.tags > span.chip de competences.html:188 en ul.tags > li.chip (la règle CSS :where(ul.tags…) existe déjà). Rangée de 4 liens du pied de page : à trancher, voir mentions.",
     "source": "ia"
    },
    "mentions": {
     "statut": "NE",
-    "preuve": "[9.3.1] DOM rendu : la liste de la page est en <ul><li> (1 ul) ; reste la rangée de 3 liens du pied de page (`footer > a.mono` adjacents, sans ul). | [9.3.2] Aucune liste ordonnée : querySelectorAll('ol').length = 0 hors tarteaucitron et aucune séquence numérotée ou chronologique dans le texte rendu. | [9.3.3] Aucun <dl> et aucune liste terme/description dans le texte rendu : querySelectorAll('dl').length = 0.",
-    "remarque": "[9.3.1] Une rangée de liens de pied de page est-elle une liste visuelle au sens du critère ? Jugement à arbitrer ; sans CSS les liens se collent (« Mentions légalesAccessibilité : non conformecontact@mmagny.fr »).",
+    "preuve": "[9.3.1] DOM rendu : la liste de la page est en ul/li ; reste la rangée de 4 liens du pied de page (footer > a.mono adjacents, sans ul). | [9.3.2] Aucune liste ordonnée. | [9.3.3] Aucun <dl> ni liste terme/description.",
+    "remarque": "Une rangée de liens de pied de page est-elle une liste visuelle au sens du critère ? Jugement humain ; sans CSS les liens se collent.",
     "source": "ia"
    },
    "accessibilite": {
     "statut": "NE",
-    "preuve": "[9.3.1] DOM rendu : la liste de la page est en <ul><li> (1 ul) ; reste la rangée de 3 liens du pied de page (`footer > a.mono` adjacents, sans ul). | [9.3.2] Aucune liste ordonnée : querySelectorAll('ol').length = 0 hors tarteaucitron et aucune séquence numérotée ou chronologique dans le texte rendu. | [9.3.3] Aucun <dl> et aucune liste terme/description dans le texte rendu : querySelectorAll('dl').length = 0.",
-    "remarque": "[9.3.1] Une rangée de liens de pied de page est-elle une liste visuelle au sens du critère ? Jugement à arbitrer ; sans CSS les liens se collent (« Mentions légalesAccessibilité : non conformecontact@mmagny.fr »).",
+    "preuve": "[9.3.1] DOM rendu : la liste de la page est en ul/li ; reste la rangée de 4 liens du pied de page (footer > a.mono adjacents, sans ul). | [9.3.2] Aucune liste ordonnée. | [9.3.3] Aucun <dl> ni liste terme/description.",
+    "remarque": "Une rangée de liens de pied de page est-elle une liste visuelle au sens du critère ? Jugement humain ; sans CSS les liens se collent.",
     "source": "ia"
    },
    "plan": {
     "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [9.3.1] 2 <ul> (liste du plan, sous-liste d'Accueil) correctement imbriquées, 0 <li> hors ul/ol. Reste le menu d'en-tête (7 liens dans <nav>) et la rangée de 4 liens du pied de page (footer > a.mono), non balisés en liste. | [9.3.2] 0 <ol> et aucune séquence numérotée. | [9.3.3] 0 <dl>, aucune liste terme/description.",
+    "remarque": "[9.3.1] Un menu de <nav> et une rangée de liens de pied de page doivent-ils être des listes ? Jugement à arbitrer, comme sur les autres pages.",
     "source": "ia"
    }
   },
@@ -2175,8 +2175,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [9.4.1] Recherche de blockquote, q, cite : 0 occurrence ; aucune citation dans le texte rendu.",
     "remarque": "",
     "source": "ia"
    }
@@ -2213,8 +2213,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.1.1] 0 balise ou attribut de présentation (font, center, b, i, u, big, small, [align], [bgcolor]). | [10.1.2] Un seul attribut style hors tarteaucitron : h1 font-size clamp() (CSS, non un attribut de présentation HTML) ; la mise en forme vient de site.css. | [10.1.3] 0 <br> et 0 &nbsp; dans plan-du-site.html (grep -c) : aucun espacement par balisage.",
     "remarque": "",
     "source": "ia"
    }
@@ -2251,8 +2251,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.2.1] Contenu informatif porté par le HTML : 0 img/canvas/object/embed ; 100 % des svg aria-hidden ; site.css : aucun content: textuel (seulement \"\") ; 6 url() qui sont tous des polices @font-face, aucun background-image. Le texte, les titres, liens et listes ne dépendent donc pas des CSS.",
     "remarque": "",
     "source": "ia"
    }
@@ -2289,9 +2289,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.3.1] Ordre du DOM (body.innerText) : panneau tarteaucitron, lien d'évitement, en-tête et menu, contenu, pied de page, identique à l'ordre visuel ; la liste du plan se lit dans l'ordre de l'arborescence ; seul le menu change d'ordre visuel en mobile (nav{order:3}) sans altérer le sens.",
+    "remarque": "Mesure sur le DOM, pas sur un rendu CSS désactivé.",
     "source": "ia"
    }
   },
@@ -2327,9 +2327,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.4.1] Fenêtre de 640 px de large (équivalent 1280 px à 200 %) : docScrollWidth 640/640, 0 élément hors cadre, menu 592/592 sans défilement. meta viewport sans maximum-scale ni user-scalable ; polices en rem/px redimensionnables. | [10.4.2] idem.",
+    "remarque": "Zoom 200 % émulé par largeur de fenêtre, pas par le zoom natif de Chrome.",
     "source": "ia"
    }
   },
@@ -2365,8 +2365,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.5.1] body déclare background (var(--bg)) et color (var(--fg)) ; textes colorés de la page (liens, surtitre, pied de page) héritent d'un fond déclaré : fond calculé rgb(245,245,241) clair, rgb(14,16,21) sombre. | [10.5.2] Aucun élément de la page avec fond propre sans couleur héritée. | [10.5.3] 0 background-image, aucun url() hors polices.",
     "remarque": "",
     "source": "ia"
    }
@@ -2403,47 +2403,47 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.6.1] 10 liens de #contenu et 4 liens du pied de page : getComputedStyle(a).textDecorationLine = underline pour 14 sur 14. Hors soulignement : seules les entrées du menu <nav>, le lien d'évitement et le logo, dont la nature est évidente.",
     "remarque": "",
     "source": "ia"
    }
   },
   "10.7": {
    "accueil": {
-    "statut": "NC",
-    "preuve": "[10.7.1] Pour chaque élément focalisable (46) : e.focus(), :focus-visible, outline calculé et contraste de l'anneau vs fond effectif, en thèmes clair et sombre (data-theme sur <html>) : 5 échecs en clair, 0 en sombre.",
-    "remarque": "[10.7.1] Focus au clavier : en thème clair, l'anneau (outline 2 px var(--php) = rgb(79,91,166)) posé sur le fond sombre de `.term` et `.contact` (#12141A) fait 2,96:1 < 3:1. Éléments : button#snipnext (barre du terminal), « page Projets » (lien dans .contact), a.mono « contact@mmagny.fr », a.btn.solid « LinkedIn », a.btn « CV en PDF ». OK en thème sombre (anneau #9AA6F2). À vérifier aussi : `.term{overflow:hidden}` peut rogner l'anneau du bouton du terminal.",
+    "statut": "C",
+    "preuve": "[10.7.1] Parcours à la touche Tab (46 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 7,69:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré. Zones sombres .term et .contact : règle .term :focus-visible,.contact :focus-visible{outline-color:var(--term-fg)} (site.css:275) ; button#snipnext : l'anneau (5 px autour du bouton) reste dans .term{overflow:hidden} (marge de 1 px en haut, aucun rognage).",
+    "remarque": "Bandeau et panneau tarteaucitron (composant tiers) : anneau 3 px pointillé #3D86D8, mesuré à la première évaluation.",
     "source": "ia"
    },
    "projets": {
     "statut": "C",
-    "preuve": "[10.7.1] 57 éléments focalisables : e.focus() → :focus-visible vrai, outline 2 px solid var(--php), contraste anneau/fond ≥ 3:1 en thèmes clair et sombre ; cartes `.card.link` : anneau porté par la carte via :has(.more:focus-visible). Panneau tarteaucitron : anneau 3 px pointillé rgb(61,134,216), 3,75:1 à 5,07:1.",
-    "remarque": "",
+    "preuve": "[10.7.1] Parcours à la touche Tab (57 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 8,26:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré.",
+    "remarque": "Bandeau et panneau tarteaucitron (composant tiers) : anneau 3 px pointillé #3D86D8, mesuré à la première évaluation.",
     "source": "ia"
    },
    "competences": {
     "statut": "C",
-    "preuve": "[10.7.1] 48 éléments focalisables : e.focus() → :focus-visible vrai, outline 2 px solid var(--php), contraste anneau/fond ≥ 3:1 en thèmes clair et sombre ; cartes `.card.link` : anneau porté par la carte via :has(.more:focus-visible). Panneau tarteaucitron : anneau 3 px pointillé rgb(61,134,216), 3,75:1 à 5,07:1.",
-    "remarque": "",
+    "preuve": "[10.7.1] Parcours à la touche Tab (48 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 7,69:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré.",
+    "remarque": "Bandeau et panneau tarteaucitron (composant tiers) : anneau 3 px pointillé #3D86D8, mesuré à la première évaluation.",
     "source": "ia"
    },
    "mentions": {
     "statut": "C",
-    "preuve": "[10.7.1] 20 éléments focalisables : e.focus() → :focus-visible vrai, outline 2 px solid var(--php), contraste anneau/fond ≥ 3:1 en thèmes clair et sombre ; cartes `.card.link` : anneau porté par la carte via :has(.more:focus-visible). Panneau tarteaucitron : anneau 3 px pointillé rgb(61,134,216), 3,75:1 à 5,07:1.",
-    "remarque": "",
+    "preuve": "[10.7.1] Parcours à la touche Tab (20 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 8,26:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré.",
+    "remarque": "Bandeau et panneau tarteaucitron (composant tiers) : anneau 3 px pointillé #3D86D8, mesuré à la première évaluation.",
     "source": "ia"
    },
    "accessibilite": {
     "statut": "C",
-    "preuve": "[10.7.1] 16 éléments focalisables : e.focus() → :focus-visible vrai, outline 2 px solid var(--php), contraste anneau/fond ≥ 3:1 en thèmes clair et sombre ; cartes `.card.link` : anneau porté par la carte via :has(.more:focus-visible). Panneau tarteaucitron : anneau 3 px pointillé rgb(61,134,216), 3,75:1 à 5,07:1.",
-    "remarque": "",
+    "preuve": "[10.7.1] Parcours à la touche Tab (16 arrêts du site hors tarteaucitron), thèmes clair et sombre (localStorage theme), anneau d'outline (2 px) contre le fond effectif du parent (chaîne des background-color composée) : 0 échec ; ratio minimum 5,69:1 en clair et 8,26:1 en sombre ; 0 fond en dégradé ; cartes .card.link : anneau porté par la carte (:has(.more:focus-visible)) mesuré.",
+    "remarque": "Bandeau et panneau tarteaucitron (composant tiers) : anneau 3 px pointillé #3D86D8, mesuré à la première évaluation.",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.7.1] 24 éléments focalisables hors tarteaucitron : e.focus() → :focus-visible vrai pour 24/24, outline 2px solid var(--php), offset 3px : rgb(79,91,166) sur rgb(245,245,241) (≈ 5,9:1) en clair ; rgb(154,166,242) sur rgb(14,16,21) (≈ 8:1) en sombre.",
+    "remarque": "Ratios calculés à la main sur les valeurs mesurées.",
     "source": "ia"
    }
   },
@@ -2479,8 +2479,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.8.1] Contenus masqués hors tarteaucitron : 0 [hidden], 0 .sr-only, 0 aria-hidden hors svg ; 100 % des svg sont aria-hidden=\"true\" (décoratifs), aucun focalisable dedans. Panneau tarteaucitron masqué jusqu'à l'action de l'utilisateur.",
     "remarque": "",
     "source": "ia"
    }
@@ -2517,8 +2517,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.9.1] Texte rendu relu : aucun renvoi sensoriel (forme, taille, position, couleur) dans le contenu ; la hiérarchie du plan (indentation) est doublée par l'imbrication ul > li > ul du DOM. | [10.9.2] 0 image informative (0 img, svg aria-hidden). | [10.9.3] 0 video, audio, iframe, object. | [10.9.4] 0 image informative.",
     "remarque": "",
     "source": "ia"
    }
@@ -2555,46 +2555,46 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.10.1] Aucune information donnée par la seule forme, taille ou position : texte rendu relu, aucun renvoi sensoriel ; la hiérarchie du plan est portée par l'imbrication de listes. | [10.10.2] 0 image informative (0 img, svg aria-hidden). | [10.10.3] 0 média temporel. | [10.10.4] 0 image informative.",
     "remarque": "",
     "source": "ia"
    }
   },
   "10.11": {
    "accueil": {
-    "statut": "NC",
-    "preuve": "[10.11.1] Iframe de 320 px de large : 4 liens du menu (IA, Côté perso, Ma recherche, Contact) à droite=332, 428, 541, 617 > 320 ; le reste de la page et la fiche (dialog 282 px) ne débordent pas. | [10.11.2] Contenu à sens de lecture horizontal (français, 0 caractère de droite à gauche ni écriture verticale, writing-mode absent de site.css) : le critère concerne le contenu à sens de lecture vertical.",
-    "remarque": "[10.11.1] À 320 px, nav (overflow-x:auto, site.css:60) fait scrollWidth 593 pour clientWidth 268 : seuls Compétences, Projets et Parcours sont visibles, IA, Côté perso, Ma recherche et Contact exigent un défilement horizontal du menu (document.documentElement.scrollWidth = 320, donc pas de défilement de page). Le menu devrait passer à la ligne ou se replier.",
+    "statut": "C",
+    "preuve": "[10.11.1] Fenêtre 320x700 (Playwright 1.65.1 (Chromium), http://localhost:8089, DOM rendu et styles calculés) : documentElement.scrollWidth = 320, body 304 ; nav : overflow-x visible, scrollWidth 272 = clientWidth 272, les 7 liens à right = 138, 212, 109, 150, 247, 139, 219 (tous <= 320, menu sur 136 px de haut, passage à la ligne) ; aucun élément visible au-delà de 321 px ; fiche ouverte : dialog 282 px, boutons à right 290 au plus, pas de défilement horizontal ; seul débordement masqué : filigrane svg.wm aria-hidden de .ia-band. | [10.11.2] Contenu à sens de lecture horizontal (français), pas de writing-mode vertical dans site.css : sans objet.",
+    "remarque": "",
     "source": "ia"
    },
    "projets": {
-    "statut": "NC",
-    "preuve": "[10.11.1] Iframe de 320 px de large : 4 liens du menu (IA, Côté perso, Ma recherche, Contact) à droite=332, 428, 541, 617 > 320 ; le reste de la page et la fiche (dialog 282 px) ne débordent pas. | [10.11.2] Contenu à sens de lecture horizontal (français, 0 caractère de droite à gauche ni écriture verticale, writing-mode absent de site.css) : le critère concerne le contenu à sens de lecture vertical.",
-    "remarque": "[10.11.1] À 320 px, nav (overflow-x:auto, site.css:60) fait scrollWidth 593 pour clientWidth 268 : seuls Compétences, Projets et Parcours sont visibles, IA, Côté perso, Ma recherche et Contact exigent un défilement horizontal du menu (document.documentElement.scrollWidth = 320, donc pas de défilement de page). Le menu devrait passer à la ligne ou se replier.",
+    "statut": "C",
+    "preuve": "[10.11.1] Fenêtre 320x700 (Playwright 1.65.1 (Chromium), http://localhost:8089, DOM rendu et styles calculés) : documentElement.scrollWidth = 320, body 304 ; nav : overflow-x visible, scrollWidth 272 = clientWidth 272, les 7 liens à right = 138, 212, 109, 150, 247, 139, 219 (tous <= 320, menu sur 136 px de haut, passage à la ligne) ; aucun élément visible au-delà de 321 px ; fiche ouverte : dialog 282 px, boutons à right 290 au plus, pas de défilement horizontal. | [10.11.2] Contenu à sens de lecture horizontal (français), pas de writing-mode vertical dans site.css : sans objet.",
+    "remarque": "",
     "source": "ia"
    },
    "competences": {
-    "statut": "NC",
-    "preuve": "[10.11.1] Iframe de 320 px de large : 4 liens du menu (IA, Côté perso, Ma recherche, Contact) à droite=332, 428, 541, 617 > 320 ; le reste de la page et la fiche (dialog 282 px) ne débordent pas. | [10.11.2] Contenu à sens de lecture horizontal (français, 0 caractère de droite à gauche ni écriture verticale, writing-mode absent de site.css) : le critère concerne le contenu à sens de lecture vertical.",
-    "remarque": "[10.11.1] À 320 px, nav (overflow-x:auto, site.css:60) fait scrollWidth 593 pour clientWidth 268 : seuls Compétences, Projets et Parcours sont visibles, IA, Côté perso, Ma recherche et Contact exigent un défilement horizontal du menu (document.documentElement.scrollWidth = 320, donc pas de défilement de page). Le menu devrait passer à la ligne ou se replier.",
+    "statut": "C",
+    "preuve": "[10.11.1] Fenêtre 320x700 (Playwright 1.65.1 (Chromium), http://localhost:8089, DOM rendu et styles calculés) : documentElement.scrollWidth = 320, body 304 ; nav : overflow-x visible, scrollWidth 272 = clientWidth 272, les 7 liens à right = 138, 212, 109, 150, 247, 139, 219 (tous <= 320, menu sur 136 px de haut, passage à la ligne) ; aucun élément visible au-delà de 321 px. | [10.11.2] Contenu à sens de lecture horizontal (français), pas de writing-mode vertical dans site.css : sans objet.",
+    "remarque": "",
     "source": "ia"
    },
    "mentions": {
-    "statut": "NC",
-    "preuve": "[10.11.1] Iframe de 320 px de large : 4 liens du menu (IA, Côté perso, Ma recherche, Contact) à droite=332, 428, 541, 617 > 320 ; le reste de la page et la fiche (dialog 282 px) ne débordent pas. | [10.11.2] Contenu à sens de lecture horizontal (français, 0 caractère de droite à gauche ni écriture verticale, writing-mode absent de site.css) : le critère concerne le contenu à sens de lecture vertical.",
-    "remarque": "[10.11.1] À 320 px, nav (overflow-x:auto, site.css:60) fait scrollWidth 593 pour clientWidth 268 : seuls Compétences, Projets et Parcours sont visibles, IA, Côté perso, Ma recherche et Contact exigent un défilement horizontal du menu (document.documentElement.scrollWidth = 320, donc pas de défilement de page). Le menu devrait passer à la ligne ou se replier.",
+    "statut": "C",
+    "preuve": "[10.11.1] Fenêtre 320x700 (Playwright 1.65.1 (Chromium), http://localhost:8089, DOM rendu et styles calculés) : documentElement.scrollWidth = 320, body 304 ; nav : overflow-x visible, scrollWidth 272 = clientWidth 272, les 7 liens à right = 138, 212, 109, 150, 247, 139, 219 (tous <= 320, menu sur 136 px de haut, passage à la ligne) ; aucun élément visible au-delà de 321 px. | [10.11.2] Contenu à sens de lecture horizontal (français), pas de writing-mode vertical dans site.css : sans objet.",
+    "remarque": "",
     "source": "ia"
    },
    "accessibilite": {
-    "statut": "NC",
-    "preuve": "[10.11.1] Iframe de 320 px de large : 4 liens du menu (IA, Côté perso, Ma recherche, Contact) à droite=332, 428, 541, 617 > 320 ; le reste de la page et la fiche (dialog 282 px) ne débordent pas. | [10.11.2] Contenu à sens de lecture horizontal (français, 0 caractère de droite à gauche ni écriture verticale, writing-mode absent de site.css) : le critère concerne le contenu à sens de lecture vertical.",
-    "remarque": "[10.11.1] À 320 px, nav (overflow-x:auto, site.css:60) fait scrollWidth 593 pour clientWidth 268 : seuls Compétences, Projets et Parcours sont visibles, IA, Côté perso, Ma recherche et Contact exigent un défilement horizontal du menu (document.documentElement.scrollWidth = 320, donc pas de défilement de page). Le menu devrait passer à la ligne ou se replier.",
+    "statut": "C",
+    "preuve": "[10.11.1] Fenêtre 320x700 (Playwright 1.65.1 (Chromium), http://localhost:8089, DOM rendu et styles calculés) : documentElement.scrollWidth = 320, body 304 ; nav : overflow-x visible, scrollWidth 272 = clientWidth 272, les 7 liens à right = 138, 212, 109, 150, 247, 139, 219 (tous <= 320, menu sur 136 px de haut, passage à la ligne) ; aucun élément visible au-delà de 321 px. | [10.11.2] Contenu à sens de lecture horizontal (français), pas de writing-mode vertical dans site.css : sans objet.",
+    "remarque": "",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.11.1] Fenêtre de 320 px de large : document.documentElement.scrollWidth = 320, 0 élément hors cadre ; menu nav scrollWidth 272 = clientWidth 272, 0 lien du menu au-delà de 320 px. | [10.11.2] Contenu à sens de lecture horizontal (français, pas de writing-mode vertical) : non concerné.",
     "remarque": "",
     "source": "ia"
    }
@@ -2631,8 +2631,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.12.1] Feuille injectée `*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important} p{margin-bottom:2em!important}` : à 1280 px, 0 texte rogné (overflow hidden/clip avec scroll > client) et scrollWidth 1280 ; à 320 px, scrollWidth 320 et 0 élément hors cadre.",
     "remarque": "",
     "source": "ia"
    }
@@ -2669,8 +2669,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.13.1] Recherche de contenus additionnels au survol ou à la prise de focus : theme.js et icons.js sans mouseenter/mouseover/focus ; site.css sans :hover/:focus qui affiche ou masque un bloc ; aucun role=tooltip ni aria-describedby ; seul attribut title : le bouton de thème (infobulle native du navigateur, texte identique à son aria-label).",
     "remarque": "",
     "source": "ia"
    }
@@ -2707,8 +2707,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [10.14.1] Aucun contenu additionnel apparaissant au survol ou au focus (même recherche que 10.13 : 0 tooltip personnalisé, 0 règle :hover/:focus révélant un contenu), donc rien à rendre persistant, masquable ou survolable.",
     "remarque": "",
     "source": "ia"
    }
@@ -2745,8 +2745,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.1.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -2783,8 +2783,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.2.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -2821,8 +2821,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.3.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -2859,8 +2859,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.4.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -2897,8 +2897,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.5.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -2935,8 +2935,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.6.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -2973,8 +2973,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.7.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -3011,8 +3011,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.8.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -3049,8 +3049,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.9.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -3087,8 +3087,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.10.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -3125,8 +3125,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.11.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -3163,8 +3163,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.12.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
@@ -3201,46 +3201,46 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "NA",
+    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [11.13.1] document.querySelectorAll('form,input,select,textarea').length = 0 sur le DOM complet (panneau tarteaucitron compris, 1,5 s après chargement) ; aucun formulaire ni champ de saisie sur la page. Le seul bouton, le basculeur de thème, n'est pas dans un formulaire.",
     "remarque": "",
     "source": "ia"
    }
   },
   "12.1": {
    "accueil": {
-    "statut": "NC",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Un seul système de navigation (le menu) : ni plan du site ni moteur de recherche. Sur projets, le champ #q filtre la liste de projets, ce n'est pas un moteur de recherche du site. Aucun cas particulier applicable (site de 5 pages, pas un processus).",
+    "statut": "C",
+    "preuve": "[12.1.1] Menu : header nav[aria-label=Navigation], 7 liens. Plan du site : lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']) vers /plan-du-site.html (200, 10 liens fonctionnels). Menu + plan du site : combinaison admise.",
+    "remarque": "",
     "source": "ia"
    },
    "projets": {
-    "statut": "NC",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Un seul système de navigation (le menu) : ni plan du site ni moteur de recherche. Sur projets, le champ #q filtre la liste de projets, ce n'est pas un moteur de recherche du site. Aucun cas particulier applicable (site de 5 pages, pas un processus).",
+    "statut": "C",
+    "preuve": "[12.1.1] Menu : header nav[aria-label=Navigation], 7 liens. Plan du site : lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']) vers /plan-du-site.html (200, 10 liens fonctionnels). Menu + plan du site : combinaison admise.",
+    "remarque": "",
     "source": "ia"
    },
    "competences": {
-    "statut": "NC",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Un seul système de navigation (le menu) : ni plan du site ni moteur de recherche. Sur projets, le champ #q filtre la liste de projets, ce n'est pas un moteur de recherche du site. Aucun cas particulier applicable (site de 5 pages, pas un processus).",
+    "statut": "C",
+    "preuve": "[12.1.1] Menu : header nav[aria-label=Navigation], 7 liens. Plan du site : lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']) vers /plan-du-site.html (200, 10 liens fonctionnels). Menu + plan du site : combinaison admise.",
+    "remarque": "",
     "source": "ia"
    },
    "mentions": {
-    "statut": "NC",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Un seul système de navigation (le menu) : ni plan du site ni moteur de recherche. Sur projets, le champ #q filtre la liste de projets, ce n'est pas un moteur de recherche du site. Aucun cas particulier applicable (site de 5 pages, pas un processus).",
+    "statut": "C",
+    "preuve": "[12.1.1] Menu : header nav[aria-label=Navigation], 7 liens. Plan du site : lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']) vers /plan-du-site.html (200, 10 liens fonctionnels). Menu + plan du site : combinaison admise.",
+    "remarque": "",
     "source": "ia"
    },
    "accessibilite": {
-    "statut": "NC",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Un seul système de navigation (le menu) : ni plan du site ni moteur de recherche. Sur projets, le champ #q filtre la liste de projets, ce n'est pas un moteur de recherche du site. Aucun cas particulier applicable (site de 5 pages, pas un processus).",
+    "statut": "C",
+    "preuve": "[12.1.1] Menu : header nav[aria-label=Navigation], 7 liens. Plan du site : lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']) vers /plan-du-site.html (200, 10 liens fonctionnels). Menu + plan du site : combinaison admise.",
+    "remarque": "",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "[12.1.1] header.top > nav[aria-label=Navigation] : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact) ; pied de page : lien « Plan du site » (a[href='/plan-du-site.html'], aria-current=page sur la page elle-même) vers une page qui répond 200 et figure dans sitemap.xml. Menu + plan du site = une des trois combinaisons admises. Même constat sur les 5 autres pages (footer > a, rang 1).",
     "remarque": "",
     "source": "ia"
    }
@@ -3277,8 +3277,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "[12.2.1] Mesure sur les 6 pages (Playwright 1.65.1 (Chromium), http://localhost:8089, DOM rendu et styles calculés) : header nav en 538,16 (610x44) à 1280 px et en 24,64 (342x90) à 390 px, logo en 80,16, identiques sur toutes les pages ; ordre dans le code identique (header > a.skip, a.brand, nav, bouton thème, puis main, puis footer).",
     "remarque": "",
     "source": "ia"
    }
@@ -3286,75 +3286,75 @@
   "12.3": {
    "accueil": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "preuve": "La page « plan du site » (/plan-du-site.html) est évaluée sur la page plan ; cette page n'est pas le plan.",
+    "remarque": "Objet absent sur cette page. Remplace le constat « aucun plan » antérieur au 2026-12-03.",
     "source": "ia"
    },
    "projets": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "preuve": "La page « plan du site » (/plan-du-site.html) est évaluée sur la page plan ; cette page n'est pas le plan.",
+    "remarque": "Objet absent sur cette page. Remplace le constat « aucun plan » antérieur au 2026-12-03.",
     "source": "ia"
    },
    "competences": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "preuve": "La page « plan du site » (/plan-du-site.html) est évaluée sur la page plan ; cette page n'est pas le plan.",
+    "remarque": "Objet absent sur cette page. Remplace le constat « aucun plan » antérieur au 2026-12-03.",
     "source": "ia"
    },
    "mentions": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "preuve": "La page « plan du site » (/plan-du-site.html) est évaluée sur la page plan ; cette page n'est pas le plan.",
+    "remarque": "Objet absent sur cette page. Remplace le constat « aucun plan » antérieur au 2026-12-03.",
     "source": "ia"
    },
    "accessibilite": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "preuve": "La page « plan du site » (/plan-du-site.html) est évaluée sur la page plan ; cette page n'est pas le plan.",
+    "remarque": "Objet absent sur cette page. Remplace le constat « aucun plan » antérieur au 2026-12-03.",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "[12.3.1] Le plan liste 10 liens : Accueil et ses 5 rubriques du menu (#experiences, #ia, #projets-perso, #recherche, #contact), Compétences, Projets, Mentions légales, Accessibilité ; sitemap.xml donne 6 URLs (5 pages + le plan lui-même), toutes couvertes. | [12.3.2] Requête HTTP de chacun des 10 liens : 200 ; les 5 ancres (#experiences…#contact) existent dans index.html (id=…). | [12.3.3] Titres cibles : /competences.html « Mes compétences, preuves à l’appui », /projets.html « 27 projets détaillés… », /mentions-legales.html « Mentions légales », /accessibilite.html « Déclaration d’accessibilité » ; rubriques d’accueil = mêmes libellés que le menu.",
+    "remarque": "Les sections #competences et #projets-phares de l'accueil n'ont pas d'entrée propre (elles ont leur page dédiée, listée). Pertinence des libellés « Côté perso » et « Parcours » vis-à-vis du contenu des sections : lecture humaine souhaitable.",
     "source": "ia"
    }
   },
   "12.4": {
    "accueil": {
-    "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "statut": "C",
+    "preuve": "[12.4.1] Lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']). [12.4.2] Position relative au footer (370,33) à 1280 px, (0,63) à 390 px, identique sur les 6 pages. [12.4.3] 2e enfant du footer sur les 6 pages.",
+    "remarque": "Remplace « Objet absent » : le plan existe depuis la page plan-du-site.html.",
     "source": "ia"
    },
    "projets": {
-    "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "statut": "C",
+    "preuve": "[12.4.1] Lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']). [12.4.2] Position relative au footer (370,33) à 1280 px, (0,63) à 390 px, identique sur les 6 pages. [12.4.3] 2e enfant du footer sur les 6 pages.",
+    "remarque": "Remplace « Objet absent » : le plan existe depuis la page plan-du-site.html.",
     "source": "ia"
    },
    "competences": {
-    "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "statut": "C",
+    "preuve": "[12.4.1] Lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']). [12.4.2] Position relative au footer (370,33) à 1280 px, (0,63) à 390 px, identique sur les 6 pages. [12.4.3] 2e enfant du footer sur les 6 pages.",
+    "remarque": "Remplace « Objet absent » : le plan existe depuis la page plan-du-site.html.",
     "source": "ia"
    },
    "mentions": {
-    "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "statut": "C",
+    "preuve": "[12.4.1] Lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']). [12.4.2] Position relative au footer (370,33) à 1280 px, (0,63) à 390 px, identique sur les 6 pages. [12.4.3] 2e enfant du footer sur les 6 pages.",
+    "remarque": "Remplace « Objet absent » : le plan existe depuis la page plan-du-site.html.",
     "source": "ia"
    },
    "accessibilite": {
-    "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "statut": "C",
+    "preuve": "[12.4.1] Lien « Plan du site » dans le pied de page (footer > a[href='/plan-du-site.html']). [12.4.2] Position relative au footer (370,33) à 1280 px, (0,63) à 390 px, identique sur les 6 pages. [12.4.3] 2e enfant du footer sur les 6 pages.",
+    "remarque": "Remplace « Objet absent » : le plan existe depuis la page plan-du-site.html.",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "[12.4.1] Lien « Plan du site » dans le pied de page des 6 pages (footer > a[href='/plan-du-site.html']). [12.4.2] Position relative au footer identique : (370,33) à 1280 px et (0,63) à 390 px sur les 6 pages. [12.4.3] Rang identique dans le code : 2e enfant du footer (après le © ) sur les 6 pages, avant « Mentions légales ».",
     "remarque": "",
     "source": "ia"
    }
@@ -3362,76 +3362,76 @@
   "12.5": {
    "accueil": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
+    "preuve": "Aucun moteur de recherche du site : aucun rôle search dans l'ariaSnapshot, 0 role=search.",
     "remarque": "Objet absent.",
     "source": "ia"
    },
    "projets": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
-    "remarque": "Objet absent.",
+    "preuve": "Aucun moteur de recherche du site : aucun rôle search dans l'ariaSnapshot, 0 role=search.",
+    "remarque": "Objet absent. Le champ #q (input type=search, searchbox « Rechercher un projet ») filtre la liste des projets, ce n'est pas un moteur de recherche du site.",
     "source": "ia"
    },
    "competences": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
+    "preuve": "Aucun moteur de recherche du site : aucun rôle search dans l'ariaSnapshot, 0 role=search.",
     "remarque": "Objet absent.",
     "source": "ia"
    },
    "mentions": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
+    "preuve": "Aucun moteur de recherche du site : aucun rôle search dans l'ariaSnapshot, 0 role=search.",
     "remarque": "Objet absent.",
     "source": "ia"
    },
    "accessibilite": {
     "statut": "NA",
-    "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
+    "preuve": "Aucun moteur de recherche du site : aucun rôle search dans l'ariaSnapshot, 0 role=search.",
     "remarque": "Objet absent.",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "Aucun moteur de recherche du site : sur la page plan, querySelectorAll('[role=search],input[type=search],form').length = 0 ; ariaSnapshot sans rôle search.",
+    "remarque": "Le champ #q de projets.html filtre la liste des projets, ce n'est pas un moteur de recherche du site.",
     "source": "ia"
    }
   },
   "12.6": {
    "accueil": {
-    "statut": "NC",
-    "preuve": "footer est un enfant de main#contenu sur cette page (DOM rendu : footer.closest('main') = MAIN) : il n'a pas le rôle contentinfo (HTML-AAM : footer descendant de main = générique). Zones : header enfant direct de body (rôle banner), nav aria-label=Navigation, main (rôle main) sont des landmarks ; le pied de page n'a ni rôle, ni titre, ni lien d'évitement ou d'accès rapide.",
-    "remarque": "Zone de pied de page non atteignable ni évitable (pas de landmark contentinfo). Correctif : sortir le footer de main (le placer après la balise fermante).",
+    "statut": "C",
+    "preuve": "[12.6.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; navigation « Autres projets » dans le <dialog> (nav secondaire de la fiche) ; footer.closest('main') = null (le footer est désormais enfant de body, après </main>) ; zone de moteur de recherche : aucun rôle search dans la page.",
+    "remarque": "Le panneau cookies tarteaucitron (region/dialog) est un composant tiers.",
     "source": "ia"
    },
    "projets": {
-    "statut": "NC",
-    "preuve": "footer est un enfant de main#contenu sur cette page (DOM rendu : footer.closest('main') = MAIN) : il n'a pas le rôle contentinfo (HTML-AAM : footer descendant de main = générique). Zones : header enfant direct de body (rôle banner), nav aria-label=Navigation, main (rôle main) sont des landmarks ; le pied de page n'a ni rôle, ni titre, ni lien d'évitement ou d'accès rapide.",
-    "remarque": "Zone de pied de page non atteignable ni évitable (pas de landmark contentinfo). Correctif : sortir le footer de main (le placer après la balise fermante).",
+    "statut": "C",
+    "preuve": "[12.6.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; navigation « Autres projets » dans le <dialog> (nav secondaire de la fiche) ; footer.closest('main') = null (le footer est désormais enfant de body, après </main>) ; zone de moteur de recherche : aucun rôle search dans la page.",
+    "remarque": "Le panneau cookies tarteaucitron (region/dialog) est un composant tiers.",
     "source": "ia"
    },
    "competences": {
-    "statut": "NC",
-    "preuve": "footer est un enfant de main#contenu sur cette page (DOM rendu : footer.closest('main') = MAIN) : il n'a pas le rôle contentinfo (HTML-AAM : footer descendant de main = générique). Zones : header enfant direct de body (rôle banner), nav aria-label=Navigation, main (rôle main) sont des landmarks ; le pied de page n'a ni rôle, ni titre, ni lien d'évitement ou d'accès rapide.",
-    "remarque": "Zone de pied de page non atteignable ni évitable (pas de landmark contentinfo). Correctif : sortir le footer de main (le placer après la balise fermante).",
+    "statut": "C",
+    "preuve": "[12.6.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; footer.closest('main') = null (le footer est désormais enfant de body, après </main>) ; zone de moteur de recherche : aucun rôle search dans la page.",
+    "remarque": "Le panneau cookies tarteaucitron (region/dialog) est un composant tiers.",
     "source": "ia"
    },
    "mentions": {
-    "statut": "NC",
-    "preuve": "footer est un enfant de main#contenu sur cette page (DOM rendu : footer.closest('main') = MAIN) : il n'a pas le rôle contentinfo (HTML-AAM : footer descendant de main = générique). Zones : header enfant direct de body (rôle banner), nav aria-label=Navigation, main (rôle main) sont des landmarks ; le pied de page n'a ni rôle, ni titre, ni lien d'évitement ou d'accès rapide.",
-    "remarque": "Zone de pied de page non atteignable ni évitable (pas de landmark contentinfo). Correctif : sortir le footer de main (le placer après la balise fermante).",
+    "statut": "C",
+    "preuve": "[12.6.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; footer.closest('main') = null (le footer est désormais enfant de body, après </main>) ; zone de moteur de recherche : aucun rôle search dans la page.",
+    "remarque": "Le panneau cookies tarteaucitron (region/dialog) est un composant tiers.",
     "source": "ia"
    },
    "accessibilite": {
-    "statut": "NC",
-    "preuve": "footer est un enfant de main#contenu sur cette page (DOM rendu : footer.closest('main') = MAIN) : il n'a pas le rôle contentinfo (HTML-AAM : footer descendant de main = générique). Zones : header enfant direct de body (rôle banner), nav aria-label=Navigation, main (rôle main) sont des landmarks ; le pied de page n'a ni rôle, ni titre, ni lien d'évitement ou d'accès rapide.",
-    "remarque": "Zone de pied de page non atteignable ni évitable (pas de landmark contentinfo). Correctif : sortir le footer de main (le placer après la balise fermante).",
+    "statut": "C",
+    "preuve": "[12.6.1] ariaSnapshot : banner ×1 (header, enfant de body), navigation « Navigation » ×1, main ×1, contentinfo ×1 ; footer.closest('main') = null (le footer est désormais enfant de body, après </main>) ; zone de moteur de recherche : aucun rôle search dans la page.",
+    "remarque": "Le panneau cookies tarteaucitron (region/dialog) est un composant tiers.",
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "[12.6.1] ariaSnapshot : banner (header, enfant de body), navigation « Navigation », main (un seul, #contenu), contentinfo (footer, enfant de body ; footer.closest('main') = null). Zone de moteur de recherche absente de la page.",
+    "remarque": "Panneau de cookies tarteaucitron (region/dialog) : composant tiers, hors du critère.",
     "source": "ia"
    }
   },
@@ -3467,9 +3467,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "[12.7.1] header.top > a.skip (premier enfant) href=#contenu « Aller au contenu » ; main#contenu tabindex=-1 ; Entrée sur le lien => document.activeElement = MAIN#contenu. [12.7.2] Au focus le lien est visible (rect 20,16 164x50) et situé à la même place sur les 6 pages ; même rang dans le code (1er enfant du header).",
+    "remarque": "Le bouton du gestionnaire de cookies tarteaucitron (#tarteaucitronManager, fixé en bas à droite, en tête de body) reçoit le premier Tab, avant le lien d'évitement : voir 12.8.",
     "source": "ia"
    }
   },
@@ -3506,8 +3506,8 @@
    },
    "plan": {
     "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "preuve": "[12.8.1] Plan : 0 tabindex positif (seul main#contenu a tabindex=-1) ; 25 arrêts à la touche Tab (ordre = ordre du code = ordre visuel, 0 retour en arrière visuel) : bouton cookies, lien d'évitement, logo, 7 liens du menu, bouton thème, 10 liens du plan, 4 liens du pied de page. [12.8.2] Les scripts du site n'insèrent aucun contenu focalisable (theme.js : bascule de thème et année).",
+    "remarque": "Le bouton cookies tarteaucitron (fixé en bas à droite) est atteint avant le lien d'évitement en haut de page : cohérence de l'ordre à trancher par un humain, comme pour les 5 autres pages.",
     "source": "ia"
    }
   },
@@ -3543,8 +3543,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Clavier réel : 25 arrêts de Tab sur la page sans piège. Bandeau modal tarteaucitron : Tab cycle Personnaliser, Tout refuser, Fermer ; Entrée sur Tout refuser le ferme. Panneau cookies ouvert au clavier (Entrée sur #tarteaucitronManager) : 8 arrêts (Tout accepter … Enregistrer, Fermer) ; Échap le ferme et rend le focus à #tarteaucitronManager. Aucun gestionnaire keydown sur la page.",
     "remarque": "",
     "source": "ia"
    }
@@ -3581,9 +3581,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "Source : accesskey = 0 sur la page ; theme.js et icons.js n'ont aucun écouteur clavier (grep keydown/keypress/keyup : 0), seul un écouteur click sur le bouton de thème.",
+    "remarque": "Objet absent : aucun raccourci à une seule touche.",
     "source": "ia"
    }
   },
@@ -3619,9 +3619,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "Seul contenu additionnel : le panneau cookies tarteaucitron, ouvert au clavier sur cette page, atteignable à Tab (8 arrêts), fermé par Échap. Aucun contenu au survol (0 transition CSS sur les éléments du site, 0 animation) ; seul title natif sur le bouton de thème.",
+    "remarque": "Même composant que sur les autres pages.",
     "source": "ia"
    }
   },
@@ -3657,9 +3657,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "Scripts du site sur la page : icons.js, theme.js ; setTimeout/setInterval = 0 (grep) ; meta[http-equiv] = 0 ; pas de redirection ni de session.",
+    "remarque": "Objet absent.",
     "source": "ia"
    }
   },
@@ -3695,8 +3695,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "grep window.open dans site/assets/js = 0 ; a[target=_blank] = 0 sur la page hors tarteaucitron ; aucune ouverture au chargement.",
     "remarque": "",
     "source": "ia"
    }
@@ -3733,9 +3733,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "DOM rendu : a[download] et a[href$=.pdf] = 0 sur la page.",
+    "remarque": "Objet absent.",
     "source": "ia"
    }
   },
@@ -3771,9 +3771,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "Aucun document bureautique en téléchargement sur la page (voir 13.3).",
+    "remarque": "Objet absent.",
     "source": "ia"
    }
   },
@@ -3810,8 +3810,8 @@
    },
    "plan": {
     "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "preuve": "Texte de la page (header, main, footer) : aucun émoticône ni art ASCII (le seul caractère pictographique Unicode est « © »). Le panneau tarteaucitron génère par CSS des symboles (::before « ☐ », « ✛ », ::after « ▾ ») et le bandeau « ☝️ 🍪 ».",
+    "remarque": "Symboles décoratifs d'un composant tiers : nécessité d'une alternative à juger à la main, comme sur les autres pages.",
     "source": "ia"
    }
   },
@@ -3848,8 +3848,8 @@
    },
    "plan": {
     "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "preuve": "Voir 13.5 : seuls contenus de ce type = symboles du composant tarteaucitron.",
+    "remarque": "Dépend de 13.5.",
     "source": "ia"
    }
   },
@@ -3885,9 +3885,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "document.getAnimations().length = 0 ; 2 svg statiques (logo, icône du thème) ; aucun flash, 0 video/canvas/iframe/object/embed.",
+    "remarque": "Objet absent.",
     "source": "ia"
    }
   },
@@ -3923,9 +3923,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "document.getAnimations().length = 0 ; aucun contenu en mouvement ni clignotant ; 0 video/audio/canvas/marquee.",
+    "remarque": "Objet absent.",
     "source": "ia"
    }
   },
@@ -3961,9 +3961,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "C",
+    "preuve": "scrollWidth - clientWidth = 0 en 1280x900, 390x844 (portrait) et 844x390 (paysage) ; aucune occurrence de « orientation » dans site.css, theme.js, icons.js.",
+    "remarque": "Lisibilité en paysage non revue par capture.",
     "source": "ia"
    }
   },
@@ -3999,9 +3999,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "grep touch/pointer/gesture/drag/wheel dans theme.js et icons.js = 0 ; seules interactions : clic et Tab.",
+    "remarque": "Objet absent.",
     "source": "ia"
    }
   },
@@ -4037,8 +4037,8 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
+    "statut": "C",
+    "preuve": "Seul gestionnaire du site : click sur le bouton de thème (button natif) ; liens natifs ; mousedown/mouseup/pointerdown/touchstart = 0.",
     "remarque": "",
     "source": "ia"
    }
@@ -4075,9 +4075,9 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "",
-    "remarque": "",
+    "statut": "NA",
+    "preuve": "grep devicemotion, deviceorientation, accelerometer = 0 dans les scripts et la page.",
+    "remarque": "Objet absent.",
     "source": "ia"
    }
   }
