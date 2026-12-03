@@ -1,0 +1,2 @@
+:root{--bg:#F5F5F1;--fg:#16181D;--muted:#555A67;--panel:#FFFFFF;--line:#D9D9D0;--accent:#4F5BA6;--ok:#2F7D4F;--warn:#A25205;--ko:#B3261E;--font:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--radius:8px;--measure:62rem;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1015;--fg:#ECEDF1;--muted:#9AA0AE;--panel:#151821;--line:#272C39;--accent:#9AA6F2;--ok:#6CCB92;--warn:#F0A449;--ko:#FF8A80}}

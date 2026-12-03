@@ -51,8 +51,8 @@
   "derogations": [],
   "hors_perimetre": [],
   "validation": {
-    "par": "",
-    "date": ""
+    "par": "Mylène Magny",
+    "date": "2026-12-03"
   },
   "evaluations": {
     "1.1": {
@@ -1463,40 +1463,40 @@
     },
     "7.1": {
       "accueil": {
-        "statut": "NE",
-        "preuve": "Composants controles ou generes par script : bouton de theme (button, aria-label « Changer de theme »), extrait de code (button aria-label « Afficher un autre extrait »), fenetre <dialog> du detail projet avec Precedent/Suivant, bandeau/panneau tarteaucitron (composant tiers, 49 boutons, role=dialog). Noms et roles natifs releves au DOM.",
-        "remarque": "Noms/roles natifs corrects (7.1.3 verifiable) mais 7.1.1 et 7.1.2 demandent un test avec technologie d'assistance (lecteur d'ecran) et le composant tarteaucitron n'a pas ete verifie ainsi. Bouton de theme sans etat expose (pas d'aria-pressed), nom constant. A trancher par un humain avec VoiceOver/NVDA.",
-        "source": "ia"
+        "statut": "NC",
+        "preuve": "Test au lecteur d'écran non réalisé ; le critère ne peut pas être validé sans lui.",
+        "remarque": "Décision de Mylène Magny, 2026-12-03 : déclaré non conforme en attendant un test VoiceOver. État du bouton de thème exposé (aria-pressed) depuis la correction.",
+        "source": "humain"
       },
       "projets": {
-        "statut": "NE",
-        "preuve": "Composants controles ou generes par script : bouton de theme (button, aria-label « Changer de theme »), filtres (button aria-pressed), recherche (input aria-label), <dialog> de detail avec Precedent/Suivant, bandeau/panneau tarteaucitron (composant tiers, 49 boutons, role=dialog). Noms et roles natifs releves au DOM.",
-        "remarque": "Noms/roles natifs corrects (7.1.3 verifiable) mais 7.1.1 et 7.1.2 demandent un test avec technologie d'assistance (lecteur d'ecran) et le composant tarteaucitron n'a pas ete verifie ainsi. Bouton de theme sans etat expose (pas d'aria-pressed), nom constant. A trancher par un humain avec VoiceOver/NVDA.",
-        "source": "ia"
+        "statut": "NC",
+        "preuve": "Test au lecteur d'écran non réalisé ; le critère ne peut pas être validé sans lui.",
+        "remarque": "Décision de Mylène Magny, 2026-12-03 : déclaré non conforme en attendant un test VoiceOver. État du bouton de thème exposé (aria-pressed) depuis la correction.",
+        "source": "humain"
       },
       "competences": {
-        "statut": "NE",
-        "preuve": "Composants controles ou generes par script : bouton de theme (button, aria-label « Changer de theme »), listes de competences generees, bandeau/panneau tarteaucitron (composant tiers, 49 boutons, role=dialog). Noms et roles natifs releves au DOM.",
-        "remarque": "Noms/roles natifs corrects (7.1.3 verifiable) mais 7.1.1 et 7.1.2 demandent un test avec technologie d'assistance (lecteur d'ecran) et le composant tarteaucitron n'a pas ete verifie ainsi. Bouton de theme sans etat expose (pas d'aria-pressed), nom constant. A trancher par un humain avec VoiceOver/NVDA.",
-        "source": "ia"
+        "statut": "NC",
+        "preuve": "Test au lecteur d'écran non réalisé ; le critère ne peut pas être validé sans lui.",
+        "remarque": "Décision de Mylène Magny, 2026-12-03 : déclaré non conforme en attendant un test VoiceOver. État du bouton de thème exposé (aria-pressed) depuis la correction.",
+        "source": "humain"
       },
       "mentions": {
-        "statut": "NE",
-        "preuve": "Composants controles ou generes par script : bouton de theme (button, aria-label « Changer de theme »), bandeau/panneau tarteaucitron (composant tiers, 49 boutons, role=dialog). Noms et roles natifs releves au DOM.",
-        "remarque": "Noms/roles natifs corrects (7.1.3 verifiable) mais 7.1.1 et 7.1.2 demandent un test avec technologie d'assistance (lecteur d'ecran) et le composant tarteaucitron n'a pas ete verifie ainsi. Bouton de theme sans etat expose (pas d'aria-pressed), nom constant. A trancher par un humain avec VoiceOver/NVDA.",
-        "source": "ia"
+        "statut": "NC",
+        "preuve": "Test au lecteur d'écran non réalisé ; le critère ne peut pas être validé sans lui.",
+        "remarque": "Décision de Mylène Magny, 2026-12-03 : déclaré non conforme en attendant un test VoiceOver. État du bouton de thème exposé (aria-pressed) depuis la correction.",
+        "source": "humain"
       },
       "accessibilite": {
-        "statut": "NE",
-        "preuve": "Composants controles ou generes par script : bouton de theme (button, aria-label « Changer de theme »), bandeau/panneau tarteaucitron (composant tiers, 49 boutons, role=dialog). Noms et roles natifs releves au DOM.",
-        "remarque": "Noms/roles natifs corrects (7.1.3 verifiable) mais 7.1.1 et 7.1.2 demandent un test avec technologie d'assistance (lecteur d'ecran) et le composant tarteaucitron n'a pas ete verifie ainsi. Bouton de theme sans etat expose (pas d'aria-pressed), nom constant. A trancher par un humain avec VoiceOver/NVDA.",
-        "source": "ia"
+        "statut": "NC",
+        "preuve": "Test au lecteur d'écran non réalisé ; le critère ne peut pas être validé sans lui.",
+        "remarque": "Décision de Mylène Magny, 2026-12-03 : déclaré non conforme en attendant un test VoiceOver. État du bouton de thème exposé (aria-pressed) depuis la correction.",
+        "source": "humain"
       },
       "plan": {
-        "statut": "NE",
-        "preuve": "Composants contrôlés par script : bouton de thème (button natif, aria-label « Changer de thème »), bandeau et panneau tarteaucitron (composant tiers, 52 button au total, 2 role=dialog). Noms et rôles natifs relevés au DOM. Playwright 1.65.1 (Chromium, Docker) sur http://host.docker.internal:8089/plan-du-site.html, DOM rendu après chargement de tarteaucitron.",
-        "remarque": "7.1.1 et 7.1.2 demandent un test avec un lecteur d'écran, non reproduit ici ; le bouton de thème n'expose pas son état (pas d'aria-pressed). À trancher par un humain avec VoiceOver ou NVDA.",
-        "source": "ia"
+        "statut": "NC",
+        "preuve": "Test au lecteur d'écran non réalisé ; le critère ne peut pas être validé sans lui.",
+        "remarque": "Décision de Mylène Magny, 2026-12-03 : déclaré non conforme en attendant un test VoiceOver. État du bouton de thème exposé (aria-pressed) depuis la correction.",
+        "source": "humain"
       }
     },
     "7.2": {

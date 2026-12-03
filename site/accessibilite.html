@@ -136,15 +136,20 @@
 <main class="wrap" id="contenu" tabindex="-1">
   <section>
     <div class="head"><span class="label">Accessibilité</span><h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Déclaration d’accessibilité</h1></div>
-    <p>Je m’efforce de rendre <strong>mmagny.fr</strong> accessible à toutes et à tous, selon le référentiel RGAA 4.1.2 (WCAG 2.2 niveau AA). Cette déclaration porte sur le site mmagny.fr, établie le 3 décembre 2026.</p>
+    <p>Je m’efforce de rendre <strong>mmagny.fr</strong> accessible à toutes et à tous, selon le référentiel RGAA 4.1.2 (WCAG 2.1 niveau AA). Cette déclaration porte sur le site mmagny.fr, établie le 3 décembre 2026.</p>
 
     <h2>État de conformité</h2>
-    <p>À défaut d’audit RGAA complet, le site est déclaré <strong>non conforme</strong> et aucun taux de conformité n’est annoncé. Seuls des contrôles automatisés (axe-core) et une relecture partielle ont été menés, ils ne couvrent qu’une minorité des critères.</p>
+    <p>Le site mmagny.fr est <strong>partiellement conforme</strong> au RGAA 4.1.2. L’évaluation, réalisée le 3 décembre 2026 sur six pages (accueil, projets, compétences, mentions légales, accessibilité, plan du site), donne un taux de conformité de <strong>93 %</strong> (53 critères conformes sur 57 applicables, sur 106). Le détail critère par critère est dans le <a href="/accessibilite-rapport.html">rapport de conformité</a>.</p>
 
-    <h2>Contenus connus pour poser problème</h2>
+    <h2>Contenus non accessibles</h2>
     <ul>
-      <li>Les contrastes de certains textes sur fond dégradé ou illustré n’ont pas encore été contrôlés un à un.</li>
+      <li><strong>Technologies d’assistance (7.1)</strong> : le site n’a pas été testé avec un lecteur d’écran, le critère est donc déclaré non conforme.</li>
+      <li><strong>Document téléchargeable (13.3)</strong> : l’accessibilité du CV au format PDF n’a pas été vérifiée.</li>
+      <li><strong>Bandeau de gestion des cookies (8.2, 9.1)</strong> : ce composant tiers (tarteaucitron) produit un balisage non valide et une structure de titres incorrecte que je ne maîtrise pas.</li>
     </ul>
+
+    <h2>Contenus exemptés</h2>
+    <p>Le bandeau de gestion des cookies est un composant tiers : ses défauts de balisage sont listés ci-dessus et comptés comme non conformes dans le taux.</p>
 
     <h2>Retours et contact</h2>
     <p>Si vous ne parvenez pas à accéder à un contenu, écrivez-moi à <a href="mailto:contact@mmagny.fr">contact@mmagny.fr</a> en indiquant la page concernée et le problème rencontré : je vous répondrai avec une alternative accessible.</p>
@@ -153,7 +158,7 @@
     <p>Si vous n’obtenez pas de réponse satisfaisante, vous pouvez saisir le <a href="https://formulaire.defenseurdesdroits.fr/" rel="noopener">Défenseur des droits</a>.</p>
   </section>
 </main>
-<footer class="wrap"><span>© <span id="year"></span> Mylène Magny, développeuse back-⁠end PHP</span><ul class="flinks"><li><a class="mono" href="/plan-du-site.html">Plan du site</a></li><li><a class="mono" href="/mentions-legales.html">Mentions légales</a></li><li><a class="mono" href="/accessibilite.html" aria-current="page">Accessibilité : non conforme</a></li><li><a class="mono" href="mailto:contact@mmagny.fr">contact@mmagny.fr</a></li></ul></footer>
+<footer class="wrap"><span>© <span id="year"></span> Mylène Magny, développeuse back-⁠end PHP</span><ul class="flinks"><li><a class="mono" href="/plan-du-site.html">Plan du site</a></li><li><a class="mono" href="/mentions-legales.html">Mentions légales</a></li><li><a class="mono" href="/accessibilite.html" aria-current="page">Accessibilité : partiellement conforme</a></li><li><a class="mono" href="mailto:contact@mmagny.fr">contact@mmagny.fr</a></li></ul></footer>
 <script src="./assets/js/icons.js?v=2026120303"></script>
 <script src="./assets/js/theme.js?v=2026120303"></script>
 </body>
