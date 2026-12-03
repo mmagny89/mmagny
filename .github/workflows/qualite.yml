@@ -1,68 +1,82 @@
-# Portes qualité et déploiement (stack-conventions.md, §22).
+# Portes qualité et déploiement, économes en minutes Actions (alignées sur le modèle static-docker de
+# l'agence, comme si le dépôt était privé) :
+#   - pull_request (hors brouillon) et push sur main : un seul job, « Qualité » ;
+#   - push sur develop : rien, sauf si DEPLOIEMENT_STAGING vaut « oui » (ce projet n'a pas de staging) ;
+#   - une modification limitée à docs/ et aux .md de la racine ne lance rien ;
+#   - lancement manuel possible.
+# Contraintes d'infrastructure : .claude/rules/stack-conventions.md, §ci/qualite.
 #
-# Le site est un ensemble de pages statiques : ni Composer, ni PHP, ni base de
-# données. Les portes sont donc celles qui ont un sens ici — validité du
-# balisage, intégrité des liens internes, constructibilité de l'image — dans
-# l'ordre fail-fast prescrit par la skill `ci-pipeline-standards` : le moins
-# coûteux d'abord, le build de l'image en dernier.
-name: qualite
+# Le site est statique : ni Composer, ni PHP, ni base de données. Les portes sont la validité du
+# balisage, l'intégrité des liens internes et la constructibilité de l'image de production.
+#
+# Le nom du workflow est le texte du badge du README (badges-readme.md) :
+# il est commun à tous les dépôts de l'agence et ne se renomme pas.
+name: Qualité et déploiement
 
 on:
   push:
-    branches: [main]
+    branches: [main, develop]
+    paths-ignore: ['docs/**', '*.md']
   pull_request:
-    branches: [main]
+    branches: [main, develop]
+    # ready_for_review : un brouillon passé en revue lance enfin les portes.
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths-ignore: ['docs/**', '*.md']
+  workflow_dispatch:
 
-# Deux déploiements simultanés viseraient le même dossier et le même stack sur
-# l'hôte. On attend son tour, on ne coupe jamais un déploiement en cours (§22).
+# Un nouveau push sur la même PR annule le passage précédent ; jamais hors PR :
+# un déploiement ne s'interrompt pas en route.
 concurrency:
-  group: qualite-${{ github.ref }}
-  cancel-in-progress: false
+  group: qualite-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
 
 jobs:
-  # --- 1. Balisage ----------------------------------------------------------
-  balisage:
-    name: Validation HTML
+  # Un seul job : des jobs séparés facturaient chacun au moins une minute. Les contrôles statiques
+  # s'exécutent tous, même si l'un échoue, pour tout corriger en un passage ; l'image n'attend que
+  # des portes vertes.
+  qualite:
+    name: Qualité
+    # push sur develop : utile seulement si la pré-production se déploie ; sinon la PR a déjà tout vérifié.
+    if: >-
+      github.event.pull_request.draft != true &&
+      (github.event_name != 'push' || github.ref != 'refs/heads/develop' || vars.DEPLOIEMENT_STAGING == 'oui')
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '26'
-      # `--yes` évite l'invite interactive ; la version est épinglée pour que
-      # deux exécutions à quinze jours d'écart valident les mêmes règles.
-      - name: html-validate
+
+      - name: Syntaxe des scripts
+        if: ${{ !cancelled() }}
+        run: |
+          for f in outils/*.sh .github/scripts/*.sh; do [ -f "$f" ] && bash -n "$f"; done
+          exit 0
+
+      # `--yes` évite l'invite interactive ; la version est épinglée pour que deux exécutions à
+      # quinze jours d'écart valident les mêmes règles.
+      - name: Validation HTML
+        if: ${{ !cancelled() }}
         run: npx --yes html-validate@9 "site/**/*.html"
 
-  # --- 2. Intégrité des liens internes --------------------------------------
-  # Aucune dépendance, aucun appel réseau : on vérifie que chaque href/src
-  # relatif ou absolu du site pointe sur un fichier réellement présent. C'est
-  # le défaut qui casse le plus souvent un site statique après un renommage.
-  liens:
-    name: Liens internes
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - name: Vérifier les cibles locales
+      # Aucune dépendance, aucun appel réseau : chaque href/src du site doit pointer sur un fichier
+      # réellement présent. C'est le défaut qui casse le plus souvent un site statique après un renommage.
+      - name: Liens internes
+        if: ${{ !cancelled() }}
         run: ./.github/scripts/check-links.sh site
 
-  # --- 3. Construction de l'image de production -----------------------------
-  # En dernier : c'est l'étape la plus lente, et une image bâtie sur un site
-  # qui ne passe pas les portes n'a aucune raison d'exister. On construit le
-  # stage `prod`, jamais `dev`. Rien n'est poussé vers un registre : sur un
-  # serveur unique, c'est le script de déploiement qui reconstruit (§22).
-  image:
-    name: Build image prod
-    needs: [balisage, liens]
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: docker/setup-buildx-action@v4
+      # En dernier : la plus lente, et une image bâtie sur un site qui ne passe pas les portes n'a
+      # aucune raison d'exister. Stage `prod`, jamais `dev` ; rien n'est poussé vers un registre,
+      # c'est le script de déploiement qui reconstruit sur l'hôte.
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+        if: ${{ success() }}
       - name: docker build --target prod
-        uses: docker/build-push-action@v7
+        if: ${{ success() }}
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
           context: .
           file: docker/nginx/Dockerfile
@@ -70,14 +84,15 @@ jobs:
           push: false
           load: true
           tags: mmagny-nginx:prod
-          # La version suit celle du `.env` racine, source de vérité (§5).
-          # GitHub Actions ne sait pas lire ce fichier : la duplication est
-          # assumée, et toute montée de version touche les deux.
+          # La version suit celle du `.env` racine, source de vérité (§manifeste/versions).
+          # GitHub Actions ne sait pas lire ce fichier : la duplication est assumée, et toute
+          # montée de version touche les deux.
           build-args: NGINX_VERSION=1.30.4-alpine3.24
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
       - name: Démarrer l'image et sonder /healthz
+        if: ${{ success() }}
         run: |
           docker run -d --name mmagny-ci -p 8080:80 mmagny-nginx:prod
           for i in $(seq 1 30); do
@@ -89,73 +104,61 @@ jobs:
           # Le site n'est pas une SPA : une URL inconnue doit répondre 404.
           code=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/nexiste-pas)
           test "$code" = "404" || { echo "Attendu 404, obtenu $code"; exit 1; }
-          docker rm -f mmagny-ci
 
-  # --- 4. Déploiement -------------------------------------------------------
+      - name: Journaux en cas d'échec
+        if: failure()
+        run: docker logs mmagny-ci || true
+
+  # Pas d'environnement staging sur ce projet (CLAUDE.md) : un seul déploiement, depuis main.
   deploiement-prod:
-    name: Déploiement production
-    needs: [image]
-    # Deux gardes cumulées, jamais une seule :
-    #   - la branche, et jamais une pull request : une PR d'un dépôt tiers
-    #     déploierait du code non relu ;
-    #   - la variable de dépôt DEPLOIEMENT_PROD, comparée à « oui ».
-    #     Absente, GitHub la rend comme une chaîne vide et le job est
-    #     ignoré : ne rien déployer est le défaut. Une variable plutôt
-    #     qu'un secret — elle se lit dans un `if:`, sans rien de confidentiel.
+    name: Déploiement — production
+    needs: qualite
+    # Deux gardes cumulées, jamais une seule : la branche, et jamais une pull request (une PR d'un dépôt
+    # tiers déploierait du code non relu) ; et la variable de dépôt DEPLOIEMENT_PROD comparée à « oui ».
+    # Absente, elle vaut la chaîne vide : ne rien déployer est le défaut.
     if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.DEPLOIEMENT_PROD == 'oui'
     runs-on: ubuntu-latest
-    environment: production
+    timeout-minutes: 10
+    # Deux déploiements simultanés visent le même stack sur l'hôte : on attend son tour, on ne coupe jamais.
+    concurrency:
+      group: deploiement-${{ github.ref_name }}
+      cancel-in-progress: false
     steps:
-      # GitHub remplace un secret absent par une chaîne vide, sans rien
-      # signaler : `ssh "@"` produirait une page d'usage illisible au lieu
-      # d'une erreur. Cinq lignes qui nomment ce qui manque (§22).
+      # GitHub remplace un secret absent par une chaîne vide sans rien signaler : ssh "@" produirait
+      # une page d'usage illisible au lieu d'une erreur.
       - name: Contrôler la présence des secrets
         env:
-          DEPLOIEMENT_HOTE: ${{ secrets.DEPLOIEMENT_HOTE }}
-          DEPLOIEMENT_UTILISATEUR: ${{ secrets.DEPLOIEMENT_UTILISATEUR }}
-          DEPLOIEMENT_CLE_PRIVEE: ${{ secrets.DEPLOIEMENT_CLE_PRIVEE }}
-          DEPLOIEMENT_KNOWN_HOSTS: ${{ secrets.DEPLOIEMENT_KNOWN_HOSTS }}
+          HOTE: ${{ secrets.DEPLOIEMENT_HOTE }}
+          UTILISATEUR: ${{ secrets.DEPLOIEMENT_UTILISATEUR }}
+          CLE: ${{ secrets.DEPLOIEMENT_CLE_PRIVEE }}
+          EMPREINTES: ${{ secrets.DEPLOIEMENT_KNOWN_HOSTS }}
         run: |
           manquants=""
-          for v in DEPLOIEMENT_HOTE DEPLOIEMENT_UTILISATEUR DEPLOIEMENT_CLE_PRIVEE DEPLOIEMENT_KNOWN_HOSTS; do
-            eval "val=\${$v}"
-            [ -n "$val" ] || manquants="$manquants $v"
-          done
+          [ -n "$HOTE" ]        || manquants="$manquants DEPLOIEMENT_HOTE"
+          [ -n "$UTILISATEUR" ] || manquants="$manquants DEPLOIEMENT_UTILISATEUR"
+          [ -n "$CLE" ]         || manquants="$manquants DEPLOIEMENT_CLE_PRIVEE"
+          [ -n "$EMPREINTES" ]  || manquants="$manquants DEPLOIEMENT_KNOWN_HOSTS"
           if [ -n "$manquants" ]; then
-            echo "Secrets absents :$manquants"
-            echo "À définir dans Settings > Secrets and variables > Actions."
+            echo "Secrets manquants :$manquants" >&2
+            echo "Les poser avec : sh outils/installer-deploiement.sh projet prod" >&2
             exit 1
           fi
-
-      - name: Préparer la clé et known_hosts
+      - name: Préparer SSH
         env:
-          DEPLOIEMENT_CLE_PRIVEE: ${{ secrets.DEPLOIEMENT_CLE_PRIVEE }}
-          DEPLOIEMENT_KNOWN_HOSTS: ${{ secrets.DEPLOIEMENT_KNOWN_HOSTS }}
+          CLE: ${{ secrets.DEPLOIEMENT_CLE_PRIVEE }}
+          EMPREINTES: ${{ secrets.DEPLOIEMENT_KNOWN_HOSTS }}
         run: |
           mkdir -p ~/.ssh && chmod 700 ~/.ssh
-          printf '%s\n' "$DEPLOIEMENT_CLE_PRIVEE" > ~/.ssh/id_deploy
-          chmod 600 ~/.ssh/id_deploy
-          # Empreinte épinglée, jamais StrictHostKeyChecking=no — ce serait
-          # accepter n'importe quel serveur se présentant à cette adresse.
-          printf '%s\n' "$DEPLOIEMENT_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          printf '%s\n' "$CLE" > ~/.ssh/id_deploiement
+          chmod 600 ~/.ssh/id_deploiement
+          # Empreinte épinglée, jamais StrictHostKeyChecking=no : ce serait accepter n'importe quel serveur à cette adresse.
+          printf '%s\n' "$EMPREINTES" > ~/.ssh/known_hosts
           chmod 600 ~/.ssh/known_hosts
-          # L'empreinte d'un serveur est publique : l'afficher ne divulgue rien
-          # et rend diagnosticable un « Host key verification failed », qui
-          # vient presque toujours d'une adresse discordante.
-          echo "known_hosts épinglé :"
-          ssh-keygen -lf ~/.ssh/known_hosts
-
-      # La logique de déploiement vit sur l'hôte, pas ici : `outils/deployer.sh`
-      # du clone serveur, figé avec son argument par une forced command dans
-      # authorized_keys. Rien de ce que cette étape envoie n'influence ce qui
-      # s'exécute là-bas, la forced command l'emportant toujours : aucune
-      # commande n'est donc passée ici (§22 et §22b).
-      - name: Lancer le déploiement
+      # La logique vit sur l'hôte : la clé est restreinte à `outils/deployer.sh prod` par une forced
+      # command dans authorized_keys. Rien de ce que cette étape envoie n'influence ce qui s'exécute là-bas.
+      - name: Déclencher le déploiement
         env:
-          DEPLOIEMENT_HOTE: ${{ secrets.DEPLOIEMENT_HOTE }}
-          DEPLOIEMENT_UTILISATEUR: ${{ secrets.DEPLOIEMENT_UTILISATEUR }}
+          HOTE: ${{ secrets.DEPLOIEMENT_HOTE }}
+          UTILISATEUR: ${{ secrets.DEPLOIEMENT_UTILISATEUR }}
         run: |
-          ssh -i ~/.ssh/id_deploy \
-              -o IdentitiesOnly=yes \
-              -o BatchMode=yes \
-              "${DEPLOIEMENT_UTILISATEUR}@${DEPLOIEMENT_HOTE}"
+          ssh -i ~/.ssh/id_deploiement -o IdentitiesOnly=yes -o BatchMode=yes "$UTILISATEUR@$HOTE"
