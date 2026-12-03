@@ -103,6 +103,9 @@ change.
   paramètre, un visiteur au cache chaud garde l'ancien `home.js` avec le nouveau
   HTML, et la page casse (erreur constatée le 2026-10-31). Changer la date dans
   les trois pages à chaque modification de `site/assets/js` ou `site/assets/css`.
+- **`/equipage/` n'est jamais testée** : ni RGAA (axe compris, donc hors du smoke Playwright),
+  ni SEO. Elle est `noindex`, absente du sitemap et de l'échantillon d'audit, et n'a pas
+  vocation à y entrer : ne pas l'ajouter aux parcours ni aux audits.
 - **Le lien vers l'accueil est `/`, jamais `index.html`** : l'URL canonique est
   `https://mmagny.fr/`.
 

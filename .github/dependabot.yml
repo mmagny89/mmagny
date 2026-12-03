@@ -10,6 +10,7 @@ updates:
   # Une faille dans l'une d'elles s'exécute avec les secrets de déploiement.
   - package-ecosystem: github-actions
     directory: /
+    target-branch: develop
     schedule:
       interval: monthly
     commit-message:
@@ -21,6 +22,7 @@ updates:
   # incréments de version de correctif, invisibles sans surveillance.
   - package-ecosystem: docker
     directory: /docker/nginx
+    target-branch: develop
     schedule:
       interval: monthly
     commit-message:

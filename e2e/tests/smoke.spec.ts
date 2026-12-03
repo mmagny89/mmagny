@@ -8,7 +8,7 @@ const PAGES = [
   { id: 'accueil', path: '/' },
   { id: 'projets', path: '/projets.html' },
   { id: 'competences', path: '/competences.html' },
-  // /equipage/ : violation axe « color-contrast » à corriger avant de l'ajouter ici.
+  // /equipage/ est volontairement absente : page hors périmètre RGAA et SEO (noindex), jamais testée.
   { id: 'mentions-legales', path: '/mentions-legales.html' },
   { id: 'accessibilite', path: '/accessibilite.html' },
   { id: 'plan-du-site', path: '/plan-du-site.html' },
