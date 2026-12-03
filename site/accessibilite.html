@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <script src="/tarteaucitron/tarteaucitron.min.js"></script>
+
+    <script type="text/javascript">
+        tarteaucitron.init({
+            "privacyUrl": "", /* Url de la politique de confidentialité */
+            "bodyPosition": "top", /* top place le bandeau de consentement au début du code html, mieux pour l'accessibilité */
+
+            "hashtag": "#tarteaucitron", /* Hashtag qui permet d'ouvrir le panneau de contrôle  */
+            "cookieName": "tarteaucitron", /* Nom du cookie (uniquement lettres et chiffres) */
+
+            "orientation": "middle", /* Position de la bannière (top - bottom - popup - banner) */
+
+            "groupServices": true, /* Grouper les services par catégorie */
+            "showDetailsOnClick": true, /* Cliquer pour ouvrir la description */
+            "serviceDefaultState": "wait", /* Statut par défaut (true - wait - false) */
+
+            "showAlertSmall": false, /* Afficher la petite bannière en bas à droite */
+            "cookieslist": false, /* Afficher la liste des cookies via une mini bannière */
+            "cookieslistEmbed": false, /* Afficher la liste des cookies dans le panneau de contrôle */
+
+            "closePopup": true, /* Afficher un X pour fermer la bannière */
+
+            "showIcon": true, /* Afficher un cookie pour ouvrir le panneau */
+            //"iconSrc": "", /* Optionnel: URL ou image en base64 */
+            "iconPosition": "BottomRight", /* Position de l'icons: (BottomRight - BottomLeft - TopRight - TopLeft) */
+
+            "adblocker": false, /* Afficher un message si un Adblocker est détecté */
+
+            "DenyAllCta" : true, /* Afficher le bouton Tout refuser */
+            "AcceptAllCta" : true, /* Afficher le bouton Tout accepter */
+            "highPrivacy": true, /* Attendre le consentement */
+            "alwaysNeedConsent": false, /* Demander le consentement même pour les services "Privacy by design" */
+
+            "handleBrowserDNTRequest": false, /* Refuser tout par défaut si Do Not Track est activé sur le navigateur */
+
+            "removeCredit": false, /* Retirer le lien de crédit vers tarteaucitron.io */
+            "moreInfoLink": true, /* Afficher le lien En savoir plus */
+
+            "useExternalCss": false, /* Mode expert : désactiver le chargement des fichiers .css tarteaucitron */
+            "useExternalJs": false, /* Mode expert : désactiver le chargement des fichiers .js tarteaucitron */
+
+            //"cookieDomain": ".my-multisite-domaine.fr", /* Optionnel: domaine principal pour partager le consentement avec des sous domaines */
+
+            "readmoreLink": "", /* Changer le lien En savoir plus par défaut */
+
+            "mandatory": true, /* Afficher un message pour l'utilisation de cookies obligatoires */
+            "mandatoryCta": false, /* Afficher un bouton pour les cookies obligatoires (déconseillé) */
+
+            //"customCloserId": "", /* Optionnel a11y: ID personnalisé pour ouvrir le panel */
+
+            "googleConsentMode": true, /* Activer le Google Consent Mode v2 pour Google ads & GA4 */
+            "bingConsentMode": true, /* Activer le Bing Consent Mode pour Clarity & Bing Ads */
+            "pianoConsentMode": true, /* Activer le Consent Mode pour Piano Analytics */
+            "pianoConsentModeEssential": false, /* Activer par défaut le mode Essential de Piano */
+            "softConsentMode": false, /* Soft consent mode (le consentement est requis pour charger les tags) */
+
+            "dataLayer": false, /* Envoyer un événement dans dataLayer avec le statut des services */
+            "serverSide": false, /* Server side seulement, les tags ne sont pas chargé côté client */
+
+            "partnersList": true /* Afficher le détail du nombre de partenaires sur la bandeau */
+        });
+    </script>
+
+    <script>
+        tarteaucitron.user.gtagUa = 'G-7Z94XRN9K2';
+        // tarteaucitron.user.gtagCrossdomain = ['example.com', 'example2.com'];
+        tarteaucitron.user.gtagMore = function () { /* add here your optionnal gtag() */ };
+        (tarteaucitron.job = tarteaucitron.job || []).push('gtag');
+    </script>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Déclaration d'accessibilité · Mylène Magny</title>
+    <meta name="description" content="Déclaration d'accessibilité du site mmagny.fr : état de conformité, limites connues, contact et voies de recours." />
+
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://mmagny.fr/accessibilite.html">
+
+    <!-- Partage social : mêmes règles que la page d'accueil, URL absolues. -->
+    <meta property="og:site_name" content="Mylène Magny">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Déclaration d'accessibilité · Mylène Magny">
+    <meta property="og:description"
+          content="Déclaration d'accessibilité du site mmagny.fr : état de conformité, limites connues, contact et voies de recours.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mmagny.fr/accessibilite.html">
+    <meta property="og:image" content="https://mmagny.fr/assets/img/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt"
+          content="Mylène Magny, développeuse back-end PHP : Drupal, Symfony, WordPress, Docker.">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Déclaration d'accessibilité · Mylène Magny">
+    <meta name="twitter:description"
+          content="Déclaration d'accessibilité du site mmagny.fr : état de conformité, limites connues, contact et voies de recours.">
+    <meta name="twitter:image" content="https://mmagny.fr/assets/img/og-image.png">
+
+    <link rel="icon" href="./assets/favicon/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="./assets/favicon/site.webmanifest">
+    <meta name="theme-color" content="#0f172a">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/site.css?v=20261127b">
+    <script>try{var th=localStorage.getItem('theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
+
+<!-- Matomo -->
+    <script>
+        var _paq = window._paq = window._paq || [];
+        /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+        _paq.push(['trackPageView']);
+        _paq.push(['enableLinkTracking']);
+        (function() {
+            var u="//matomo.mmagny.fr/";
+            _paq.push(['setTrackerUrl', u+'matomo.php']);
+            _paq.push(['setSiteId', '1']);
+            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+            g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+        })();
+    </script>
+    <!-- End Matomo Code -->
+</head>
+
+
+<body id="top">
+<header class="top"><a href="#contenu" class="skip">Aller au contenu</a><div class="bar">
+  <a class="brand" href="/"><svg class="logo" xmlns="http://www.w3.org/2000/svg" width="62" height="38" viewBox="0 0 1000 600" aria-hidden="true">
+                <g transform="translate(500,300)">
+                    <rect x="-400" y="-200" width="800" height="400" rx="55" ry="55" fill="#0f172a"/>
+                    <text x="-220" y="20" text-anchor="middle" dominant-baseline="middle" fill="#ffffff" font-size="250" font-weight="600" font-family="JetBrains Mono, Menlo, Consolas, monospace">{</text>
+                    <text x="0" y="20" text-anchor="middle" dominant-baseline="middle" fill="#ffffff" font-size="180" font-weight="600" font-family="JetBrains Mono, Menlo, Consolas, monospace" letter-spacing="10">mM</text>
+                    <text x="220" y="20" text-anchor="middle" dominant-baseline="middle" fill="#ffffff" font-size="250" font-weight="600" font-family="JetBrains Mono, Menlo, Consolas, monospace">}</text>
+                </g>
+            </svg><span>Mylène Magny</span></a>
+  <nav aria-label="Navigation">
+    <a href="./competences.html">Compétences</a>
+    <a href="./projets.html">Projets</a>
+    <a href="/#experiences">Parcours</a>
+    <a href="/#ia">IA</a>
+    <a href="/#projets-perso">Côté perso</a>
+    <a href="/#recherche">Ma recherche</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+  <button class="theme" type="button" data-theme-toggle aria-label="Changer de thème" title="Changer de thème"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+</div></header>
+
+<main class="wrap" id="contenu" tabindex="-1">
+  <section>
+    <div class="head"><span class="label">Accessibilité</span><h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Déclaration d’accessibilité</h1></div>
+    <p>Je m’efforce de rendre <strong>mmagny.fr</strong> accessible à toutes et à tous, selon le référentiel RGAA 4.1.2 (WCAG 2.2 niveau AA). Cette déclaration porte sur le site mmagny.fr, établie le 3 décembre 2026.</p>
+
+    <h2>État de conformité</h2>
+    <p>À défaut d’audit RGAA complet, le site est déclaré <strong>non conforme</strong> et aucun taux de conformité n’est annoncé. Seuls des contrôles automatisés (axe-core) et une relecture partielle ont été menés, ils ne couvrent qu’une minorité des critères.</p>
+
+    <h2>Contenus connus pour poser problème</h2>
+    <ul>
+      <li>La page <a href="/equipage/">L’équipage</a> : un plan illustré en SVG dont les contrastes et la navigation au clavier sont en cours de vérification.</li>
+      <li>Les contrastes de certains textes sur fond dégradé ou illustré n’ont pas encore été contrôlés un à un.</li>
+    </ul>
+
+    <h2>Retours et contact</h2>
+    <p>Si vous ne parvenez pas à accéder à un contenu, écrivez-moi à <a href="mailto:contact@mmagny.fr">contact@mmagny.fr</a> en indiquant la page concernée et le problème rencontré : je vous répondrai avec une alternative accessible.</p>
+
+    <h2>Voies de recours</h2>
+    <p>Si vous n’obtenez pas de réponse satisfaisante, vous pouvez saisir le <a href="https://formulaire.defenseurdesdroits.fr/" rel="noopener">Défenseur des droits</a>.</p>
+  </section>
+<footer><span>© <span id="year"></span> Mylène Magny, développeuse back-⁠end PHP</span><a class="mono" href="/accessibilite.html" aria-current="page">Accessibilité : non conforme</a><a class="mono" href="mailto:contact@mmagny.fr">contact@mmagny.fr</a></footer>
+</main>
+<script src="./assets/js/icons.js?v=20261127b"></script>
+<script src="./assets/js/theme.js?v=20261127b"></script>
+</body>
+</html>
