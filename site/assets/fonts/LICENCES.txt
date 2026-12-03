@@ -1,0 +1,2 @@
+Bricolage Grotesque, IBM Plex Sans et JetBrains Mono : polices sous licence SIL Open Font License 1.1 (https://openfontlicense.org/).
+Fichiers woff2 (sous-ensembles latin et latin-ext) récupérés le 2026-12-03 depuis Google Fonts (fonts.google.com), puis servis en local.

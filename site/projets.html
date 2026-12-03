@@ -32,7 +32,7 @@
             "DenyAllCta" : true, /* Afficher le bouton Tout refuser */
             "AcceptAllCta" : true, /* Afficher le bouton Tout accepter */
             "highPrivacy": true, /* Attendre le consentement */
-            "alwaysNeedConsent": false, /* Demander le consentement même pour les services "Privacy by design" */
+            "alwaysNeedConsent": true, /* Demander le consentement même pour les services "Privacy by design" */
 
             "handleBrowserDNTRequest": false, /* Refuser tout par défaut si Do Not Track est activé sur le navigateur */
 
@@ -51,7 +51,7 @@
 
             //"customCloserId": "", /* Optionnel a11y: ID personnalisé pour ouvrir le panel */
 
-            "googleConsentMode": true, /* Activer le Google Consent Mode v2 pour Google ads & GA4 */
+            "googleConsentMode": false, /* Activer le Google Consent Mode v2 pour Google ads & GA4 */
             "bingConsentMode": true, /* Activer le Bing Consent Mode pour Clarity & Bing Ads */
             "pianoConsentMode": true, /* Activer le Consent Mode pour Piano Analytics */
             "pianoConsentModeEssential": false, /* Activer par défaut le mode Essential de Piano */
@@ -69,6 +69,9 @@
         // tarteaucitron.user.gtagCrossdomain = ['example.com', 'example2.com'];
         tarteaucitron.user.gtagMore = function () { /* add here your optionnal gtag() */ };
         (tarteaucitron.job = tarteaucitron.job || []).push('gtag');
+        tarteaucitron.user.matomoId = 1;
+        tarteaucitron.user.matomoHost = 'https://matomo.mmagny.fr/';
+        (tarteaucitron.job = tarteaucitron.job || []).push('matomo');
     </script>
 
     <meta charset="utf-8" />
@@ -108,27 +111,9 @@
     <link rel="manifest" href="./assets/favicon/site.webmanifest">
     <meta name="theme-color" content="#0f172a">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./assets/css/site.css?v=20261203">
+    <link rel="stylesheet" href="./assets/css/site.css?v=20261203b">
     <script>try{var th=localStorage.getItem('theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 
-<!-- Matomo -->
-    <script>
-        var _paq = window._paq = window._paq || [];
-        /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
-        _paq.push(['trackPageView']);
-        _paq.push(['enableLinkTracking']);
-        (function() {
-            var u="//matomo.mmagny.fr/";
-            _paq.push(['setTrackerUrl', u+'matomo.php']);
-            _paq.push(['setSiteId', '1']);
-            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-            g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
-        })();
-    </script>
-    <!-- End Matomo Code -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://mmagny.fr/"}, {"@type": "ListItem", "position": 2, "name": "Projets", "item": "https://mmagny.fr/projets.html"}]}</script>
 <!--prerender:ld--><script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Projets de Mylène Magny","url":"https://mmagny.fr/projets.html","inLanguage":"fr","about":{"@id":"https://mmagny.fr/#mylene-magny"},"mainEntity":{"@type":"ItemList","numberOfItems":27,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://mmagny.fr/projets.html#polytechnique","name":"École Polytechnique","description":"Socle industrialisé et évolutif, ouvrant vers une logique d'usine à sites pour d'autres entités du client."},{"@type":"ListItem","position":2,"url":"https://mmagny.fr/projets.html#ip-paris","name":"Institut Polytechnique de Paris","description":"Plateforme Drupal évolutive pour un grand établissement d'enseignement : usine à sites (~20 sites), recherche Algolia mutualisée et maintenance continue."},{"@type":"ListItem","position":3,"url":"https://mmagny.fr/projets.html#enpc","name":"École nationale des ponts et chaussées","description":"Site institutionnel Drupal basé sur le socle IP Paris : adaptation graphique, migration de contenus et évolutions continues."},{"@type":"ListItem","position":4,"url":"https://mmagny.fr/projets.html#ensae","name":"ENSAE Paris","description":"Réutilisation du socle IP Paris pour une mise en ligne rapide, avec développement sur-mesure d'une intégration API pour la gestion dynamique du corps enseignant et des formations."},{"@type":"ListItem","position":5,"url":"https://mmagny.fr/projets.html#ensea","name":"École nationale supérieure de l'électronique et de ses applications","description":"Contribution transverse sur un projet en équipe : cadrage fonctionnel, développement, livraison et maintenance dans la durée."},{"@type":"ListItem","position":6,"url":"https://mmagny.fr/projets.html#centrale-lyon","name":"École Centrale de Lyon","description":"Plateforme Drupal multisite pour l'École Centrale de Lyon : architecture mutualisée sur 4 sites, synchronisation de contenus, traduction automatique DeepL et migration des contenus existants."},{"@type":"ListItem","position":7,"url":"https://mmagny.fr/projets.html#chu-grenoble","name":"CHU Grenoble (CHUGA)","description":"Robustesse et qualité de livraison dans un contexte institutionnel santé."},{"@type":"ListItem","position":8,"url":"https://mmagny.fr/projets.html#ch-niort-web","name":"CH Niort · Site public","description":"Contenus mutualisés avec l'intranet : une seule saisie pour les deux environnements."},{"@type":"ListItem","position":9,"url":"https://mmagny.fr/projets.html#ch-niort-intranet","name":"CH Niort · Intranet","description":"Contenus mutualisés avec le site public."},{"@type":"ListItem","position":10,"url":"https://mmagny.fr/projets.html#ch-pgv","name":"CH Paul-Guiraud · Villejuif","description":"Livraison maîtrisée et maintenance continue sur un site institutionnel santé."},{"@type":"ListItem","position":11,"url":"https://mmagny.fr/projets.html#onera","name":"ONERA","description":"Approche plateforme : mutualisation des composants, maintenance et qualité de livraison."},{"@type":"ListItem","position":12,"url":"https://mmagny.fr/projets.html#onera-carriere","name":"ONERA · Carrières","description":"Un site carrières en page unique, administré dans Drupal comme n'importe quel autre contenu."},{"@type":"ListItem","position":13,"url":"https://mmagny.fr/projets.html#onera-iris","name":"ONERA · IRIS","description":"Un point d'entrée unique pour les actualités de tous les services de l'ONERA."},{"@type":"ListItem","position":14,"url":"https://mmagny.fr/projets.html#mnhn","name":"MNHN · Publications scientifiques","description":"Toujours en production 10 ans après sa mise en ligne, refonte ultérieure confiée à la même équipe, avec rôle de référente technique et accompagnement à la montée en compétences."},{"@type":"ListItem","position":15,"url":"https://mmagny.fr/projets.html#epsf","name":"EPSF","description":"Projet institutionnel sur cycle long : évolutions régulières et maintien en condition opérationnelle."},{"@type":"ListItem","position":16,"url":"https://mmagny.fr/projets.html#asp-public","name":"ASP · Site public","description":"Un site conforme au système de design de l'État et à ses exigences d'accessibilité RGAA."},{"@type":"ListItem","position":17,"url":"https://mmagny.fr/projets.html#ihemi","name":"IHEMI","description":"Structuration des contenus et durabilité sur un site institutionnel."},{"@type":"ListItem","position":18,"url":"https://mmagny.fr/projets.html#arb-cvl","name":"ARB Centre-Val de Loire","description":"Maintenance et conseil sur le long terme pour un site institutionnel de collectivité."},{"@type":"ListItem","position":19,"url":"https://mmagny.fr/projets.html#cdg69","name":"CDG 69","description":"Maintien en condition opérationnelle et évolutions régulières sur un site institutionnel."},{"@type":"ListItem","position":20,"url":"https://mmagny.fr/projets.html#cd-vosges","name":"Conseil Départemental des Vosges","description":"WordPress : intégration, maintenance et support sur un site institutionnel de collectivité."},{"@type":"ListItem","position":21,"url":"https://mmagny.fr/projets.html#smitom","name":"SMITOM-LOMBRIC","description":"Une carte des points de collecte qui répond en quelques secondes à la question que se posent les habitants."},{"@type":"ListItem","position":22,"url":"https://mmagny.fr/projets.html#ush-boutique","name":"USH · Boutique","description":"Une boutique en ligne intégrée à l'écosystème Drupal de la fédération, et maintenue dans la durée."},{"@type":"ListItem","position":23,"url":"https://mmagny.fr/projets.html#ush-collab","name":"USH · Espaces Collaboratifs","description":"Automatisation de la création d'espaces, centralisation de la maintenance, forte autonomie des équipes métiers."},{"@type":"ListItem","position":24,"url":"https://mmagny.fr/projets.html#unml","name":"UNML","description":"Des pages composées en blocs Gutenberg, un annuaire national alimenté par l'API du réseau, et des ressources ouvertes selon le profil et l'adhésion."},{"@type":"ListItem","position":25,"url":"https://mmagny.fr/projets.html#charot","name":"Charot","description":"Centralisation et fiabilisation des données produits, réduction des opérations manuelles, système d'aide à la décision directement exploitable par les équipes métiers."},{"@type":"ListItem","position":26,"url":"https://mmagny.fr/projets.html#quartiers-plus","name":"Quartiers Plus","description":"Projet en évolution continue avec livraisons mensuelles, en lien direct avec le Product Owner."},{"@type":"ListItem","position":27,"url":"https://mmagny.fr/projets.html#la-madeleine","name":"La Madeleine","description":"Un site mis en page avec Elementor que l'équipe du restaurant tient elle-même, et dont les personnalisations survivent aux mises à jour."}]}}</script><!--/prerender:ld-->
 </head>
@@ -280,10 +265,10 @@
 </main>
 <footer class="wrap"><span>© <span id="year"></span> Mylène Magny, développeuse back-⁠end PHP</span><a class="mono" href="/plan-du-site.html">Plan du site</a><a class="mono" href="/mentions-legales.html">Mentions légales</a><a class="mono" href="/accessibilite.html">Accessibilité : non conforme</a><a class="mono" href="mailto:contact@mmagny.fr">contact@mmagny.fr</a></footer>
 <dialog id="modal" aria-label="Détail du projet"><button class="x" id="mx" type="button" aria-label="Fermer">✕</button><div class="panel" id="mpanel" style="border:0"></div><nav class="pnav" id="pnav" aria-label="Autres projets"></nav></dialog>
-<script src="./assets/js/icons.js?v=20261203"></script>
-<script src="./assets/js/theme.js?v=20261203"></script>
-<script src="./assets/js/projets-data.js?v=20261203"></script>
-<script src="./assets/js/fiche.js?v=20261203"></script>
-<script src="./assets/js/projets.js?v=20261203"></script>
+<script src="./assets/js/icons.js?v=20261203b"></script>
+<script src="./assets/js/theme.js?v=20261203b"></script>
+<script src="./assets/js/projets-data.js?v=20261203b"></script>
+<script src="./assets/js/fiche.js?v=20261203b"></script>
+<script src="./assets/js/projets.js?v=20261203b"></script>
 </body>
 </html>
