@@ -6,12 +6,18 @@
 version: 2
 
 updates:
-  # Les actions tierces du workflow sont épinglées à une version majeure.
+  # Les actions tierces du workflow sont épinglées par SHA (commentaire de version à côté).
   # Une faille dans l'une d'elles s'exécute avec les secrets de déploiement.
   - package-ecosystem: github-actions
     directory: /
+    target-branch: develop
     schedule:
       interval: monthly
+    # Pas de rebase automatique : chacun relance des portes facturées.
+    rebase-strategy: "disabled"
+    groups:
+      actions:
+        patterns: ["*"]
     commit-message:
       prefix: "ci"
     labels:
@@ -21,8 +27,14 @@ updates:
   # incréments de version de correctif, invisibles sans surveillance.
   - package-ecosystem: docker
     directory: /docker/nginx
+    target-branch: develop
     schedule:
       interval: monthly
+    # Pas de rebase automatique : chacun relance des portes facturées.
+    rebase-strategy: "disabled"
+    groups:
+      docker:
+        patterns: ["*"]
     commit-message:
       prefix: "build"
     labels:
