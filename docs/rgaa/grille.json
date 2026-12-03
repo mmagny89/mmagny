@@ -38,6 +38,11 @@
    "id": "accessibilite",
    "titre": "accessibilite",
    "url": "/accessibilite.html"
+  },
+  {
+   "id": "plan",
+   "titre": "plan",
+   "url": "/plan-du-site.html"
   }
  ],
  "exemptions": [],
@@ -78,6 +83,12 @@
     "preuve": "DOM rendu : 0 <img> hors bandeau de consentement ; 2 <img> du bandeau tarteaucitron, tous deux avec alt non vide (alt=\"tarteaucitron.io\" dans un lien, alt=\"Cookies (fenêtre modale)\" dans le bouton #tarteaucitronManager) ; 2 <svg>, tous aria-hidden=\"true\" (aucun porteur d'information) ; 0 canvas, object, embed, area, input[type=image], [role=img]. Playwright 1.65.1 (Chromium) sur le DOM rendu, http://localhost:8089, scripts dans le dossier de travail de l'audit (pw/inv.cjs, pw/inv2.cjs).",
     "remarque": "Les deux images du bandeau sont des composants tiers (tarteaucitron) : leur alt est présent ; leur pertinence relève du 1.3.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "1.2": {
@@ -109,6 +120,12 @@
     "statut": "C",
     "preuve": "2 <svg> sur la page, tous aria-hidden=\"true\", aucun <title>, <desc>, aria-label ni role ; chacun accompagne un texte visible ou un nom accessible (icône dans un lien/bouton nommé par du texte ou aria-label, pastille .tile à côté d'un titre h3/h4, logo svg.logo à côté du <span>Mylène Magny</span>). 0 <img> de décoration, 0 canvas/object/embed/area. Playwright 1.65.1 (Chromium) sur le DOM rendu, http://localhost:8089, scripts dans le dossier de travail de l'audit (pw/inv.cjs, pw/inv2.cjs).",
     "remarque": "Qualification « décoration » faite sur le contexte (texte voisin redondant avec l'icône).",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -142,6 +159,12 @@
     "preuve": "2 images informatives : alt=\"Cookies (fenêtre modale)\" (icône de cadenas orange dans le bouton de gestion des cookies, nom du bouton identique via aria-label) et alt=\"tarteaucitron.io\" (logo bitmap affichant « TARTE AU CITRON », dans un lien nommé par le title « tarteaucitron (nouvelle fenêtre) »). Captures lues pendant l'audit.",
     "remarque": "Pertinence à trancher par un humain : l'alt du logo (« tarteaucitron.io ») diffère du texte affiché dans l'image (« TARTE AU CITRON »). Composant tiers tarteaucitron. Aucune autre image informative sur la page.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "1.4": {
@@ -172,6 +195,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "Aucun CAPTCHA ni image-test : 0 formulaire, 0 input, 0 canvas, 0 object, 0 embed, 0 area sur les 5 pages (DOM rendu) ; les seules images sont l'icône et le logo du bandeau tarteaucitron.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -206,6 +235,12 @@
     "preuve": "Aucun CAPTCHA : 0 formulaire, 0 input sur les 5 pages (DOM rendu, Playwright).",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "1.6": {
@@ -236,6 +271,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "Aucune image porteuse d'information nécessitant une description détaillée : les seules images informatives sont l'icône cookies et le logo tarteaucitron (alt courts suffisants) ; 0 graphique, 0 schéma, 0 canvas, 0 figure sur les 5 pages (DOM rendu).",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -270,6 +311,12 @@
     "preuve": "Aucune description détaillée n'existe (0 longdesc, 0 aria-describedby sur une image, 0 figure) sur les 5 pages ; critère lié au 1.6, non applicable.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "1.8": {
@@ -300,6 +347,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "Aucune image-texte porteuse d'information : la seule image contenant du texte est le logo bitmap « TARTE AU CITRON » du bandeau tarteaucitron (logo : cas particulier exclu) ; le logo mM du site est un <svg> aria-hidden dont le texte est structuré en <text> ; 0 autre image bitmap.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -334,6 +387,12 @@
     "preuve": "0 <figure>, 0 <figcaption>, aucune légende d'image sur les 5 pages (DOM rendu, comptage par querySelectorAll).",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "2.1": {
@@ -364,6 +423,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "0 <iframe> et 0 <frame> dans le DOM rendu des 5 pages (bandeau tarteaucitron refusé puis panneau ouvert, modales <dialog> ouvertes) ; aucun iframe dans le source de site/ (grep 'iframe' sur *.html et *.js hors tarteaucitron et equipage : aucune occurrence).",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -398,6 +463,12 @@
     "preuve": "Aucun cadre : 0 <iframe>, 0 <frame> sur les 5 pages (voir 2.1).",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "3.1": {
@@ -428,6 +499,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "Recherche des informations portées par la couleur : liens dans le texte soulignés (text-decoration-line: underline : contact@mmagny.fr, Défenseur des droits, hostinger.com, « ouvrir le panneau ») ; aucune puce ni état coloré ; pas de page courante marquée dans le nav ; seul le lien de pied de page porte aria-current, sans différence de style. Styles calculés mesurés sous Playwright.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -462,6 +539,12 @@
     "preuve": "Ratios calculés sur styles rendus (couleur du texte avec opacité, fond composé sur la chaîne d'ancêtres), seuils 4,5:1 (<24 px, ou <18,5 px gras) et 3:1 (grands textes), thèmes clair et sombre, bandeau tarteaucitron refusé, panneau cookies ouvert (14 textes, minimum 12,63:1). 0 échec, 0 fond image ou dégradé non tranché. 32 textes ; ratio le plus faible 6,31:1 (clair) / 7,26:1 (sombre). Résultat axe « à vérifier » éclairci : texte <text> du logo svg (blanc sur #0F172A, environ 17:1, logo exclu). Script : pw/contrast2.cjs.",
     "remarque": "Aucun texte en image (hors logo). Mécanisme de contraste (3.2.5) absent car inutile : les deux thèmes sont conformes.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "3.3": {
@@ -493,6 +576,12 @@
     "statut": "C",
     "preuve": "Parcours à la touche Tab de 16 éléments focalisables en thème clair et en thème sombre : anneau de focus 2px solide, ratio contre le fond adjacent au moins 3:1 pour tous (0 échec) ; contours des composants à bordure (bouton thème var(--ctl), champs et boutons de filtre) au moins 3:1 contre le fond ; états survol : bordure var(--php) (5,7:1). Mesures Playwright sur styles calculés (pw/comp.cjs, pw/misc.cjs).",
     "remarque": "Hypothèse : boutons du bandeau tarteaucitron (fond #FFD700 sur blanc, 1,43:1) considérés comme identifiés par leur libellé (noir sur jaune supérieur à 14:1), leur focus (3px pointillé #3D86D8) est à 3,75:1. À confirmer à la relecture.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -526,6 +615,12 @@
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "4.2": {
@@ -557,6 +652,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -590,6 +691,12 @@
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "4.4": {
@@ -621,6 +728,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -654,6 +767,12 @@
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "4.6": {
@@ -685,6 +804,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -718,6 +843,12 @@
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "4.8": {
@@ -749,6 +880,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -782,6 +919,12 @@
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "4.10": {
@@ -813,6 +956,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -846,6 +995,12 @@
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "4.12": {
@@ -877,6 +1032,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -910,6 +1071,12 @@
     "preuve": "Recherche dans le DOM rendu (Chrome, iframe same-origin apres 2,5 s) et dans le HTML servi (curl) : document.querySelectorAll('audio,video,object,embed,iframe,canvas,bgsound,track,source,applet').length = 0 sur les 5 pages ; aucun lien vers .mp3/.mp4/.webm/.ogg/.wav/.m4a/.mov ; aucun <animate>/<set> SVG. Aucun media temporel ni synchronise, aucune application ou animation SVG.",
     "remarque": "Aucun contenu multimedia sur le site.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "5.1": {
@@ -941,6 +1108,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu et le HTML servi : querySelectorAll('table,[role=table],[role=grid],[role=row],th,td').length = 0 sur les 5 pages (curl | grep -c '<table' = 0) ; aucun tableau cree par JavaScript (grep createElement/<table dans site/assets/js = 0) ; aucun display:table dans site.css.",
     "remarque": "Aucun tableau, de donnees ou de mise en forme.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -974,6 +1147,12 @@
     "preuve": "Recherche dans le DOM rendu et le HTML servi : querySelectorAll('table,[role=table],[role=grid],[role=row],th,td').length = 0 sur les 5 pages (curl | grep -c '<table' = 0) ; aucun tableau cree par JavaScript (grep createElement/<table dans site/assets/js = 0) ; aucun display:table dans site.css.",
     "remarque": "Aucun tableau, de donnees ou de mise en forme.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "5.3": {
@@ -1005,6 +1184,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu et le HTML servi : querySelectorAll('table,[role=table],[role=grid],[role=row],th,td').length = 0 sur les 5 pages (curl | grep -c '<table' = 0) ; aucun tableau cree par JavaScript (grep createElement/<table dans site/assets/js = 0) ; aucun display:table dans site.css.",
     "remarque": "Aucun tableau, de donnees ou de mise en forme.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -1038,6 +1223,12 @@
     "preuve": "Recherche dans le DOM rendu et le HTML servi : querySelectorAll('table,[role=table],[role=grid],[role=row],th,td').length = 0 sur les 5 pages (curl | grep -c '<table' = 0) ; aucun tableau cree par JavaScript (grep createElement/<table dans site/assets/js = 0) ; aucun display:table dans site.css.",
     "remarque": "Aucun tableau, de donnees ou de mise en forme.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "5.5": {
@@ -1069,6 +1260,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu et le HTML servi : querySelectorAll('table,[role=table],[role=grid],[role=row],th,td').length = 0 sur les 5 pages (curl | grep -c '<table' = 0) ; aucun tableau cree par JavaScript (grep createElement/<table dans site/assets/js = 0) ; aucun display:table dans site.css.",
     "remarque": "Aucun tableau, de donnees ou de mise en forme.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -1102,6 +1299,12 @@
     "preuve": "Recherche dans le DOM rendu et le HTML servi : querySelectorAll('table,[role=table],[role=grid],[role=row],th,td').length = 0 sur les 5 pages (curl | grep -c '<table' = 0) ; aucun tableau cree par JavaScript (grep createElement/<table dans site/assets/js = 0) ; aucun display:table dans site.css.",
     "remarque": "Aucun tableau, de donnees ou de mise en forme.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "5.7": {
@@ -1133,6 +1336,12 @@
     "statut": "NA",
     "preuve": "Recherche dans le DOM rendu et le HTML servi : querySelectorAll('table,[role=table],[role=grid],[role=row],th,td').length = 0 sur les 5 pages (curl | grep -c '<table' = 0) ; aucun tableau cree par JavaScript (grep createElement/<table dans site/assets/js = 0) ; aucun display:table dans site.css.",
     "remarque": "Aucun tableau, de donnees ou de mise en forme.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -1166,6 +1375,12 @@
     "preuve": "Recherche dans le DOM rendu et le HTML servi : querySelectorAll('table,[role=table],[role=grid],[role=row],th,td').length = 0 sur les 5 pages (curl | grep -c '<table' = 0) ; aucun tableau cree par JavaScript (grep createElement/<table dans site/assets/js = 0) ; aucun display:table dans site.css.",
     "remarque": "Aucun tableau, de donnees ou de mise en forme.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "6.1": {
@@ -1198,6 +1413,12 @@
     "preuve": "DOM rendu, 17 liens <a> (bandeau tarteaucitron compris) listes avec nom accessible (aria-label, texte hors SVG aria-hidden, alt de l'image) : tous explicites (ex. « Voir le site Niout (nouvel onglet) », « Dossier de competences », « contact@mmagny.fr »). Liens SVG : svg aria-hidden, nom porte par le texte. Aucun intitule generique hors le « En savoir plus » du panneau tarteaucitron, replace dans sa ligne de service (« Google Analytics (GA4) ») et dote d'un title explicite. 6.1.5 : script comparant aria-label et texte visible normalise = 0 echec. Memes intitules -> meme href (script de regroupement : 0 intitule a destinations multiples).",
     "remarque": "Jugement de pertinence fait par lecture de la liste complete des liens ; relecture humaine conseillee. Le lien image tarteaucitron.io (composant tiers) a pour nom l'alt « tarteaucitron.io ».",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "6.2": {
@@ -1228,6 +1449,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "DOM rendu : sur 17 liens, 0 sans nom accessible entre <a> et </a> (texte, ou alt de l'<img> dans le lien : le lien tarteaucitron.io a alt='tarteaucitron.io'). Requete : a.textContent apres retrait des svg + alt des img non vides pour chaque a.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1262,6 +1489,12 @@
     "preuve": "Composants controles ou generes par script : bouton de theme (button, aria-label « Changer de theme »), bandeau/panneau tarteaucitron (composant tiers, 49 boutons, role=dialog). Noms et roles natifs releves au DOM.",
     "remarque": "Noms/roles natifs corrects (7.1.3 verifiable) mais 7.1.1 et 7.1.2 demandent un test avec technologie d'assistance (lecteur d'ecran) et le composant tarteaucitron n'a pas ete verifie ainsi. Bouton de theme sans etat expose (pas d'aria-pressed), nom constant. A trancher par un humain avec VoiceOver/NVDA.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "7.2": {
@@ -1292,6 +1525,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "Seuls scripts de la page : theme.js (bascule de theme) et tarteaucitron/Matomo ; curl | grep -c '<noscript' = 0 ; aucun contenu ou fonction n'est remplace par une alternative.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1326,6 +1565,12 @@
     "preuve": "Gestionnaires d'evenement de la page : bouton de theme (button natif) et composant tarteaucitron (49 button natifs, 0 div/span avec onclick ou role=button, 0 element cursor:pointer non natif). 7.3.2 : aucun blur()/outline:none dans site/assets/js (grep) ; focus conserve apres clic sur un bouton du site.",
     "remarque": "Composant tarteaucitron controle au DOM seulement, pas par un parcours clavier complet.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "7.4": {
@@ -1356,6 +1601,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "Aucun script du site n'initie de changement de contexte sur la page : pas de window.open, location.*, submit, ni focus() dans theme.js/competences.js (grep) ; pas de formulaire. Le lien « ouvrir le panneau » (#tarteaucitron, mentions) est un lien utilisateur.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1390,6 +1641,12 @@
     "preuve": "Aucun message de statut genere par script : pas de formulaire ni de filtre, seul theme.js (bascule) ; zones role=status/alert/log/progressbar = 0 dans le DOM hors tarteaucitron.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "8.1": {
@@ -1420,6 +1677,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "curl -s <url> | head -1 renvoie '<!doctype html>' sur les 5 pages, avant <html lang=\"fr\"> ; DOM rendu : document.doctype.name = 'html', publicId et systemId vides (doctype HTML5 valide).",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1454,6 +1717,12 @@
     "preuve": "DOM rendu (iframe Chrome, outerHTML enregistré) passé à html-validate 9 avec .htmlvalidate.json du dépôt : 1 erreur de modèle de contenu, '<div> element is not permitted as content under <span>' (règle element-permitted-content). Le source servi passe `npx html-validate@9 'site/**/*.html'` sans erreur ; 0 id dupliqué dans le DOM rendu.",
     "remarque": "<div class=\"tarteaucitronPartnersList\"> placé dans <span id=\"tarteaucitronDisclaimerAlert\" role=\"paragraph\"> (bandeau injecté par tarteaucitron), sur les 5 pages. Contenu tiers (script tarteaucitron injecté dans le DOM) : exemption à arbitrer par un humain. Contrôle fait avec html-validate, pas avec le validateur W3C Nu : à rejouer avec Nu.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "8.3": {
@@ -1484,6 +1753,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "curl -s <url> | grep -o '<html[^>]*>' : <html lang=\"fr\"> sur les 5 pages (document.documentElement.lang = 'fr').",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1518,6 +1793,12 @@
     "preuve": "lang=\"fr\" est un code BCP 47 valide ; les textes des 5 pages sont rédigés en français (relecture du texte rendu, hors noms propres et code).",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "8.5": {
@@ -1548,6 +1829,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "document.querySelectorAll('title').length = 1 dans le DOM rendu de chacune des 5 pages.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1582,6 +1869,12 @@
     "preuve": "Titres distincts et explicites : accueil « Mylène Magny · Développeuse back-end PHP, Drupal, Symfony » ; projets « Projets · Mylène Magny » ; compétences « Compétences · Mylène Magny » ; mentions « Mentions légales · Mylène Magny » ; accessibilité « Déclaration d'accessibilité · Mylène Magny » (document.title).",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "8.7": {
@@ -1612,6 +1905,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "Texte rendu balayé : seuls éléments non français = sigles et noms propres (RGAA, WCAG, axe-core), exclus par la méthode.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1646,6 +1945,12 @@
     "preuve": "Aucun changement de langue indiqué : querySelectorAll('[lang],[xml\\:lang]') hors #tarteaucitronRoot ne renvoie que <html lang=\"fr\"> sur les 5 pages (le lang=\"fr\" de tarteaucitron est la langue par défaut).",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "8.9": {
@@ -1676,6 +1981,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "DOM rendu : 0 élément de texte vide, 0 <br>, 0 role=presentation.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1710,6 +2021,12 @@
     "preuve": "Aucun attribut dir dans le DOM rendu (grep '\\sdir=\"') et aucun caractère de script de droite à gauche dans le texte (regex [\\u0590-\\u08FF] : 0).",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "9.1": {
@@ -1741,6 +2058,12 @@
     "statut": "NC",
     "preuve": "[9.1.1] Plan de titres du DOM rendu : h1 puis 4 h2, aucun niveau sauté. | [9.1.2] Relecture de tous les titres du DOM rendu : ceux du site sont pertinents ; dans #tarteaucitronRoot, 3 titres de niveau 4 dont un est un paragraphe, et titres doublés (document.querySelectorAll('#tarteaucitronRoot [role=heading]')). | [9.1.3] Balayage des textes courts en gras ou grande taille hors titres dans le DOM rendu : aucun candidat ; les sections sont des h2 ; le seul span est le surtitre au-dessus du h1.",
     "remarque": "[9.1.1] Le panneau tarteaucitron ajoute un h2 visuellement masqué (« Panneau de gestion des cookies ») avant le h1 : voir 9.1.2. | [9.1.2] Panneau tarteaucitron (ouvert via le lien « ouvrir le panneau » ou l'icône cadenas) : <span role=heading aria-level=4> contient une phrase entière (« Ce site utilise des cookies nécessaires à son bon fonctionnement. Ils ne peuvent pas être désactivés. »), et chaque titre h2/h3 existe en double (un <div role=heading> masqué et un <span role=heading> visible, même texte). Contenu tiers (script tarteaucitron injecté dans le DOM) : exemption à arbitrer par un humain. Les titres propres au site sont pertinents.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -1774,6 +2097,12 @@
     "preuve": "[9.2.1] Source (grep -n '<main\\|</main\\|<footer' site/*.html) : <header class=top> > <nav aria-label=Navigation>, un seul <main id=contenu>, mais <footer> ouvert à l'intérieur de <main> (ex. index.html:387 puis </main> en :388 ; mentions-legales.html:182-183) ; document.querySelectorAll('main footer').length = 1 sur les 5 pages. header, nav, main unique et visible : conformes.",
     "remarque": "[9.2.1] Le pied de page est dans <main> : il n'expose pas de landmark contentinfo et la zone de contenu principal englobe le pied de page. Sortir <footer> de <main>.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "9.3": {
@@ -1806,6 +2135,12 @@
     "preuve": "[9.3.1] DOM rendu : la liste de la page est en <ul><li> (1 ul) ; reste la rangée de 3 liens du pied de page (`footer > a.mono` adjacents, sans ul). | [9.3.2] Aucune liste ordonnée : querySelectorAll('ol').length = 0 hors tarteaucitron et aucune séquence numérotée ou chronologique dans le texte rendu. | [9.3.3] Aucun <dl> et aucune liste terme/description dans le texte rendu : querySelectorAll('dl').length = 0.",
     "remarque": "[9.3.1] Une rangée de liens de pied de page est-elle une liste visuelle au sens du critère ? Jugement à arbitrer ; sans CSS les liens se collent (« Mentions légalesAccessibilité : non conformecontact@mmagny.fr »).",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "9.4": {
@@ -1836,6 +2171,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "[9.4.1] Aucune citation : 0 <q>, 0 <blockquote>, 0 guillemet « » “ ” dans le texte rendu (grep sur les extractions) ni dans les .js. | [9.4.2] Aucune citation : 0 <q>, 0 <blockquote>, 0 guillemet « » “ ” dans le texte rendu (grep sur les extractions) ni dans les .js.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1870,6 +2211,12 @@
     "preuve": "[10.1.1] DOM rendu (tarteaucitron compris) : 0 élément parmi basefont, big, blink, center, font, marquee, s, strike, tt, u (script Python HTMLParser sur l'outerHTML rendu). | [10.1.2] DOM rendu (tarteaucitron compris, hors enfants de svg) : 0 attribut parmi align, alink, background, bgcolor, border, cellpadding, cellspacing, char, charoff, clear, color, compact, frameborder, hspace, link, marginheight, marginwidth, text, valign, vlink, vspace, size, width, height (hors img/object/embed/canvas/svg). Les attributs style existent (accueil 59, projets 46) mais ne figurent pas dans la liste de la méthode. | [10.1.3] Texte rendu : 0 double espace ni suite de lettres séparées par des espaces (regex), 0 espace utilisé pour aligner ; mise en page par CSS (grid/flex) ; seule espace insécable = typographie (« 15 ans »).",
     "remarque": "[10.1.2] Les style=\"…\" en ligne (margin-top, color, font-weight) relèvent plutôt de la maintenabilité que de ce test.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "10.2": {
@@ -1900,6 +2247,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "[10.2.1] Feuilles de style et style inline retirés dans un iframe (document.styleSheets[i].disabled = true) : le texte, les titres, liens et listes restent présents. site.css : aucun `content:` textuel (seulement \"\" ) et aucun background-image/url() ; aucun <img>, 100 % des svg sont aria-hidden (décoratifs).",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -1934,6 +2287,12 @@
     "preuve": "[10.3.1] Ordre du DOM relu feuilles de style désactivées (body.innerText) : suit l'ordre visuel (en-tête, contenu, pied de page) ; site.css n'inverse l'ordre que pour .frise en mobile (column-reverse, années en texte) et `nav{order:3}` en mobile. Le panneau tarteaucitron, désactivé en CSS, s'affiche en tête de page.",
     "remarque": "[10.3.1] Sans CSS, les groupes de pastilles et de liens du pied de page se collent (voir 9.3.1) ; cela ne touche pas l'ordre de lecture.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "10.4": {
@@ -1966,6 +2325,12 @@
     "preuve": "[10.4.1] Zoom 200 % émulé par iframe de 640 px de large (équivalent d'un écran de 1280 px à 200 %) : docScrollWidth 640/640, 0 élément hors du cadre (hors nav), 0 texte rogné (overflow hidden/clip). meta viewport sans maximum-scale ni user-scalable. Polices en px/rem, redimensionnables au zoom navigateur. | [10.4.2] Zoom 200 % émulé par iframe de 640 px de large (équivalent d'un écran de 1280 px à 200 %) : docScrollWidth 640/640, 0 élément hors du cadre (hors nav), 0 texte rogné (overflow hidden/clip). meta viewport sans maximum-scale ni user-scalable. Polices en px/rem, redimensionnables au zoom navigateur.",
     "remarque": "[10.4.1] Mesure faite par émulation de largeur, pas par le zoom natif de Chrome (non pilotable ici). | [10.4.2] Mesure faite par émulation de largeur, pas par le zoom natif de Chrome (non pilotable ici).",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "10.5": {
@@ -1996,6 +2361,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "[10.5.1] body déclare background (var(--bg)) et color (var(--fg)) : tout texte coloré (.chip.ia, .hero h1 em, .status…) hérite d'une couleur de fond déclarée. | [10.5.2] Tout élément avec background-color propre (.chip, .card, .term, .contact, .status…) déclare ou hérite color (body color: var(--fg)) ; relecture de site.css (267 lignes). | [10.5.3] Aucun background-image : getComputedStyle(e).backgroundImage !== 'none' sur tous les éléments rendus (tarteaucitron compris) : 0 ; site.css : 0 url().",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2030,6 +2401,12 @@
     "preuve": "[10.6.1] Liens du DOM rendu hors nav/skip/logo/boutons-liens : getComputedStyle(a).textDecorationLine contient underline pour 100 % (accueil, projets 3, compétences 37, mentions 9, accessibilité 5 liens) ; les liens sans soulignement sont les entrées du menu (<nav>), le lien d'évitement, le logo et les `a.btn` encadrés, dont la nature est évidente.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "10.7": {
@@ -2060,6 +2437,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "[10.7.1] 16 éléments focalisables : e.focus() → :focus-visible vrai, outline 2 px solid var(--php), contraste anneau/fond ≥ 3:1 en thèmes clair et sombre ; cartes `.card.link` : anneau porté par la carte via :has(.more:focus-visible). Panneau tarteaucitron : anneau 3 px pointillé rgb(61,134,216), 3,75:1 à 5,07:1.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2094,6 +2477,12 @@
     "preuve": "[10.8.1] Contenus cachés du DOM rendu (hidden, aria-hidden, display:none, visibility:hidden, .sr-only) : svg décoratifs aria-hidden (accueil 131, projets 94, compétences 22, mentions 2, accessibilité 2), div.icons aria-hidden (accueil), .sr-only (suffixes « (nouvel onglet) », h2 « Liste des projets »), dialog fermés, p#pempty hidden (affiché par filtre), nav#pnav vide ; aucun élément focalisable dans un aria-hidden.",
     "remarque": "[10.8.1] Panneau tarteaucitron : masqué jusqu'à l'ouverture par action de l'utilisateur.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "10.9": {
@@ -2124,6 +2513,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "[10.9.1] Texte rendu relu, plus recherche de renvois sensoriels (ci-dessus, à droite, rond, couleur…) : un seul renvoi, « ci-dessous » (mentions-legales.html). Aucune information distinguée seulement par forme, taille ou position repérée (relecture des captures). | [10.9.2] Aucune image informative : 0 <img> dans le source, 0 canvas/object/embed ; tous les svg du DOM rendu sont aria-hidden=\"true\" (décoratifs) : regex '<svg' sans aria-hidden = 0. | [10.9.4] Aucune image informative : 0 <img> dans le source, 0 canvas/object/embed ; tous les svg du DOM rendu sont aria-hidden=\"true\" (décoratifs) : regex '<svg' sans aria-hidden = 0. | [10.9.3] Aucun média temporel : 0 video, audio, iframe, object dans le DOM rendu.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2158,6 +2553,12 @@
     "preuve": "[10.10.1] Aucune information donnée seulement par forme, taille ou position (voir 10.9.1). | [10.10.2] Aucune image informative : 0 <img> dans le source, 0 canvas/object/embed ; tous les svg du DOM rendu sont aria-hidden=\"true\" (décoratifs) : regex '<svg' sans aria-hidden = 0. | [10.10.4] Aucune image informative : 0 <img> dans le source, 0 canvas/object/embed ; tous les svg du DOM rendu sont aria-hidden=\"true\" (décoratifs) : regex '<svg' sans aria-hidden = 0. | [10.10.3] Aucun média temporel : 0 video, audio, iframe, object dans le DOM rendu.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "10.11": {
@@ -2189,6 +2590,12 @@
     "statut": "NC",
     "preuve": "[10.11.1] Iframe de 320 px de large : 4 liens du menu (IA, Côté perso, Ma recherche, Contact) à droite=332, 428, 541, 617 > 320 ; le reste de la page et la fiche (dialog 282 px) ne débordent pas. | [10.11.2] Contenu à sens de lecture horizontal (français, 0 caractère de droite à gauche ni écriture verticale, writing-mode absent de site.css) : le critère concerne le contenu à sens de lecture vertical.",
     "remarque": "[10.11.1] À 320 px, nav (overflow-x:auto, site.css:60) fait scrollWidth 593 pour clientWidth 268 : seuls Compétences, Projets et Parcours sont visibles, IA, Côté perso, Ma recherche et Contact exigent un défilement horizontal du menu (document.documentElement.scrollWidth = 320, donc pas de défilement de page). Le menu devrait passer à la ligne ou se replier.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -2222,6 +2629,12 @@
     "preuve": "[10.12.1] Feuille injectée `*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important} p{margin-bottom:2em!important}` dans des iframes de 1280 et 390 px : 0 texte rogné (overflow hidden + scroll > client), docScrollWidth = largeur de l'iframe, aucun débordement ; fiche de projet ouverte à 640 px : 0 débordement.",
     "remarque": "[10.12.1] Seul écart relevé, à 320 px avec espacement forcé : le bouton « Suivant » de la fiche dépasse de 27 px la fenêtre (icône flèche rognée, libellé lisible) et `.nw` « back-end PHP » rend la page de 352 px sur l'accueil. Le filigrane `.ia-band` déborde en 1280 comme sans espacement : svg décoratif.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "10.13": {
@@ -2252,6 +2665,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "[10.13.1] Aucun contenu additionnel au survol ou au focus : site.css ne contient que 7 règles :hover (couleur, bordure, translateY), aucune ne révèle de contenu ; 0 écouteur mouse*/focus*/pointer* dans site/assets/js ; DOM sans role=tooltip, popover, aria-haspopup, aria-expanded ni <details> ; seul title=\"Changer de thème\" (infobulle du navigateur, exclue). | [10.13.2] Aucun contenu additionnel au survol ou au focus : site.css ne contient que 7 règles :hover (couleur, bordure, translateY), aucune ne révèle de contenu ; 0 écouteur mouse*/focus*/pointer* dans site/assets/js ; DOM sans role=tooltip, popover, aria-haspopup, aria-expanded ni <details> ; seul title=\"Changer de thème\" (infobulle du navigateur, exclue). | [10.13.3] Aucun contenu additionnel au survol ou au focus : site.css ne contient que 7 règles :hover (couleur, bordure, translateY), aucune ne révèle de contenu ; 0 écouteur mouse*/focus*/pointer* dans site/assets/js ; DOM sans role=tooltip, popover, aria-haspopup, aria-expanded ni <details> ; seul title=\"Changer de thème\" (infobulle du navigateur, exclue).",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2286,6 +2705,12 @@
     "preuve": "[10.14.1] Aucun contenu additionnel au survol ou au focus : site.css ne contient que 7 règles :hover (couleur, bordure, translateY), aucune ne révèle de contenu ; 0 écouteur mouse*/focus*/pointer* dans site/assets/js ; DOM sans role=tooltip, popover, aria-haspopup, aria-expanded ni <details> ; seul title=\"Changer de thème\" (infobulle du navigateur, exclue). | [10.14.2] Aucun contenu additionnel au survol ou au focus : site.css ne contient que 7 règles :hover (couleur, bordure, translateY), aucune ne révèle de contenu ; 0 écouteur mouse*/focus*/pointer* dans site/assets/js ; DOM sans role=tooltip, popover, aria-haspopup, aria-expanded ni <details> ; seul title=\"Changer de thème\" (infobulle du navigateur, exclue).",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "11.1": {
@@ -2316,6 +2741,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2350,6 +2781,12 @@
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "11.3": {
@@ -2380,6 +2817,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2414,6 +2857,12 @@
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "11.5": {
@@ -2444,6 +2893,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2478,6 +2933,12 @@
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "11.7": {
@@ -2508,6 +2969,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2542,6 +3009,12 @@
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "11.9": {
@@ -2572,6 +3045,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2606,6 +3085,12 @@
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "11.11": {
@@ -2636,6 +3121,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2670,6 +3161,12 @@
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
     "remarque": "",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "11.13": {
@@ -2700,6 +3197,12 @@
    "accessibilite": {
     "statut": "NA",
     "preuve": "DOM rendu (Chrome, iframe 1280x800, 1,5 s après chargement) : document.querySelectorAll('form,input,select,textarea').length = 0 ; aucun formulaire ni champ de saisie sur la page.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -2734,6 +3237,12 @@
     "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
     "remarque": "Un seul système de navigation (le menu) : ni plan du site ni moteur de recherche. Sur projets, le champ #q filtre la liste de projets, ce n'est pas un moteur de recherche du site. Aucun cas particulier applicable (site de 5 pages, pas un processus).",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "12.2": {
@@ -2765,6 +3274,12 @@
     "statut": "C",
     "preuve": "Mesure sur les 5 pages (iframe 1280 px) : signature du menu identique (mêmes 7 libellés et liens, même ordre) ; rectangle de header nav identique x,y,largeur = 555,16,593 ; logo en 80,16 ; pied de page de même structure.",
     "remarque": "Mesuré à 1280 px. aria-current seul varie.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -2798,6 +3313,12 @@
     "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
     "remarque": "Objet absent.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "12.4": {
@@ -2829,6 +3350,12 @@
     "statut": "NA",
     "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
     "remarque": "Objet absent.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -2862,6 +3389,12 @@
     "preuve": "Menu header nav aria-label=Navigation : 7 liens (Compétences, Projets, Parcours, IA, Côté perso, Ma recherche, Contact). Pied de page : Mentions légales, Accessibilité, courriel. Aucune page plan du site (aucun lien dont l'URL ou le libellé contient plan/sitemap ; sitemap.xml n'est que pour les robots), aucun moteur de recherche (role=search, input type=search dans le header : 0).",
     "remarque": "Objet absent.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "12.6": {
@@ -2893,6 +3426,12 @@
     "statut": "NC",
     "preuve": "footer est un enfant de main#contenu sur cette page (DOM rendu : footer.closest('main') = MAIN) : il n'a pas le rôle contentinfo (HTML-AAM : footer descendant de main = générique). Zones : header enfant direct de body (rôle banner), nav aria-label=Navigation, main (rôle main) sont des landmarks ; le pied de page n'a ni rôle, ni titre, ni lien d'évitement ou d'accès rapide.",
     "remarque": "Zone de pied de page non atteignable ni évitable (pas de landmark contentinfo). Correctif : sortir le footer de main (le placer après la balise fermante).",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -2926,6 +3465,12 @@
     "preuve": "Chrome, DOM rendu : premier enfant de header.top = a.skip href=#contenu « Aller au contenu » ; main#contenu tabindex=-1 présent ; a.skip masqué hors focus (top:-60px) et visible au focus (rect 20,16,157x50, mesuré sur chaque page). Clavier réel sur accueil : Tab 1 = bouton du gestionnaire de cookies (#tarteaucitronManager), Tab 2 = lien d'évitement, Entrée => focus sur MAIN#contenu.",
     "remarque": "Le bandeau tarteaucitron (placé en tête de body) passe avant : à la première visite il est modal et reçoit le focus (3 boutons, qu'on quitte avec Tout refuser), puis le bouton d'icône cookies est le premier arrêt de tabulation et le lien d'évitement le deuxième. Le test RGAA 12.7.1 n'exige pas qu'il soit premier : conforme, mais l'heuristique axe du rapport (premier élément atteint) le signale ; amélioration possible : placer l'icône après le lien d'évitement. Clavier réel testé sur accueil (sans bandeau) et projets (avec bandeau) ; les autres pages ont le même balisage.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "12.8": {
@@ -2957,6 +3502,12 @@
     "statut": "NE",
     "preuve": "Pas de tabindex positif (0 sur les 5 pages). Ordre = ordre du code ; mesure des positions : peu de retours en arrière visuels (accueil 1, competences 3 en colonnes de grille). Sur toutes les pages, le premier arrêt est le bouton cookies (#tarteaucitronManager, fixé en bas à droite) avant le lien d'évitement en haut.",
     "remarque": "Cohérence de l'ordre de tabulation : jugement humain (bouton cookies fixé en bas à droite atteint en premier, grilles en colonnes). À trancher en relecture.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -2990,6 +3541,12 @@
     "preuve": "Clavier réel (projets) : bandeau modal, Tab cycle sur Tout accepter, Tout refuser, Personnaliser ; Entrée sur Tout refuser ferme le bandeau. Fenêtre <dialog> de projet : Tab cycle ✕, Précédent, Suivant ; Échap ferme et rend le focus au bouton d'origine (BUTTON onera). Panneau cookies : ouvert au clavier, Échap le ferme et rend le focus à #tarteaucitronManager. Aucun gestionnaire keydown sauf ArrowLeft/Right sur le dialog, sans preventDefault bloquant.",
     "remarque": "Pages sans widget particulier (mentions, accessibilite) : seuls liens, thème et bandeau, même composant.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "12.10": {
@@ -3021,6 +3578,12 @@
     "statut": "NA",
     "preuve": "Source : grep accesskey = 0 ; seul écouteur clavier du site : fiche.js, modal keydown sur ArrowRight/ArrowLeft (touches de navigation, pas des caractères) dans la fenêtre ouverte uniquement ; aucun keypress/keyup.",
     "remarque": "Objet absent : aucun raccourci à une seule touche caractère.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -3054,6 +3617,12 @@
     "preuve": "Contenus additionnels : fenêtres <dialog> (accueil, projets) et panneau cookies (toutes pages) à l'activation ; contenus atteignables au clavier (mesuré à la touche Tab : ✕, Précédent, Suivant ; Fermer, Tout accepter, Tout refuser, Gestion des services…). Aucun contenu au survol (CSS :hover limité à couleur/transform, grep) ; seul title natif sur le bouton de thème, sans contenu interactif.",
     "remarque": "Pour mentions et accessibilite : uniquement le panneau cookies, vérifié clavier sur projets (même composant).",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "13.1": {
@@ -3086,6 +3655,12 @@
     "preuve": "grep site/assets/js et pages : setTimeout/setInterval = 0 hors bibliothèque tarteaucitron ; meta http-equiv (refresh) = 0 ; pas de session, pas de redirection ni de contenu à durée limitée. Bandeau cookies resté affiché sans limite au cours des tests.",
     "remarque": "Objet absent : aucune limite de temps modifiant le contenu.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "13.2": {
@@ -3116,6 +3691,12 @@
    "accessibilite": {
     "statut": "C",
     "preuve": "grep window.open dans site/assets/js = 0 ; liens target=_blank présents uniquement en action utilisateur (clic) et annoncés « nouvel onglet » / « nouvelle fenêtre » dans le nom accessible (y compris les 3 liens tarteaucitron) ; aucune ouverture au chargement.",
+    "remarque": "",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
     "remarque": "",
     "source": "ia"
    }
@@ -3150,6 +3731,12 @@
     "preuve": "DOM rendu : a[download], a[href$=.pdf|.doc|.docx|.xls|.xlsx|.odt] = 0 sur la page.",
     "remarque": "Objet absent : aucun document bureautique en téléchargement.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "13.4": {
@@ -3181,6 +3768,12 @@
     "statut": "NA",
     "preuve": "Site : un seul document en téléchargement (CV PDF, accueil), sans version alternative distincte ; autres pages : 0 document.",
     "remarque": "Objet absent : pas de document ayant une version accessible distincte. Voir 13.3.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -3214,6 +3807,12 @@
     "preuve": "Texte rendu des 5 pages : aucun émoticône ni art ASCII (regex emoji et syntaxes : 0 occurrence). Le bandeau tarteaucitron affiche par CSS ::before de .tarteaucitronAlertBigTop le contenu « ☝️ 🍪 » (computed style content), sans alternative.",
     "remarque": "Emojis décoratifs générés par la bibliothèque tierce ; leur restitution par lecteur d'écran et la nécessité d'une alternative sont à juger à la main.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "13.6": {
@@ -3245,6 +3844,12 @@
     "statut": "NE",
     "preuve": "Voir 13.5 : seul contenu de ce type = « ☝️ 🍪 » du bandeau tarteaucitron, sans alternative propre.",
     "remarque": "Dépend de 13.5.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -3278,6 +3883,12 @@
     "preuve": "document.getAnimations().length = 0 sur la page ; aucun flash ni changement brusque de luminosité hors action de l'utilisateur (le changement de thème est déclenché par l'utilisateur).",
     "remarque": "Objet absent.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "13.8": {
@@ -3309,6 +3920,12 @@
     "statut": "NA",
     "preuve": "document.getAnimations().length = 0 ; aucun contenu en mouvement ni clignotant, aucun média animé (0 video/audio/canvas/marquee/iframe).",
     "remarque": "Objet absent.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -3342,6 +3959,12 @@
     "preuve": "Mesure DOM (iframes) en 1280x800, 390x844 (portrait) et 844x390 (paysage) : documentElement.scrollWidth - clientWidth = 0 dans les trois cas sur les 5 pages ; aucune media query orientation dans site.css (grep), aucun screen.orientation dans les scripts.",
     "remarque": "Pas de verrouillage d'orientation ; lisibilité visuelle en paysage non revue par capture.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "13.10": {
@@ -3373,6 +3996,12 @@
     "statut": "NA",
     "preuve": "grep site/assets/js et pages : touch*, pointer*, drag, wheel, gesture, swipe = 0 (les occurrences de « drag » sont des mots comme cadrage). Les seules interactions sont des clics, saisies et touches fléchées.",
     "remarque": "Objet absent : aucune fonctionnalité par geste complexe.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   },
@@ -3406,6 +4035,12 @@
     "preuve": "Les actions sont déclenchées par click (4 addEventListener click, 4 onclick, 1 oninput) sur des liens et boutons natifs, donc à la levée du pointeur ; mousedown/mouseup/pointerdown/touchstart = 0 dans le code du site. Une pression suivie d'un déplacement hors de la cible annule l'action (comportement natif).",
     "remarque": "Bandeau et panneau tarteaucitron : boutons natifs à onclick.",
     "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
+    "source": "ia"
    }
   },
   "13.12": {
@@ -3437,6 +4072,12 @@
     "statut": "NA",
     "preuve": "grep devicemotion, deviceorientation, accelerometer = 0 dans site/assets/js et les pages.",
     "remarque": "Objet absent : aucune fonctionnalité par mouvement de l'appareil.",
+    "source": "ia"
+   },
+   "plan": {
+    "statut": "NE",
+    "preuve": "",
+    "remarque": "",
     "source": "ia"
    }
   }
