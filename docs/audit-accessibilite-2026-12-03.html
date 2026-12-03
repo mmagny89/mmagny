@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Audit d'accessibilité · mmagny.fr · 2026-12-03</title>
+<style>
+/* Jetons repris de site/assets/css/site.css (palette claire et sombre). Polices : pile système,
+   les polices du site sont servies par un tiers et le rapport reste autonome. */
+:root {
+  --bg: #F5F5F1;
+  --fg: #16181D;
+  --muted: #555A67;
+  --panel: #FFFFFF;
+  --line: #D9D9D0;
+  --accent: #4F5BA6;
+  --ok: #2F7D4F;
+  --warn: #A25205;
+  --ko: #A1232B;
+  --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: ui-monospace, Menlo, Consolas, monospace;
+  --radius: 8px;
+  --measure: 62rem;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0E1015; --fg: #ECEDF1; --muted: #9AA0AE; --panel: #151821; --line: #272C39; --accent: #9AA6F2; --ok: #6CCB92; --warn: #F0A449; --ko: #FF8A90; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 1rem/1.6 var(--font); }
+.skip { position: absolute; left: 12px; top: -60px; background: var(--fg); color: var(--bg); padding: 12px 18px; border-radius: var(--radius); z-index: 10; }
+.skip:focus { top: 8px; }
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+header, main, footer { max-width: var(--measure); margin-inline: auto; padding-inline: max(16px, env(safe-area-inset-left)); }
+header { padding-block: 40px 16px; border-bottom: 1px solid var(--line); }
+header p { margin: 4px 0; color: var(--muted); }
+h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 8px; letter-spacing: -.02em; }
+h2 { font-size: 1.4rem; margin: 40px 0 12px; padding-top: 8px; }
+h3 { font-size: 1.1rem; margin: 24px 0 8px; }
+.alerte { background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--warn); border-radius: var(--radius); padding: 14px 18px; margin: 20px 0; }
+.alerte strong:first-child { display: block; margin-bottom: 4px; }
+.resume { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 16px 0; padding: 0; list-style: none; }
+.resume li { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+.resume b { display: block; font-size: 1.8rem; line-height: 1.1; }
+.tableau { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+caption { text-align: left; font-weight: 600; padding-bottom: 6px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+thead th { background: var(--panel); }
+code { font: .88em var(--mono); background: var(--panel); padding: 1px 5px; border-radius: 4px; }
+.etat { font-weight: 600; white-space: nowrap; }
+.etat.corrige { color: var(--ok); } .etat.a-corriger { color: var(--ko); } .etat.confirmer, .etat.faux { color: var(--warn); }
+.grav { font-weight: 600; text-transform: uppercase; font-size: .78rem; letter-spacing: .04em; }
+ul.checks { list-style: none; padding: 0; }
+ul.checks li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+ul.checks input { width: 20px; height: 20px; margin-right: 10px; vertical-align: -4px; }
+footer { padding-block: 32px 56px; color: var(--muted); font-size: .88rem; border-top: 1px solid var(--line); margin-top: 48px; }
+@media print { .skip { display: none; } body { background: #fff; color: #000; } a { color: #000; } tr { break-inside: avoid; } h2 { break-after: avoid; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header>
+  <p>mmagny.fr · Audit d'accessibilité</p>
+  <h1>Rapport d'audit d'accessibilité</h1>
+  <p>Date : <time datetime="2026-12-03">3 décembre 2026</time> · Référentiel : RGAA 4.1.2 (WCAG 2.2 AA pour la construction)</p>
+  <p>Environnement : local (conteneur de développement, port 8089) · Outils : axe-core 4.14.0, Playwright 1.65.1 (Chromium)</p>
+</header>
+
+<main id="contenu" tabindex="-1">
+
+<div class="alerte" role="note">
+  <strong>Audit partiel</strong>
+  Mesure automatisée seule, plus la lecture du code des éléments signalés. Aucun taux de conformité n'est annoncé : la revue manuelle (section 5) n'est pas faite. Le site est déclaré « non conforme » sur sa page de déclaration, à défaut d'audit complet.
+</div>
+
+<section aria-labelledby="s1"><h2 id="s1">1. Périmètre</h2>
+  <p>Cinq pages : l'accueil (<code>/</code>), <code>/projets.html</code>, <code>/competences.html</code>, <code>/equipage/</code> et <code>/accessibilite.html</code>. L'accueil et les deux pages de contenu portent les gabarits et les composants du site (en-tête, navigation, modales, bandeau de consentement). <code>/equipage/</code> est un plan illustré en SVG, volontairement non indexé. La page de déclaration a été ajoutée pendant l'audit.</p>
+  <p>Hors périmètre : contact et mentions légales (ces pages n'existent pas), les modales de projets ouvertes, le site en production, les états du bandeau de consentement après choix.</p>
+</section>
+
+<section aria-labelledby="s2"><h2 id="s2">2. Synthèse</h2>
+  <ul class="resume">
+    <li><b>0</b> critique</li><li><b>1</b> élevé</li><li><b>6</b> moyens</li><li><b>0</b> faible</li><li><b>5</b> info</li>
+  </ul>
+  <p>Avant correction (4 pages) : 0 critique, 5 élevés, 6 moyens, 0 faible, 6 info. Après correction (5 pages, rejeu du 3 décembre 2026) : 0 critique, 1 élevé, 6 moyens, 0 faible, 5 info. Les constats restants ne sont pas des réussites : un élevé laissé volontairement ouvert, six à confirmer au clavier ou à l'écran, cinq lots de contrastes à trancher à la main.</p>
+</section>
+
+<section aria-labelledby="s3"><h2 id="s3">3. Constats</h2>
+  <section class="tableau" tabindex="0" aria-label="Tableau des constats, défilement horizontal possible">
+  <table>
+    <caption>Constats, classés par gravité</caption>
+    <thead><tr><th scope="col">Gravité</th><th scope="col">Page</th><th scope="col">Critère RGAA probable</th><th scope="col">Constat</th><th scope="col">État</th><th scope="col">Preuve</th></tr></thead>
+    <tbody>
+      <tr><td class="grav">élevé</td><td><code>/equipage/</code></td><td>3.2</td><td>Contraste insuffisant sur le bouton <code>#b-tng</code> non pressé : il est atténué par <code>opacity</code>.</td><td class="etat a-corriger">À corriger</td><td><code>76770ef459c7</code>, toujours présent au rejeu. Laissé de côté volontairement.</td></tr>
+      <tr><td class="grav">élevé</td><td>4 pages</td><td>à rattacher</td><td>Nom accessible du lien <code>.brand</code> différent de son texte visible.</td><td class="etat corrige">Corrigé</td><td><code>883b913b7099</code> absent du rejeu (retrait de l'<code>aria-label</code>).</td></tr>
+      <tr><td class="grav">élevé</td><td><code>/equipage/</code></td><td>à rattacher</td><td>Nom accessible de 10 stations <code>g[data-i]</code> différent du texte visible : le texte visible était « ParisTransport », sans espace.</td><td class="etat corrige">Corrigé</td><td><code>cd06630a59aa</code> absent du rejeu. Source corrigée dans la bibliothèque (commit <code>3238bdd</code>).</td></tr>
+      <tr><td class="grav">moyen</td><td><code>/equipage/</code></td><td>10.7</td><td>Focus peut-être invisible sur 8 éléments <code>g</code> parmi les 12 premiers. Le CSS affiche un anneau <code>.ring</code> au focus ; le constat vient d'une heuristique.</td><td class="etat confirmer">À confirmer à l'écran</td><td><code>b52f0d257a5c</code></td></tr>
+      <tr><td class="grav">moyen</td><td>5 pages</td><td>12.7</td><td>Le premier élément atteint au clavier n'est pas le lien d'évitement. Hypothèse : le bandeau de consentement, placé en tête volontairement (<code>bodyPosition: top</code>), reçoit le focus avant lui.</td><td class="etat confirmer">À confirmer au clavier</td><td><code>82fb5bb814fe</code>. Hypothèse non vérifiée.</td></tr>
+      <tr><td class="grav">moyen</td><td><code>/</code></td><td>déclaration (hors numérotation)</td><td>Aucun lien « Accessibilité » sur l'accueil.</td><td class="etat corrige">Corrigé</td><td><code>6f1d5cd313ea</code> absent du rejeu. Page <code>/accessibilite.html</code> et lien en pied de page ajoutés.</td></tr>
+      <tr><td class="grav">info</td><td><code>/equipage/</code></td><td>9.2 (bonne pratique)</td><td>Aucun <code>&lt;main&gt;</code> (le seul était caché) et contenus hors repères (<code>.retour</code>, <code>.intro</code>, <code>.foot</code>).</td><td class="etat corrige">Corrigé</td><td><code>d2aa7be5cff7</code> et <code>61bd87362563</code> absents du rejeu.</td></tr>
+      <tr><td class="grav">info</td><td>5 pages</td><td>3.2</td><td>Contrastes que l'outil ne sait pas trancher : 4 éléments sur <code>/</code>, 21 sur <code>/equipage/</code>, 1 sur chacune des trois autres pages.</td><td class="etat confirmer">À vérifier à la main</td><td><code>4e872b98cf29</code>, <code>b267578e775c</code>, <code>c1bd528ad293</code></td></tr>
+    </tbody>
+  </table>
+  </section>
+</section>
+
+<section aria-labelledby="s4"><h2 id="s4">4. Faux positifs et constats acceptés</h2>
+  <p>Aucun constat n'est classé faux positif à ce stade : la cause de ceux qui restent n'a pas été vérifiée à l'écran. Aucune ligne n'a été ajoutée à <code>docs/rgaa-baseline.txt</code> ; elle est écrite par l'humain, avec la raison.</p>
+</section>
+
+<section aria-labelledby="s5"><h2 id="s5">5. Revue manuelle</h2>
+  <p>Cases vides : personne n'a encore vérifié. Une case ne se coche qu'avec une mesure ou un constat daté.</p>
+  <h3>Accueil, projets, compétences, déclaration</h3>
+  <ul class="checks">
+    <li><label><input type="checkbox"> Navigation au clavier complète, sans piège, ordre logique, y compris modales (fermeture avec Échap)</label></li>
+    <li><label><input type="checkbox"> Premier élément atteint au clavier : bandeau de consentement, puis lien d'évitement (confirme ou infirme l'hypothèse)</label></li>
+    <li><label><input type="checkbox"> Focus visible sur tous les éléments</label></li>
+    <li><label><input type="checkbox"> Zoom 200 % sans perte de contenu</label></li>
+    <li><label><input type="checkbox"> Lecteur d'écran (VoiceOver) : parcours de l'accueil sans regarder l'écran</label></li>
+    <li><label><input type="checkbox"> Contrastes non tranchés par l'outil (4 sur l'accueil, 1 par page de contenu)</label></li>
+    <li><label><input type="checkbox"> Alternatives textuelles pertinentes, titres hiérarchisés, titres de modales remplis par le script</label></li>
+  </ul>
+  <h3>/equipage/</h3>
+  <ul class="checks">
+    <li><label><input type="checkbox"> Focus visible sur les 10 stations du plan, au clavier</label></li>
+    <li><label><input type="checkbox"> Lecteur d'écran : chaque station annoncée avec son nom et son poste</label></li>
+    <li><label><input type="checkbox"> Les 21 contrastes non tranchés</label></li>
+    <li><label><input type="checkbox"> Contraste du bouton <code>#b-tng</code> après correction</label></li>
+    <li><label><input type="checkbox"> Animation de la démonstration : bouton de pause, respect de <code>prefers-reduced-motion</code></label></li>
+  </ul>
+</section>
+
+<section aria-labelledby="s6"><h2 id="s6">6. Limites</h2>
+  <p>Axe-core et les contrôles d'agence ne couvrent qu'une minorité des 106 critères. Non couverts : multimédia, sens des alternatives textuelles, ordre de lecture, comportement des modales et du bandeau de consentement, tous les états interactifs, l'usage réel au lecteur d'écran. Mesure faite en local : le comportement de la production (en-têtes, cache, bandeau tiers) peut différer.</p>
+</section>
+
+<section aria-labelledby="s7"><h2 id="s7">7. Déclaration d'accessibilité</h2>
+  <p>État annoncé : « Accessibilité : non conforme », avec un lien en pied de page de l'accueil, de <code>/projets.html</code>, de <code>/competences.html</code> et de la déclaration. La page <code>/equipage/</code> n'a pas de pied de page ni de lien. Cohérence avec ce rapport : oui, aucun taux n'est annoncé, et la déclaration cite <code>/equipage/</code> comme contenu en cours de vérification. Date de la déclaration : 3 décembre 2026. Le texte de la déclaration est à relire par la personne responsable du site.</p>
+</section>
+
+<section aria-labelledby="s8"><h2 id="s8">8. Actions</h2>
+  <ol>
+    <li>Corriger le contraste de <code>#b-tng</code> et rejouer l'audit.</li>
+    <li>Parcourir l'accueil au clavier pour trancher le lien d'évitement ; en cas de faux positif, ajouter l'empreinte <code>82fb5bb814fe</code> à la baseline avec la raison.</li>
+    <li>Confirmer le focus des stations de <code>/equipage/</code> à l'écran.</li>
+    <li>Passer les contrastes non tranchés (28 éléments) à la main, en commençant par <code>/equipage/</code>.</li>
+    <li>Réaliser la revue manuelle de la section 5 avant tout taux ou état « partiellement conforme ».</li>
+    <li>Ajouter un lien « Accessibilité » à <code>/equipage/</code>, au moment de sa mise en index.</li>
+  </ol>
+</section>
+
+</main>
+<footer>Rapport établi à partir de <code>audit-rgaa.sh</code> et d'une revue manuelle partielle. Il ne vaut pas déclaration de conformité.</footer>
+</body>
+</html>
