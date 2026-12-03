@@ -94,10 +94,10 @@ nav a[aria-current="page"]{color:var(--fg);background:var(--surface2)}
 .hero .tags{margin-block:24px 28px}
 @media(max-width:860px){.hero{grid-template-columns:1fr;gap:32px;padding-block:40px 40px}}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;margin-bottom:20px}
-.facts div{padding:22px;border-right:1px solid var(--line);color:var(--muted);font-size:.95rem}
-.facts div:last-child{border:0}
+.facts li{padding:22px;border-right:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.facts li:last-child{border:0}
 .facts b{font:800 1.9rem/1 var(--f-display);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--fg);margin-right:.3em}
-@media(max-width:620px){.facts{grid-template-columns:1fr}.facts div{border-right:0;border-bottom:1px solid var(--line)}.facts div:last-child{border:0}}
+@media(max-width:620px){.facts{grid-template-columns:1fr}.facts li{border-right:0;border-bottom:1px solid var(--line)}.facts li:last-child{border:0}}
 
 .grid2,.grid3,.grid4{display:grid;gap:20px}
 .grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}.grid4{grid-template-columns:repeat(4,1fr)}
@@ -121,8 +121,8 @@ button.card:hover{border-color:var(--php);transform:translateY(-2px)}
 .ia-band{background:var(--surface);border-block:1px solid var(--line)}
 .ia-band .label.ia{color:var(--ia)}
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-block:8px 36px}
-.flow>div{padding:16px 0 0;border-top:3px solid var(--line)}
-.flow>div.h{border-top-color:var(--php)}.flow>div.m{border-top-color:var(--ia)}
+.flow>li{padding:16px 0 0;border-top:3px solid var(--line)}
+.flow>li.h{border-top-color:var(--php)}.flow>li.m{border-top-color:var(--ia)}
 .flow b{display:flex;gap:8px;align-items:center;font:700 1rem var(--f-display);margin-bottom:4px}
 .flow span{font-size:.9rem;color:var(--muted)}
 .flow small{font:500 .7rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:8px}
@@ -273,3 +273,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 .term .tb{color:var(--term-dim)}
 /* Anneau de focus clair sur les blocs sombres (RGAA 10.7, 3.3) : le violet du site y tombe à 2,96:1. */
 .term :focus-visible,.contact :focus-visible{outline-color:var(--term-fg)}
+/* listes sémantiques (RGAA 9.3) et titres (9.1) : même rendu qu'avant */
+:where(ul.tags,ul.stackrow,ul.facts,ul.edus,ul.meta,ul.links,ol.flow){list-style:none;margin:0;padding:0}
+.skill .links li{display:inline-flex}
+:where(h3.label,h4.label){margin:0}

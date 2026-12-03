@@ -68,7 +68,7 @@ showSnip();
 $('#snipnext').onclick=()=>{si=(si+1)%SNIPS.length;showSnip()};
 
 /* ───── Accueil ───── */
-$('#facts').innerHTML=`<div><b>15 ans</b> en agence web</div><div><b>100+</b> projets livrés</div><div><b>2017</b> lead dev Drupal</div>`;
+$('#facts').innerHTML=`<li><b>15 ans</b> en agence web</li><li><b>100+</b> projets livrés</li><li><b>2017</b> lead dev Drupal</li>`;
 $('#allp').innerHTML=`Explorer les ${nbP} projets ${svg('arrow')}`;
 const APPORTS=[['drop','Une expertise Drupal','Usines à sites, modules sur-mesure, arbitrages d’architecture'],['move','Les projets hérités','Migrations, reprises de code existant, montées de version'],['shield','Un filet avant la livraison','Relectures, recette, standards de code partagés'],['users','De la transmission','Revues de code, accompagnement des nouvelles recrues'],['chat','L’écoute avant le code','Comprendre le métier, puis choisir la technique']];
 $('#apports').innerHTML=APPORTS.map(a=>`<div class="card"><div class="top"><span class="tile">${svg(a[0])}</span><h3>${a[1]}</h3></div><p>${a[2]}</p></div>`).join('')
@@ -87,20 +87,20 @@ const PHARES=['polytechnique','mnhn','ush-collab','unml','charot','quartiers-plu
 $('#featured').innerHTML=PHARES.map(byId).filter(Boolean).map(p=>`<article class="card link">
  <div class="top"><span class="tile">${svg(TECH[p.tech][1])}</span><div><h3>${p.title}</h3><span class="label">${TECH[p.tech][0]}</span></div></div>
  <p><b style="color:var(--fg);font-weight:600">${p.role}</b></p><p>${tx(p.highlight)}</p>
- <div class="stackrow">${p.stack.slice(0,4).map(s=>`<span class="chip">${s}</span>`).join('')}</div><button type="button" class="more" data-open="${p.id}">Voir le détail<span class="sr-only"> de ${p.title}</span> ${svg('arrow')}</button></article>`).join('');
+ <ul class="stackrow">${p.stack.slice(0,4).map(s=>`<li class="chip">${s}</li>`).join('')}</ul><button type="button" class="more" data-open="${p.id}">Voir le détail<span class="sr-only"> de ${p.title}</span> ${svg('arrow')}</button></article>`).join('');
 
-$('#featured').insertAdjacentHTML('beforeend',`<article class="card link cta"><div class="top"><span class="tile">${svg('layers')}</span><h3>${nbP} projets détaillés</h3></div><p>Drupal, WordPress, Symfony : filtres par technologie et par domaine, avec le contexte, mon rôle, les livrables et le résultat de chacun</p><div class="stackrow"><span class="chip">${PROJECTS.filter(p=>p.tech==='drupal').length} Drupal</span><span class="chip">${PROJECTS.filter(p=>p.tech==='symfony').length} Symfony</span><span class="chip">${PROJECTS.filter(p=>p.tech==='wordpress').length} WordPress</span></div><a class="more" href="./projets.html">Explorer tous les projets ${svg('arrow')}</a></article>`);
+$('#featured').insertAdjacentHTML('beforeend',`<article class="card link cta"><div class="top"><span class="tile">${svg('layers')}</span><h3>${nbP} projets détaillés</h3></div><p>Drupal, WordPress, Symfony : filtres par technologie et par domaine, avec le contexte, mon rôle, les livrables et le résultat de chacun</p><ul class="stackrow"><li class="chip">${PROJECTS.filter(p=>p.tech==='drupal').length} Drupal</li><li class="chip">${PROJECTS.filter(p=>p.tech==='symfony').length} Symfony</li><li class="chip">${PROJECTS.filter(p=>p.tech==='wordpress').length} WordPress</li></ul><a class="more" href="./projets.html">Explorer tous les projets ${svg('arrow')}</a></article>`);
 
 /* projets perso */
 const ST={production:'En ligne',beta:'Bêta',wip:'En cours',local:'En local',staging:'En préproduction',calibrage:'En calibrage'};
 const pub=p=>[].concat(p.status??'wip').some(s=>s==='production'||s==='beta');
-const stat=p=>[].concat(p.status??'wip').map(s=>`<span class="status ${s}">${ST[s]||s}</span>`).join('')+(p.ai?`<span class="chip ia">${svg('sparkles')}IA</span>`:'')+(p.private?`<span class="status">${svg('lock')} Privé</span>`:'');
+const stat=p=>[].concat(p.status??'wip').map(s=>`<li class="status ${s}">${ST[s]||s}</li>`).join('')+(p.ai?`<li class="chip ia">${svg('sparkles')}IA</li>`:'')+(p.private?`<li class="status">${svg('lock')} Privé</li>`:'');
 const links=p=>`<div class="actions">${p.demo?`<a class="btn sm" href="${p.demo}" target="_blank" rel="noopener">${svg('ext')}Voir le site<span class="sr-only"> ${p.title} (nouvel onglet)</span></a>`:''}${p.private?'':`<a class="btn sm" href="${p.url}" target="_blank" rel="noopener">${svg('github')}GitHub<span class="sr-only"> de ${p.title} (nouvel onglet)</span></a>`}</div>`;
 const IC={mmagny:'idcard',niout:'landmark','bg-tcg':'layers',edj:'users',chauffage:'thermo',aqoj:'dice','dnd-oracle':'dragon',vigil:'eye',omraon:'orbit'};
-const pcard=p=>`<article class="card"><div class="top"><span class="tile ${p.ai?'ia':''}">${svg(IC[p.id]||'code')}</span><h3>${p.title}</h3></div><div class="tags">${stat(p)}</div><p>${tx(p.desc)}</p><div class="stackrow">${p.stack.slice(0,3).map(s=>`<span class="chip">${s}</span>`).join('')}</div>${links(p)}</article>`;
+const pcard=p=>`<article class="card"><div class="top"><span class="tile ${p.ai?'ia':''}">${svg(IC[p.id]||'code')}</span><h3>${p.title}</h3></div><ul class="tags">${stat(p)}</ul><p>${tx(p.desc)}</p><ul class="stackrow">${p.stack.slice(0,3).map(s=>`<li class="chip">${s}</li>`).join('')}</ul>${links(p)}</article>`;
 $('#perso-pub').innerHTML=PERSONAL_PROJECTS.filter(pub).map(pcard).join('');
-$('#perso-wip').innerHTML=PERSONAL_PROJECTS.filter(p=>!pub(p)).map(p=>`<div class="card" style="background:var(--bg)"><div class="top"><span class="tile sm ${p.ai?'ia':''}">${svg(IC[p.id]||'code')}</span><h4>${p.title}</h4></div><div class="tags">${stat(p)}</div><p>${tx(p.desc)}</p></div>`).join('');
-$('#ia-projects').innerHTML=PERSONAL_PROJECTS.filter(p=>p.ai&&!(p.stack||[]).some(s=>/Mistral/.test(s))).map(p=>`<div class="card"><div class="top"><span class="tile ia">${svg(IC[p.id]||'sparkles')}</span><h3>${p.title}</h3></div><p>${tx(p.desc)}</p><div class="tags">${p.stack.map(s=>`<span class="chip ${/Mistral/.test(s)?'ia':''}">${s}</span>`).join('')}</div></div>`).join('');
+$('#perso-wip').innerHTML=PERSONAL_PROJECTS.filter(p=>!pub(p)).map(p=>`<div class="card" style="background:var(--bg)"><div class="top"><span class="tile sm ${p.ai?'ia':''}">${svg(IC[p.id]||'code')}</span><h4>${p.title}</h4></div><ul class="tags">${stat(p)}</ul><p>${tx(p.desc)}</p></div>`).join('');
+$('#ia-projects').innerHTML=PERSONAL_PROJECTS.filter(p=>p.ai&&!(p.stack||[]).some(s=>/Mistral/.test(s))).map(p=>`<div class="card"><div class="top"><span class="tile ia">${svg(IC[p.id]||'sparkles')}</span><h3>${p.title}</h3></div><p>${tx(p.desc)}</p><ul class="tags">${p.stack.map(s=>`<li class="chip ${/Mistral/.test(s)?'ia':''}">${s}</li>`).join('')}</ul></div>`).join('');
 const LOIS=[
 ['dice','Jeux de société et jeux de rôle','Le point de départ de la moitié de mes projets perso : un besoin réel, une table, des joueurs. Autour d’une table, on voit vite si une règle tient, et ça me sert aussi pour concevoir une application.'],
 ['gamepad','Jeux vidéo','Univers immersifs, mécaniques de gameplay, narration interactive. J’y regarde surtout comment un jeu guide le joueur sans le lui dire. Niout vient de là.'],

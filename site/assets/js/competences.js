@@ -78,8 +78,8 @@ function skill(c,ia){
   const meta=[c.depuis?`depuis ${c.depuis}, ${plur(annee-c.depuis,'an')}`:c.depuisTexte,n?plur(n,'projet')+' client':'',perso?plur(perso,'projet')+' perso':''].filter(Boolean);
   const v=c.vedettes.map(byId).filter(Boolean);
   return `<article class="card skill"><div class="top"><span class="tile ${ia?'ia':''}">${fa(c.icon)}</span><h3>${c.nom}</h3></div><p>${tx(c.detail)}</p>
-  <div class="meta">${meta.map(m=>`<span>${m}</span>`).join('')}</div>
-  ${v.length?`<div class="links">${v.map(p=>`<a href="projets.html#${p.id}">${p.title}</a>`).join('')}</div>`:''}</article>`;
+  <ul class="meta">${meta.map(m=>`<li>${m}</li>`).join('')}</ul>
+  ${v.length?`<ul class="links">${v.map(p=>`<li><a href="projets.html#${p.id}">${p.title}</a></li>`).join('')}</ul>`:''}</article>`;
 }
 $('#c-tech').innerHTML=COMPETENCES.techniques.map(c=>skill(c)).join('');
 $('#c-ia').innerHTML=COMPETENCES.ia.map(c=>skill(c,true)).join('');
