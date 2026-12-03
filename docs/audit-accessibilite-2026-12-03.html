@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Audit d'accessibilité · mmagny.fr · 2026-12-03</title>
+<title>Contrôle d'accessibilité · mmagny.fr · 2026-12-03</title>
 <style>
 /* Jetons repris de site/assets/css/site.css (palette claire et sombre). Polices : pile système,
    les polices du site sont servies par un tiers et le rapport reste autonome. */
@@ -64,8 +64,8 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: .88rem; borde
 <a class="skip" href="#contenu">Aller au contenu</a>
 
 <header>
-  <p>mmagny.fr · Audit d'accessibilité</p>
-  <h1>Rapport d'audit d'accessibilité</h1>
+  <p>mmagny.fr · Contrôle d'accessibilité</p>
+  <h1>Rapport de contrôle d'accessibilité</h1>
   <p>Date : <time datetime="2026-12-03">3 décembre 2026</time> · Référentiel : RGAA 4.1.2 (WCAG 2.2 AA pour la construction)</p>
   <p>Environnement : local (conteneur de développement, port 8089) · Outils : axe-core 4.14.0, Playwright 1.65.1 (Chromium)</p>
 </header>
@@ -73,8 +73,8 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: .88rem; borde
 <main id="contenu" tabindex="-1">
 
 <div class="alerte" role="note">
-  <strong>Audit partiel</strong>
-  Mesure automatisée seule, plus la lecture du code des éléments signalés, sur quatre pages (la page de l'équipage est exclue). Aucun taux de conformité n'est annoncé : la revue manuelle (section 5) n'est pas faite. Le site est déclaré « non conforme » sur sa page de déclaration, à défaut d'audit complet.
+  <strong>État des lieux, pas un audit de conformité</strong>
+  Ce document relève des défauts et suit leur correction ; il ne mesure pas la conformité au RGAA. Mesure automatisée seule, plus la lecture du code des éléments signalés, sur quatre pages (la page de l'équipage est exclue). Aucun taux de conformité n'est annoncé : la revue manuelle (section 5) n'est pas faite. Le site est déclaré « non conforme » sur sa page de déclaration, à défaut d'audit complet.
 </div>
 
 <section aria-labelledby="s1"><h2 id="s1">1. Périmètre</h2>
@@ -128,20 +128,19 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: .88rem; borde
 </section>
 
 <section aria-labelledby="s7"><h2 id="s7">7. Déclaration d'accessibilité</h2>
-  <p>État annoncé : « Accessibilité : non conforme », avec un lien en pied de page de l'accueil, de <code>/projets.html</code>, de <code>/competences.html</code> et de la déclaration. Aucun taux n'est annoncé, ce qui est cohérent avec ce rapport. Date de la déclaration : 3 décembre 2026.</p>
-  <p><strong>Point à trancher :</strong> la déclaration cite aujourd'hui <code>/equipage/</code> comme contenu « en cours de vérification », alors que cette page est exclue de l'audit. Soit la déclaration la mentionne comme contenu non audité (page illustrative non indexée), soit elle retire cette ligne. Cette page n'a pas de pied de page ni de lien d'accessibilité. Le texte de la déclaration est à relire par la personne responsable du site.</p>
+  <p>État annoncé : « Accessibilité : non conforme », avec un lien en pied de page de l'accueil, de <code>/projets.html</code>, de <code>/competences.html</code> et de la déclaration. Aucun taux n'est annoncé, ce qui est cohérent avec ce rapport. Date de la déclaration : 3 décembre 2026. La déclaration ne mentionne plus la page <code>/equipage/</code>, exclue du périmètre.</p>
+  <p>Le texte de la déclaration est à relire par la personne responsable du site.</p>
 </section>
 
 <section aria-labelledby="s8"><h2 id="s8">8. Actions</h2>
   <ol>
     <li>Parcourir l'accueil au clavier pour trancher le lien d'évitement ; en cas de faux positif, ajouter l'empreinte <code>82fb5bb814fe</code> à la baseline avec la raison.</li>
     <li>Passer les contrastes non tranchés (7 éléments) à la main.</li>
-    <li>Décider du libellé de la déclaration au sujet de <code>/equipage/</code> (section 7).</li>
     <li>Réaliser la revue manuelle de la section 5 avant tout taux ou état « partiellement conforme ».</li>
   </ol>
 </section>
 
 </main>
-<footer>Rapport établi à partir de <code>audit-rgaa.sh</code> et d'une revue manuelle partielle. Il ne vaut pas déclaration de conformité.</footer>
+<footer>Contrôle établi à partir de <code>audit-rgaa.sh</code> et d'une revue manuelle partielle. Il ne vaut pas déclaration de conformité.</footer>
 </body>
 </html>
