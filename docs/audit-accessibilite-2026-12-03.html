@@ -74,19 +74,20 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: .88rem; borde
 
 <div class="alerte" role="note">
   <strong>Audit partiel</strong>
-  Mesure automatisée seule, plus la lecture du code des éléments signalés. Aucun taux de conformité n'est annoncé : la revue manuelle (section 5) n'est pas faite. Le site est déclaré « non conforme » sur sa page de déclaration, à défaut d'audit complet.
+  Mesure automatisée seule, plus la lecture du code des éléments signalés, sur quatre pages (la page de l'équipage est exclue). Aucun taux de conformité n'est annoncé : la revue manuelle (section 5) n'est pas faite. Le site est déclaré « non conforme » sur sa page de déclaration, à défaut d'audit complet.
 </div>
 
 <section aria-labelledby="s1"><h2 id="s1">1. Périmètre</h2>
-  <p>Cinq pages : l'accueil (<code>/</code>), <code>/projets.html</code>, <code>/competences.html</code>, <code>/equipage/</code> et <code>/accessibilite.html</code>. L'accueil et les deux pages de contenu portent les gabarits et les composants du site (en-tête, navigation, modales, bandeau de consentement). <code>/equipage/</code> est un plan illustré en SVG, volontairement non indexé. La page de déclaration a été ajoutée pendant l'audit.</p>
-  <p>Hors périmètre : contact et mentions légales (ces pages n'existent pas), les modales de projets ouvertes, le site en production, les états du bandeau de consentement après choix.</p>
+  <p>Quatre pages : l'accueil (<code>/</code>), <code>/projets.html</code>, <code>/competences.html</code> et <code>/accessibilite.html</code>. Elles portent les gabarits et les composants du site (en-tête, navigation, modales, bandeau de consentement). La page de déclaration a été ajoutée pendant l'audit.</p>
+  <p><strong>Exclue du périmètre, à la demande de la responsable du site :</strong> <code>/equipage/</code>. C'est une page à part, un plan illustré en SVG qui visualise de façon ludique son processus de travail avec l'IA ; elle est non indexée. Elle n'est ni mesurée ni corrigée dans ce rapport, et aucune conclusion ne la concerne. Elle reste un contenu du site, accessible par son URL.</p>
+  <p>Hors périmètre aussi : contact et mentions légales (ces pages n'existent pas), les modales de projets ouvertes, le site en production, les états du bandeau de consentement après choix.</p>
 </section>
 
 <section aria-labelledby="s2"><h2 id="s2">2. Synthèse</h2>
   <ul class="resume">
-    <li><b>0</b> critique</li><li><b>1</b> élevé</li><li><b>6</b> moyens</li><li><b>0</b> faible</li><li><b>5</b> info</li>
+    <li><b>0</b> critique</li><li><b>0</b> élevé</li><li><b>4</b> moyens</li><li><b>0</b> faible</li><li><b>4</b> info</li>
   </ul>
-  <p>Avant correction (4 pages) : 0 critique, 5 élevés, 6 moyens, 0 faible, 6 info. Après correction (5 pages, rejeu du 3 décembre 2026) : 0 critique, 1 élevé, 6 moyens, 0 faible, 5 info. Les constats restants ne sont pas des réussites : un élevé laissé volontairement ouvert, six à confirmer au clavier ou à l'écran, cinq lots de contrastes à trancher à la main.</p>
+  <p>Avant correction (3 pages, la page de déclaration n'existait pas) : 0 critique, 3 élevés, 5 moyens, 0 faible, 6 info. Après correction (4 pages, rejeu du 3 décembre 2026) : 0 critique, 0 élevé, 4 moyens, 0 faible, 4 info. Ces chiffres excluent <code>/equipage/</code>. Les constats restants ne sont pas des réussites : un point au clavier à confirmer sur quatre pages, quatre lots de contrastes à trancher à la main.</p>
 </section>
 
 <section aria-labelledby="s3"><h2 id="s3">3. Constats</h2>
@@ -95,14 +96,10 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: .88rem; borde
     <caption>Constats, classés par gravité</caption>
     <thead><tr><th scope="col">Gravité</th><th scope="col">Page</th><th scope="col">Critère RGAA probable</th><th scope="col">Constat</th><th scope="col">État</th><th scope="col">Preuve</th></tr></thead>
     <tbody>
-      <tr><td class="grav">élevé</td><td><code>/equipage/</code></td><td>3.2</td><td>Contraste insuffisant sur le bouton <code>#b-tng</code> non pressé : il est atténué par <code>opacity</code>.</td><td class="etat a-corriger">À corriger</td><td><code>76770ef459c7</code>, toujours présent au rejeu. Laissé de côté volontairement.</td></tr>
-      <tr><td class="grav">élevé</td><td>4 pages</td><td>à rattacher</td><td>Nom accessible du lien <code>.brand</code> différent de son texte visible.</td><td class="etat corrige">Corrigé</td><td><code>883b913b7099</code> absent du rejeu (retrait de l'<code>aria-label</code>).</td></tr>
-      <tr><td class="grav">élevé</td><td><code>/equipage/</code></td><td>à rattacher</td><td>Nom accessible de 10 stations <code>g[data-i]</code> différent du texte visible : le texte visible était « ParisTransport », sans espace.</td><td class="etat corrige">Corrigé</td><td><code>cd06630a59aa</code> absent du rejeu. Source corrigée dans la bibliothèque (commit <code>3238bdd</code>).</td></tr>
-      <tr><td class="grav">moyen</td><td><code>/equipage/</code></td><td>10.7</td><td>Focus peut-être invisible sur 8 éléments <code>g</code> parmi les 12 premiers. Le CSS affiche un anneau <code>.ring</code> au focus ; le constat vient d'une heuristique.</td><td class="etat confirmer">À confirmer à l'écran</td><td><code>b52f0d257a5c</code></td></tr>
-      <tr><td class="grav">moyen</td><td>5 pages</td><td>12.7</td><td>Le premier élément atteint au clavier n'est pas le lien d'évitement. Hypothèse : le bandeau de consentement, placé en tête volontairement (<code>bodyPosition: top</code>), reçoit le focus avant lui.</td><td class="etat confirmer">À confirmer au clavier</td><td><code>82fb5bb814fe</code>. Hypothèse non vérifiée.</td></tr>
+      <tr><td class="grav">élevé</td><td>3 pages</td><td>à rattacher</td><td>Nom accessible du lien <code>.brand</code> différent de son texte visible.</td><td class="etat corrige">Corrigé</td><td><code>883b913b7099</code> absent du rejeu (retrait de l'<code>aria-label</code>).</td></tr>
+      <tr><td class="grav">moyen</td><td>4 pages</td><td>12.7</td><td>Le premier élément atteint au clavier n'est pas le lien d'évitement. Hypothèse : le bandeau de consentement, placé en tête volontairement (<code>bodyPosition: top</code>), reçoit le focus avant lui.</td><td class="etat confirmer">À confirmer au clavier</td><td><code>82fb5bb814fe</code>. Hypothèse non vérifiée.</td></tr>
       <tr><td class="grav">moyen</td><td><code>/</code></td><td>déclaration (hors numérotation)</td><td>Aucun lien « Accessibilité » sur l'accueil.</td><td class="etat corrige">Corrigé</td><td><code>6f1d5cd313ea</code> absent du rejeu. Page <code>/accessibilite.html</code> et lien en pied de page ajoutés.</td></tr>
-      <tr><td class="grav">info</td><td><code>/equipage/</code></td><td>9.2 (bonne pratique)</td><td>Aucun <code>&lt;main&gt;</code> (le seul était caché) et contenus hors repères (<code>.retour</code>, <code>.intro</code>, <code>.foot</code>).</td><td class="etat corrige">Corrigé</td><td><code>d2aa7be5cff7</code> et <code>61bd87362563</code> absents du rejeu.</td></tr>
-      <tr><td class="grav">info</td><td>5 pages</td><td>3.2</td><td>Contrastes que l'outil ne sait pas trancher : 4 éléments sur <code>/</code>, 21 sur <code>/equipage/</code>, 1 sur chacune des trois autres pages.</td><td class="etat confirmer">À vérifier à la main</td><td><code>4e872b98cf29</code>, <code>b267578e775c</code>, <code>c1bd528ad293</code></td></tr>
+      <tr><td class="grav">info</td><td>4 pages</td><td>3.2</td><td>Contrastes que l'outil ne sait pas trancher : 4 éléments sur <code>/</code>, 1 sur chacune des trois autres pages.</td><td class="etat confirmer">À vérifier à la main</td><td><code>4e872b98cf29</code>, <code>c1bd528ad293</code></td></tr>
     </tbody>
   </table>
   </section>
@@ -121,35 +118,26 @@ footer { padding-block: 32px 56px; color: var(--muted); font-size: .88rem; borde
     <li><label><input type="checkbox"> Focus visible sur tous les éléments</label></li>
     <li><label><input type="checkbox"> Zoom 200 % sans perte de contenu</label></li>
     <li><label><input type="checkbox"> Lecteur d'écran (VoiceOver) : parcours de l'accueil sans regarder l'écran</label></li>
-    <li><label><input type="checkbox"> Contrastes non tranchés par l'outil (4 sur l'accueil, 1 par page de contenu)</label></li>
+    <li><label><input type="checkbox"> Contrastes non tranchés par l'outil (4 sur l'accueil, 1 par autre page)</label></li>
     <li><label><input type="checkbox"> Alternatives textuelles pertinentes, titres hiérarchisés, titres de modales remplis par le script</label></li>
-  </ul>
-  <h3>/equipage/</h3>
-  <ul class="checks">
-    <li><label><input type="checkbox"> Focus visible sur les 10 stations du plan, au clavier</label></li>
-    <li><label><input type="checkbox"> Lecteur d'écran : chaque station annoncée avec son nom et son poste</label></li>
-    <li><label><input type="checkbox"> Les 21 contrastes non tranchés</label></li>
-    <li><label><input type="checkbox"> Contraste du bouton <code>#b-tng</code> après correction</label></li>
-    <li><label><input type="checkbox"> Animation de la démonstration : bouton de pause, respect de <code>prefers-reduced-motion</code></label></li>
   </ul>
 </section>
 
 <section aria-labelledby="s6"><h2 id="s6">6. Limites</h2>
-  <p>Axe-core et les contrôles d'agence ne couvrent qu'une minorité des 106 critères. Non couverts : multimédia, sens des alternatives textuelles, ordre de lecture, comportement des modales et du bandeau de consentement, tous les états interactifs, l'usage réel au lecteur d'écran. Mesure faite en local : le comportement de la production (en-têtes, cache, bandeau tiers) peut différer.</p>
+  <p>Axe-core et les contrôles d'agence ne couvrent qu'une minorité des 106 critères. Non couverts : multimédia, sens des alternatives textuelles, ordre de lecture, comportement des modales et du bandeau de consentement, tous les états interactifs, l'usage réel au lecteur d'écran. Mesure faite en local : le comportement de la production (en-têtes, cache, bandeau tiers) peut différer. La page <code>/equipage/</code> n'a pas été auditée.</p>
 </section>
 
 <section aria-labelledby="s7"><h2 id="s7">7. Déclaration d'accessibilité</h2>
-  <p>État annoncé : « Accessibilité : non conforme », avec un lien en pied de page de l'accueil, de <code>/projets.html</code>, de <code>/competences.html</code> et de la déclaration. La page <code>/equipage/</code> n'a pas de pied de page ni de lien. Cohérence avec ce rapport : oui, aucun taux n'est annoncé, et la déclaration cite <code>/equipage/</code> comme contenu en cours de vérification. Date de la déclaration : 3 décembre 2026. Le texte de la déclaration est à relire par la personne responsable du site.</p>
+  <p>État annoncé : « Accessibilité : non conforme », avec un lien en pied de page de l'accueil, de <code>/projets.html</code>, de <code>/competences.html</code> et de la déclaration. Aucun taux n'est annoncé, ce qui est cohérent avec ce rapport. Date de la déclaration : 3 décembre 2026.</p>
+  <p><strong>Point à trancher :</strong> la déclaration cite aujourd'hui <code>/equipage/</code> comme contenu « en cours de vérification », alors que cette page est exclue de l'audit. Soit la déclaration la mentionne comme contenu non audité (page illustrative non indexée), soit elle retire cette ligne. Cette page n'a pas de pied de page ni de lien d'accessibilité. Le texte de la déclaration est à relire par la personne responsable du site.</p>
 </section>
 
 <section aria-labelledby="s8"><h2 id="s8">8. Actions</h2>
   <ol>
-    <li>Corriger le contraste de <code>#b-tng</code> et rejouer l'audit.</li>
     <li>Parcourir l'accueil au clavier pour trancher le lien d'évitement ; en cas de faux positif, ajouter l'empreinte <code>82fb5bb814fe</code> à la baseline avec la raison.</li>
-    <li>Confirmer le focus des stations de <code>/equipage/</code> à l'écran.</li>
-    <li>Passer les contrastes non tranchés (28 éléments) à la main, en commençant par <code>/equipage/</code>.</li>
+    <li>Passer les contrastes non tranchés (7 éléments) à la main.</li>
+    <li>Décider du libellé de la déclaration au sujet de <code>/equipage/</code> (section 7).</li>
     <li>Réaliser la revue manuelle de la section 5 avant tout taux ou état « partiellement conforme ».</li>
-    <li>Ajouter un lien « Accessibilité » à <code>/equipage/</code>, au moment de sa mise en index.</li>
   </ol>
 </section>
 
