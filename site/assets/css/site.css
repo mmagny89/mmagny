@@ -166,7 +166,7 @@ button.card:hover{border-color:var(--php);transform:translateY(-2px)}
 .contact .btn{color:#fff;border-color:var(--term-fg)}
 .contact .btn.solid{background:#fff;color:#0A0B0F;border-color:#fff}
 .contact .mono{color:var(--term-dim)}
-footer{padding-block:32px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer{padding-block:32px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center}
 
 /* page projets : liste + panneau */
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;align-items:center}
