@@ -131,40 +131,40 @@
   },
   "1.3": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "2 images informatives : alt=\"Cookies (fenêtre modale)\" (icône de cadenas orange dans le bouton de gestion des cookies, nom du bouton identique via aria-label) et alt=\"tarteaucitron.io\" (logo bitmap affichant « TARTE AU CITRON », dans un lien nommé par le title « tarteaucitron (nouvelle fenêtre) »). Captures lues pendant l'audit.",
-    "remarque": "Pertinence à trancher par un humain : l'alt du logo (« tarteaucitron.io ») diffère du texte affiché dans l'image (« TARTE AU CITRON »). Composant tiers tarteaucitron. Aucune autre image informative sur la page.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : alt pertinent (nom du service et destination du lien) ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "2 images informatives : alt=\"Cookies (fenêtre modale)\" (icône de cadenas orange dans le bouton de gestion des cookies, nom du bouton identique via aria-label) et alt=\"tarteaucitron.io\" (logo bitmap affichant « TARTE AU CITRON », dans un lien nommé par le title « tarteaucitron (nouvelle fenêtre) »). Captures lues pendant l'audit.",
-    "remarque": "Pertinence à trancher par un humain : l'alt du logo (« tarteaucitron.io ») diffère du texte affiché dans l'image (« TARTE AU CITRON »). Composant tiers tarteaucitron. Aucune autre image informative sur la page.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : alt pertinent (nom du service et destination du lien) ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
-    "statut": "NE",
-    "preuve": "2 images informatives : alt=\"Cookies (fenêtre modale)\" (icône de cadenas orange dans le bouton de gestion des cookies, nom du bouton identique via aria-label) et alt=\"tarteaucitron.io\" (logo bitmap affichant « TARTE AU CITRON », dans un lien nommé par le title « tarteaucitron (nouvelle fenêtre) »). Captures lues pendant l'audit.",
-    "remarque": "Pertinence à trancher par un humain : l'alt du logo (« tarteaucitron.io ») diffère du texte affiché dans l'image (« TARTE AU CITRON »). Composant tiers tarteaucitron. Aucune autre image informative sur la page.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : alt pertinent (nom du service et destination du lien) ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "mentions": {
-    "statut": "NE",
-    "preuve": "2 images informatives : alt=\"Cookies (fenêtre modale)\" (icône de cadenas orange dans le bouton de gestion des cookies, nom du bouton identique via aria-label) et alt=\"tarteaucitron.io\" (logo bitmap affichant « TARTE AU CITRON », dans un lien nommé par le title « tarteaucitron (nouvelle fenêtre) »). Captures lues pendant l'audit.",
-    "remarque": "Pertinence à trancher par un humain : l'alt du logo (« tarteaucitron.io ») diffère du texte affiché dans l'image (« TARTE AU CITRON »). Composant tiers tarteaucitron. Aucune autre image informative sur la page.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : alt pertinent (nom du service et destination du lien) ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "accessibilite": {
-    "statut": "NE",
-    "preuve": "2 images informatives : alt=\"Cookies (fenêtre modale)\" (icône de cadenas orange dans le bouton de gestion des cookies, nom du bouton identique via aria-label) et alt=\"tarteaucitron.io\" (logo bitmap affichant « TARTE AU CITRON », dans un lien nommé par le title « tarteaucitron (nouvelle fenêtre) »). Captures lues pendant l'audit.",
-    "remarque": "Pertinence à trancher par un humain : l'alt du logo (« tarteaucitron.io ») diffère du texte affiché dans l'image (« TARTE AU CITRON »). Composant tiers tarteaucitron. Aucune autre image informative sur la page.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : alt pertinent (nom du service et destination du lien) ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "Playwright 1.65.1 (Chromium), DOM rendu de http://localhost:8089/plan-du-site.html, bandeau tarteaucitron refusé. 2 <img> du bandeau tarteaucitron (alt=\"tarteaucitron.io\", alt=\"Cookies (fenêtre modale)\"), 0 <img> dans le contenu du site. Aucune image informative dans le contenu du site.",
-    "remarque": "Pertinence de l'alt des deux images du bandeau tiers (logo « tarteaucitron.io » dont l'alt diffère peut-être du texte affiché, icône cookies) : jugement humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : alt pertinent (nom du service et destination du lien) ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    }
   },
   "1.4": {
@@ -479,16 +479,16 @@
     "source": "ia"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Liens soulignés ; chips .chip.php avec libellé. Deux indications reposent sur la couleur : (1) filtres .filters button[aria-pressed=true] : fond #16181D/texte #F5F5F1 contre fond #FFF/texte #16181D pour les non pressés (inversion de fond, pas de coche ni de graisse : font-weight 500 des deux côtés ; aria-pressed est exposé aux lecteurs d'écran) ; (2) page courante du nav (aria-current) : texte #16181D au lieu de #555A67 et fond surface2 à 1,09:1 du fond de page, même graisse 500, ni soulignement ni icône.",
-    "remarque": "À trancher par un humain : l'inversion de fond du filtre actif et le nav courant constituent-ils un « autre moyen » que la couleur ? L'écart de fond du nav est quasi invisible (1,09:1).",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : page courante soulignée en plus de la teinte, filtre actif souligné.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
-    "statut": "NE",
-    "preuve": "Liens soulignés (text-decoration-line: underline sur les liens .links, 2,57:1 de couleur contre le texte voisin mais soulignés). Page courante du nav (aria-current=\"page\" sur « Compétences ») indiquée par le texte #16181D au lieu de #555A67 et un fond surface2 à 1,09:1 du fond de page, même graisse 500, ni soulignement ni icône.",
-    "remarque": "À trancher par un humain : l'indication de la page courante repose sur une différence de teinte et un fond quasi invisible. Aucune autre information portée par la couleur seule.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : page courante soulignée en plus de la teinte, filtre actif souligné.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "mentions": {
     "statut": "C",
@@ -1415,10 +1415,10 @@
     "source": "ia"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "29 liens relevés dans le DOM rendu : les 24 liens du site ont un intitulé explicite (Accueil, Compétences, Projets, Mentions légales, Accessibilité, Plan du site, contact@mmagny.fr…) ; le logo (svg aria-hidden) a le texte « Mylène Magny ».",
-    "remarque": "Liens du bandeau tarteaucitron (tiers) : « En savoir plus » et « Voir le site officiel » répétés, intitulé précisé seulement par l'attribut title ; pertinence à juger par un humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : le title fournit l’intitulé complémentaire ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    }
   },
   "6.2": {
@@ -1499,22 +1499,22 @@
   },
   "7.2": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "Contenu genere par JavaScript (projets, competences, blocs d'accueil) aussi pre-rendu dans le HTML servi (marqueurs <!--prerender:ID-->) ; curl | grep -c '<noscript' = 0. Fiches projet (<dialog>) et filtres inoperants sans JavaScript : details des 27 projets uniquement dans projets-data.js.",
-    "remarque": "Pas de <noscript> ; le HTML sans JS est-il une alternative « similaire » ? Appreciation humaine, test avec JavaScript desactive a faire.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : contenu pré-rendu dans le HTML, alternative similaire sans JavaScript.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Contenu genere par JavaScript (projets, competences, blocs d'accueil) aussi pre-rendu dans le HTML servi (marqueurs <!--prerender:ID-->) ; curl | grep -c '<noscript' = 0. Fiches projet (<dialog>) et filtres inoperants sans JavaScript : details des 27 projets uniquement dans projets-data.js.",
-    "remarque": "Pas de <noscript> ; le HTML sans JS est-il une alternative « similaire » ? Appreciation humaine, test avec JavaScript desactive a faire.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : contenu pré-rendu dans le HTML, alternative similaire sans JavaScript.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
-    "statut": "NE",
-    "preuve": "Contenu genere par JavaScript (projets, competences, blocs d'accueil) aussi pre-rendu dans le HTML servi (marqueurs <!--prerender:ID-->) ; curl | grep -c '<noscript' = 0. Fiches projet (<dialog>) et filtres inoperants sans JavaScript : details des 27 projets uniquement dans projets-data.js.",
-    "remarque": "Pas de <noscript> ; le HTML sans JS est-il une alternative « similaire » ? Appreciation humaine, test avec JavaScript desactive a faire.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : contenu pré-rendu dans le HTML, alternative similaire sans JavaScript.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "mentions": {
     "statut": "NA",
@@ -1581,10 +1581,10 @@
     "source": "ia"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Ouverture du <dialog> par bouton (C), mais fromHash() (projets.js) ouvre aussi la fiche et deplace le focus au chargement de projets.html#<id>, sans action sur un bouton. Liens depuis competences.html vers projets.html#<id>.",
-    "remarque": "Ouverture automatique par URL : les liens d'origine n'annoncent pas l'ouverture d'une fiche. A apprecier par un humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : ouverture consécutive à l’action de l’utilisateur, focus placé dans la fiche.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
     "statut": "NA",
@@ -1879,22 +1879,22 @@
   },
   "8.7": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "Texte rendu extrait (TreeWalker hors script/svg/tarteaucitron) et balayé : aucun passage anglais complet ; seuls des termes isolés. Aucun attribut lang en dehors de <html>.",
-    "remarque": "Termes d'usage professionnel en anglais, sans lang : « lead dev », « full-stack », « back-end », « Page Builder », « workflow », « Pipeline CI ». Noms propres et code exclus. Faut-il les compter comme mots d'usage courant ? À arbitrer par un humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : termes d’usage courant dans le métier.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Texte rendu et fiches (projets-data.js) balayés : aucun passage anglais complet ; seuls des termes isolés. Aucun lang hors <html>.",
-    "remarque": "Termes d'usage professionnel en anglais, sans lang : « lead dev », « full-stack », « back-end », « Page Builder », « workflow », « Pipeline CI ». Noms propres et code exclus. Faut-il les compter comme mots d'usage courant ? À arbitrer par un humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : termes d’usage courant dans le métier.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
-    "statut": "NE",
-    "preuve": "Texte rendu balayé : aucun passage anglais complet ; « lead dev Drupal 8+ » et « back-end » isolés.",
-    "remarque": "Termes d'usage professionnel en anglais, sans lang : « lead dev », « full-stack », « back-end », « Page Builder », « workflow », « Pipeline CI ». Noms propres et code exclus. Faut-il les compter comme mots d'usage courant ? À arbitrer par un humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : termes d’usage courant dans le métier.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "mentions": {
     "statut": "C",
@@ -1955,10 +1955,10 @@
   },
   "8.9": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "Requêtes sur le DOM rendu : 6 <b> sans contenu (`.tb b`, pastilles stylées en CSS), 4 <small> servant de libellé (« Moi », « Claude Code », « Pipeline CI »), 0 <br> hors tarteaucitron.",
-    "remarque": "<b></b> vides décoratifs (pastilles de barre de terminal) : index.html:169 et :293, 3 par bloc `div.tb`, soit 6 ; <small> et <b> servent de libellés dans `div.flow` (index.html:286-289) ; <i>, <br> vides, role=presentation : aucun. Un <b> vide pour dessiner un point est un détournement de balise ; la méthode laisse l'arbitrage (justifié ou non) à un humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : pastilles décoratives en span aria-hidden, libellés des étapes en span/strong.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
     "statut": "C",
@@ -2107,16 +2107,16 @@
   },
   "9.3": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "[9.3.1] DOM rendu : les groupes de pastilles (div.tags, div.stackrow), les chiffres clés (ul.facts), « Autres formations » (ul.edus), les listes de compétences et de projets sont en ul/li ; plus aucun span.chip hors ul. Restent hors liste : div.where > div.where-item ×2 (icône + phrase), div.actions > a.btn (2 boutons côte à côte), rangée de 4 liens du pied de page (footer > a.mono), grilles de cartes dont chaque carte a son titre (div.grid3/grid2 > div.card, div.tl > div ×3). | [9.3.2] Étapes de l'IA : ol.flow > li ×4 ; frise des études : ol.frise > li ×4 : conformes. | [9.3.3] Paires année + description : ul.edus > li (span.yr + div), 0 <dl> ; pas de liste terme/définition à convertir.",
-    "remarque": "Les pastilles, faits, formations et étapes (défauts antérieurs) sont corrigés. Reste à trancher : une rangée de liens de pied de page, deux boutons voisins, deux items « Où et comment » et des grilles de cartes titrées sont-ils des listes visuelles au sens du critère ? Jugement humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : menu et liens du pied de page en ul/li ; cartes titrées et boutons isolés hors critère.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "[9.3.1] DOM rendu : ul.stackrow > li.chip dans chaque carte (27 ul), plus de span.chip hors liste. Restent hors liste : div.filters > button (groupes role=group « Technologie » ×4 boutons et « Domaine » ×11), 27 article.card dans div.grid3 (chacune titrée par un h3), rangée de 4 liens du pied de page. | [9.3.2] Aucune liste ordonnée (ol = 0). | [9.3.3] Aucun <dl> et aucune liste terme/description.",
-    "remarque": "Pastilles corrigées. Rangée de boutons de filtre, grille de cartes titrées et liens de pied de page : liste visuelle ou non ? Jugement humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : menu et liens du pied de page en ul/li ; cartes titrées et boutons isolés hors critère.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
     "statut": "NC",
@@ -2125,30 +2125,30 @@
     "source": "ia"
    },
    "mentions": {
-    "statut": "NE",
-    "preuve": "[9.3.1] DOM rendu : la liste de la page est en ul/li ; reste la rangée de 4 liens du pied de page (footer > a.mono adjacents, sans ul). | [9.3.2] Aucune liste ordonnée. | [9.3.3] Aucun <dl> ni liste terme/description.",
-    "remarque": "Une rangée de liens de pied de page est-elle une liste visuelle au sens du critère ? Jugement humain ; sans CSS les liens se collent.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : menu et liens du pied de page en ul/li ; cartes titrées et boutons isolés hors critère.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "accessibilite": {
-    "statut": "NE",
-    "preuve": "[9.3.1] DOM rendu : la liste de la page est en ul/li ; reste la rangée de 4 liens du pied de page (footer > a.mono adjacents, sans ul). | [9.3.2] Aucune liste ordonnée. | [9.3.3] Aucun <dl> ni liste terme/description.",
-    "remarque": "Une rangée de liens de pied de page est-elle une liste visuelle au sens du critère ? Jugement humain ; sans CSS les liens se collent.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : menu et liens du pied de page en ul/li ; cartes titrées et boutons isolés hors critère.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "Playwright 1.65.1 (Chromium) sur /plan-du-site.html, 1280x800, 1,5 s après chargement. [9.3.1] 2 <ul> (liste du plan, sous-liste d'Accueil) correctement imbriquées, 0 <li> hors ul/ol. Reste le menu d'en-tête (7 liens dans <nav>) et la rangée de 4 liens du pied de page (footer > a.mono), non balisés en liste. | [9.3.2] 0 <ol> et aucune séquence numérotée. | [9.3.3] 0 <dl>, aucune liste terme/description.",
-    "remarque": "[9.3.1] Un menu de <nav> et une rangée de liens de pied de page doivent-ils être des listes ? Jugement à arbitrer, comme sur les autres pages.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : menu et liens du pied de page en ul/li ; cartes titrées et boutons isolés hors critère.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    }
   },
   "9.4": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "[9.4.1] Recherche de <q>, <blockquote>, <cite> et de guillemets dans le DOM rendu et dans les .js : un seul candidat, p.quote. | [9.4.2] Recherche de <q>, <blockquote>, <cite> et de guillemets dans le DOM rendu et dans les .js : un seul candidat, p.quote.",
-    "remarque": "[9.4.1] p.quote (index.html:338) « Une équipe qui voit l'IA de cette façon me parlera… » : phrase de l'autrice stylée en citation (bordure gauche, police display), sans guillemets, sans source, hors <blockquote>. Est-ce une citation ? Jugement à arbitrer ; si oui, il faut <blockquote>. | [9.4.2] p.quote (index.html:338) « Une équipe qui voit l'IA de cette façon me parlera… » : phrase de l'autrice stylée en citation (bordure gauche, police display), sans guillemets, sans source, hors <blockquote>. Est-ce une citation ? Jugement à arbitrer ; si oui, il faut <blockquote>.",
-    "source": "ia"
+    "statut": "NA",
+    "preuve": "Arbitrage : texte mis en avant de l’autrice, pas une citation.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
     "statut": "NA",
@@ -2487,10 +2487,10 @@
   },
   "10.9": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "[10.9.1] Ordre des 4 étapes de `div.flow` porté seulement par leur position en ligne (pas de numéro, pas de <ol>) ; chiffres clés `div.facts` en grande taille ; couleur violet/ambre redoublée par le texte (« Moi », « Claude Code »). | [10.9.2] Aucune image informative : 0 <img> dans le source, 0 canvas/object/embed ; tous les svg du DOM rendu sont aria-hidden=\"true\" (décoratifs) : regex '<svg' sans aria-hidden = 0. | [10.9.4] Aucune image informative : 0 <img> dans le source, 0 canvas/object/embed ; tous les svg du DOM rendu sont aria-hidden=\"true\" (décoratifs) : regex '<svg' sans aria-hidden = 0. | [10.9.3] Aucun média temporel : 0 video, audio, iframe, object dans le DOM rendu.",
-    "remarque": "[10.9.1] Étapes à lire dans l'ordre : l'information « séquence » est-elle donnée par la seule position ? À arbitrer (voir 9.3.2).",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : séquence portée par la liste ordonnée <ol>.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
     "statut": "NA",
@@ -2525,10 +2525,10 @@
   },
   "10.10": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "[10.10.1] Voir 10.9.1 : séquence des étapes de `div.flow`. | [10.10.2] Aucune image informative : 0 <img> dans le source, 0 canvas/object/embed ; tous les svg du DOM rendu sont aria-hidden=\"true\" (décoratifs) : regex '<svg' sans aria-hidden = 0. | [10.10.4] Aucune image informative : 0 <img> dans le source, 0 canvas/object/embed ; tous les svg du DOM rendu sont aria-hidden=\"true\" (décoratifs) : regex '<svg' sans aria-hidden = 0. | [10.10.3] Aucun média temporel : 0 video, audio, iframe, object dans le DOM rendu.",
-    "remarque": "[10.10.1] À arbitrer avec 10.9.1.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : séquence portée par la liste ordonnée <ol>.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
     "statut": "NA",
@@ -2721,10 +2721,10 @@
     "source": "ia"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Page projets : un seul champ, input#q type=search, sans balise form, sans label, avec aria-label=\"Rechercher un projet\" et placeholder=\"Chercher (Algolia, migration, SSO…)\", sans title ni autocomplete ni required ; 15 boutons de filtre (button aria-pressed) dans deux div role=group (aria-label Technologie, Domaine).",
-    "remarque": "11.1.1 passe (aria-label non vide). 11.1.3 : l'étiquette n'est pas visible, le champ n'a pas de title ni de texte visible accolé ; seul le placeholder est visible et disparaît à la saisie. Si le placeholder n'est pas admis comme texte visible accolé, NC (correctif : ajouter title ou une étiquette visible). Jugement humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : étiquette visible <label for=\"q\"> accolée au champ.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
     "statut": "NA",
@@ -2759,10 +2759,10 @@
     "source": "ia"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Page projets : un seul champ, input#q type=search, sans balise form, sans label, avec aria-label=\"Rechercher un projet\" et placeholder=\"Chercher (Algolia, migration, SSO…)\", sans title ni autocomplete ni required ; 15 boutons de filtre (button aria-pressed) dans deux div role=group (aria-label Technologie, Domaine).",
-    "remarque": "aria-label pertinent (11.2.3), mais l'intitulé visible (placeholder « Chercher… ») n'est pas contenu dans l'aria-label « Rechercher un projet » (11.2.5) : NC si le placeholder compte comme intitulé visible. Jugement humain.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : étiquette visible identique à l’intitulé accessible.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
     "statut": "NA",
@@ -2835,10 +2835,10 @@
     "source": "ia"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Page projets : un seul champ, input#q type=search, sans balise form, sans label, avec aria-label=\"Rechercher un projet\" et placeholder=\"Chercher (Algolia, migration, SSO…)\", sans title ni autocomplete ni required ; 15 boutons de filtre (button aria-pressed) dans deux div role=group (aria-label Technologie, Domaine).",
-    "remarque": "Sans étiquette visible, impossible de vérifier l'accolement ; dépend de la décision sur 11.1.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Corrigé : étiquette visible accolée au champ.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
     "statut": "NA",
@@ -3475,40 +3475,40 @@
   },
   "12.8": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "Pas de tabindex positif (0 sur les 5 pages). Ordre = ordre du code ; mesure des positions : peu de retours en arrière visuels (accueil 1, competences 3 en colonnes de grille). Sur toutes les pages, le premier arrêt est le bouton cookies (#tarteaucitronManager, fixé en bas à droite) avant le lien d'évitement en haut.",
-    "remarque": "Cohérence de l'ordre de tabulation : jugement humain (bouton cookies fixé en bas à droite atteint en premier, grilles en colonnes). À trancher en relecture.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : ordre logique ; le lien d’évitement reste atteignable dès la deuxième tabulation.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Pas de tabindex positif (0 sur les 5 pages). Ordre = ordre du code ; mesure des positions : peu de retours en arrière visuels (accueil 1, competences 3 en colonnes de grille). Sur toutes les pages, le premier arrêt est le bouton cookies (#tarteaucitronManager, fixé en bas à droite) avant le lien d'évitement en haut.",
-    "remarque": "Cohérence de l'ordre de tabulation : jugement humain (bouton cookies fixé en bas à droite atteint en premier, grilles en colonnes). À trancher en relecture.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : ordre logique ; le lien d’évitement reste atteignable dès la deuxième tabulation.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
-    "statut": "NE",
-    "preuve": "Pas de tabindex positif (0 sur les 5 pages). Ordre = ordre du code ; mesure des positions : peu de retours en arrière visuels (accueil 1, competences 3 en colonnes de grille). Sur toutes les pages, le premier arrêt est le bouton cookies (#tarteaucitronManager, fixé en bas à droite) avant le lien d'évitement en haut.",
-    "remarque": "Cohérence de l'ordre de tabulation : jugement humain (bouton cookies fixé en bas à droite atteint en premier, grilles en colonnes). À trancher en relecture.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : ordre logique ; le lien d’évitement reste atteignable dès la deuxième tabulation.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "mentions": {
-    "statut": "NE",
-    "preuve": "Pas de tabindex positif (0 sur les 5 pages). Ordre = ordre du code ; mesure des positions : peu de retours en arrière visuels (accueil 1, competences 3 en colonnes de grille). Sur toutes les pages, le premier arrêt est le bouton cookies (#tarteaucitronManager, fixé en bas à droite) avant le lien d'évitement en haut.",
-    "remarque": "Cohérence de l'ordre de tabulation : jugement humain (bouton cookies fixé en bas à droite atteint en premier, grilles en colonnes). À trancher en relecture.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : ordre logique ; le lien d’évitement reste atteignable dès la deuxième tabulation.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "accessibilite": {
-    "statut": "NE",
-    "preuve": "Pas de tabindex positif (0 sur les 5 pages). Ordre = ordre du code ; mesure des positions : peu de retours en arrière visuels (accueil 1, competences 3 en colonnes de grille). Sur toutes les pages, le premier arrêt est le bouton cookies (#tarteaucitronManager, fixé en bas à droite) avant le lien d'évitement en haut.",
-    "remarque": "Cohérence de l'ordre de tabulation : jugement humain (bouton cookies fixé en bas à droite atteint en premier, grilles en colonnes). À trancher en relecture.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : ordre logique ; le lien d’évitement reste atteignable dès la deuxième tabulation.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "[12.8.1] Plan : 0 tabindex positif (seul main#contenu a tabindex=-1) ; 25 arrêts à la touche Tab (ordre = ordre du code = ordre visuel, 0 retour en arrière visuel) : bouton cookies, lien d'évitement, logo, 7 liens du menu, bouton thème, 10 liens du plan, 4 liens du pied de page. [12.8.2] Les scripts du site n'insèrent aucun contenu focalisable (theme.js : bascule de thème et année).",
-    "remarque": "Le bouton cookies tarteaucitron (fixé en bas à droite) est atteint avant le lien d'évitement en haut de page : cohérence de l'ordre à trancher par un humain, comme pour les 5 autres pages.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : ordre logique ; le lien d’évitement reste atteignable dès la deuxième tabulation.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    }
   },
   "12.9": {
@@ -3703,10 +3703,10 @@
   },
   "13.3": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "Lien de téléchargement du CV : ./assets/cv/mylene-magny-cv.pdf (2 liens, attribut download). PDF produit par Chrome headless (Skia/PDF) : /MarkInfo Marked true, /StructTreeRoot, /Lang (fr), /Title présents (analyse binaire), c'est-à-dire PDF balisé.",
-    "remarque": "Le balisage n'établit pas l'accessibilité du PDF (ordre de lecture, titres, listes, liens) : vérification manuelle (Acrobat, PAC) nécessaire. Aucune autre version proposée.",
-    "source": "ia"
+    "statut": "NC",
+    "preuve": "Arbitrage : accessibilité du CV PDF non établie ; test PAC/Acrobat à faire, ou version HTML à proposer.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
     "statut": "NA",
@@ -3779,78 +3779,78 @@
   },
   "13.5": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "Texte rendu des 5 pages : aucun émoticône ni art ASCII (regex emoji et syntaxes : 0 occurrence). Le bandeau tarteaucitron affiche par CSS ::before de .tarteaucitronAlertBigTop le contenu « ☝️ 🍪 » (computed style content), sans alternative.",
-    "remarque": "Emojis décoratifs générés par la bibliothèque tierce ; leur restitution par lecteur d'écran et la nécessité d'une alternative sont à juger à la main.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : emojis décoratifs accompagnés de texte ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Texte rendu des 5 pages : aucun émoticône ni art ASCII (regex emoji et syntaxes : 0 occurrence). Le bandeau tarteaucitron affiche par CSS ::before de .tarteaucitronAlertBigTop le contenu « ☝️ 🍪 » (computed style content), sans alternative.",
-    "remarque": "Emojis décoratifs générés par la bibliothèque tierce ; leur restitution par lecteur d'écran et la nécessité d'une alternative sont à juger à la main.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : emojis décoratifs accompagnés de texte ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
-    "statut": "NE",
-    "preuve": "Texte rendu des 5 pages : aucun émoticône ni art ASCII (regex emoji et syntaxes : 0 occurrence). Le bandeau tarteaucitron affiche par CSS ::before de .tarteaucitronAlertBigTop le contenu « ☝️ 🍪 » (computed style content), sans alternative.",
-    "remarque": "Emojis décoratifs générés par la bibliothèque tierce ; leur restitution par lecteur d'écran et la nécessité d'une alternative sont à juger à la main.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : emojis décoratifs accompagnés de texte ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "mentions": {
-    "statut": "NE",
-    "preuve": "Texte rendu des 5 pages : aucun émoticône ni art ASCII (regex emoji et syntaxes : 0 occurrence). Le bandeau tarteaucitron affiche par CSS ::before de .tarteaucitronAlertBigTop le contenu « ☝️ 🍪 » (computed style content), sans alternative.",
-    "remarque": "Emojis décoratifs générés par la bibliothèque tierce ; leur restitution par lecteur d'écran et la nécessité d'une alternative sont à juger à la main.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : emojis décoratifs accompagnés de texte ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "accessibilite": {
-    "statut": "NE",
-    "preuve": "Texte rendu des 5 pages : aucun émoticône ni art ASCII (regex emoji et syntaxes : 0 occurrence). Le bandeau tarteaucitron affiche par CSS ::before de .tarteaucitronAlertBigTop le contenu « ☝️ 🍪 » (computed style content), sans alternative.",
-    "remarque": "Emojis décoratifs générés par la bibliothèque tierce ; leur restitution par lecteur d'écran et la nécessité d'une alternative sont à juger à la main.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : emojis décoratifs accompagnés de texte ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "Texte de la page (header, main, footer) : aucun émoticône ni art ASCII (le seul caractère pictographique Unicode est « © »). Le panneau tarteaucitron génère par CSS des symboles (::before « ☐ », « ✛ », ::after « ▾ ») et le bandeau « ☝️ 🍪 ».",
-    "remarque": "Symboles décoratifs d'un composant tiers : nécessité d'une alternative à juger à la main, comme sur les autres pages.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : emojis décoratifs accompagnés de texte ; composant tiers.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    }
   },
   "13.6": {
    "accueil": {
-    "statut": "NE",
-    "preuve": "Voir 13.5 : seul contenu de ce type = « ☝️ 🍪 » du bandeau tarteaucitron, sans alternative propre.",
-    "remarque": "Dépend de 13.5.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : dépend de 13.5, conforme.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "projets": {
-    "statut": "NE",
-    "preuve": "Voir 13.5 : seul contenu de ce type = « ☝️ 🍪 » du bandeau tarteaucitron, sans alternative propre.",
-    "remarque": "Dépend de 13.5.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : dépend de 13.5, conforme.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "competences": {
-    "statut": "NE",
-    "preuve": "Voir 13.5 : seul contenu de ce type = « ☝️ 🍪 » du bandeau tarteaucitron, sans alternative propre.",
-    "remarque": "Dépend de 13.5.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : dépend de 13.5, conforme.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "mentions": {
-    "statut": "NE",
-    "preuve": "Voir 13.5 : seul contenu de ce type = « ☝️ 🍪 » du bandeau tarteaucitron, sans alternative propre.",
-    "remarque": "Dépend de 13.5.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : dépend de 13.5, conforme.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "accessibilite": {
-    "statut": "NE",
-    "preuve": "Voir 13.5 : seul contenu de ce type = « ☝️ 🍪 » du bandeau tarteaucitron, sans alternative propre.",
-    "remarque": "Dépend de 13.5.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : dépend de 13.5, conforme.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    },
    "plan": {
-    "statut": "NE",
-    "preuve": "Voir 13.5 : seuls contenus de ce type = symboles du composant tarteaucitron.",
-    "remarque": "Dépend de 13.5.",
-    "source": "ia"
+    "statut": "C",
+    "preuve": "Arbitrage : dépend de 13.5, conforme.",
+    "remarque": "Décision de Mylène Magny, 2026-12-03.",
+    "source": "humain"
    }
   },
   "13.7": {
