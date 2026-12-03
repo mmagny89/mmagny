@@ -15,12 +15,15 @@ function fiche(p){
 const modal=$('#modal');
 let navIds=[],navI=0;
 function showProject(id){
+  const had=document.activeElement&&document.activeElement.closest?document.activeElement.closest('#pnav [data-step]'):null,stepVal=had?had.dataset.step:null;
   const ids=[...document.querySelectorAll('[data-open]')].filter(b=>!b.closest('[hidden]')).map(b=>b.dataset.open);
   navIds=ids.includes(id)?ids:[id];navI=navIds.indexOf(id);
   $('#mpanel').innerHTML=fiche(byId(id));
   $('#pnav').innerHTML=navIds.length>1?`<button type="button" data-step="-1">${svg('arrow')}Précédent</button><span>${navI+1} / ${navIds.length}</span><button type="button" data-step="1">Suivant${svg('arrow')}</button>`:'';
   if(!modal.open)modal.showModal();
   modal.scrollTop=0;
+  const cible=stepVal&&$('#pnav [data-step="'+stepVal+'"]');
+  if(cible)cible.focus();else if(modal.open&&!modal.contains(document.activeElement))$('#mx').focus();
   if($('#pgrid'))history.replaceState(null,'','#'+id);
 }
 if(modal){
