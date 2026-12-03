@@ -9,6 +9,8 @@ refonte visible par le visiteur, et non comme un changement d'API.
 
 ## [Non publié]
 
+## [2.1.0] - 2026-12-03
+
 ### Ajouté
 
 - Page `/equipage/` : l'équipage de mes agents et skills Claude Code, en
@@ -24,6 +26,13 @@ refonte visible par le visiteur, et non comme un changement d'API.
 - Statut : disponible dès maintenant (site, `llms.txt`, données structurées,
   CV PDF) ; le poste chez Net.Com est daté « 2017 à 2026 ».
 - Projet Envie de Jouer : en ligne sur enviedejouer89.fr.
+
+### Corrigé
+
+- Page Projets : les cartes masquées par un filtre s'affichaient toujours.
+- Pages de texte (mentions légales, accessibilité, plan du site) : espacement
+  entre titres, paragraphes et listes.
+- Rapport de conformité en `noindex`, retiré du sitemap.
 
 ## [2.0.0] - 2026-10-31
 
@@ -182,7 +191,8 @@ Première mise en ligne.
 - Bandeau de consentement aux cookies et mesure d'audience conditionnelle.
 - Jeu d'icônes et manifeste du site.
 
-[Non publié]: https://github.com/mmagny89/mmagny/compare/v2.0.0...HEAD
+[Non publié]: https://github.com/mmagny89/mmagny/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/mmagny89/mmagny/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/mmagny89/mmagny/compare/v1.1.0...v2.0.0
 [1.1.0]: https://github.com/mmagny89/mmagny/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/mmagny89/mmagny/releases/tag/v1.0.0
