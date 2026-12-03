@@ -57,7 +57,7 @@ nav a,.theme{font:500 .88rem var(--f-body);text-decoration:none;padding:0 12px;b
 nav a:hover{color:var(--fg)}
 nav a[aria-current="page"]{color:var(--fg);background:var(--surface2)}
 .theme{border:1px solid var(--ctl);background:none;cursor:pointer;color:var(--fg)}
-@media(max-width:900px){.bar{flex-wrap:wrap;padding-block:4px}nav{order:3;width:100%;overflow-x:auto}}
+@media(max-width:900px){.bar{flex-wrap:wrap;padding-block:4px}nav{order:3;width:100%;flex-wrap:wrap}}
 
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:6px;font:600 .95rem var(--f-body);text-decoration:none;border:1px solid var(--fg);cursor:pointer;background:none;color:var(--fg)}
 .btn.solid{background:var(--fg);color:var(--bg)}
@@ -75,7 +75,7 @@ nav a[aria-current="page"]{color:var(--fg);background:var(--surface2)}
 .term .tb{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid #ffffff14;color:var(--term-dim);font-size:.74rem}
 .term .tb b{width:9px;height:9px;border-radius:50%;background:#ffffff25;display:inline-block}
 .term .tb span{margin-left:8px;flex:1}
-.term .tb button{background:none;border:1px solid #ffffff66;color:var(--term-dim);border-radius:5px;font:inherit;padding:0 10px;min-height:44px;cursor:pointer;margin-block:-8px}
+.term .tb button{background:none;border:1px solid var(--term-fg);color:var(--term-dim);border-radius:5px;font:inherit;padding:0 10px;min-height:44px;cursor:pointer;margin-block:-8px}
 .term pre{margin:0;padding:16px 18px;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;min-height:11.5em}
 .tk{color:#9AA6F2}.ts{color:#8FD6A8}.tc{color:var(--term-dim)}.ta{color:#F0A449}
 
@@ -155,7 +155,7 @@ button.card:hover{border-color:var(--php);transform:translateY(-2px)}
 
 .contact{background:var(--term);color:var(--term-fg);border-radius:14px;padding:clamp(28px,5vw,56px);display:grid;gap:24px;border:1px solid var(--line)}
 .contact h2{color:#fff}
-.contact .btn{color:#fff;border-color:#ffffff55}
+.contact .btn{color:#fff;border-color:var(--term-fg)}
 .contact .btn.solid{background:#fff;color:#0A0B0F;border-color:#fff}
 .contact .mono{color:var(--term-dim)}
 footer{padding-block:32px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
@@ -264,3 +264,5 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 
 .sub{font:700 1.1rem/1.1 var(--f-display);letter-spacing:-.01em}
 .term .tb{color:var(--term-dim)}
+/* Anneau de focus clair sur les blocs sombres (RGAA 10.7, 3.3) : le violet du site y tombe à 2,96:1. */
+.term :focus-visible,.contact :focus-visible{outline-color:var(--term-fg)}
