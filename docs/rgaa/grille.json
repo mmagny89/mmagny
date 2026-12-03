@@ -2119,9 +2119,9 @@
     "source": "humain"
    },
    "competences": {
-    "statut": "NC",
-    "preuve": "[9.3.1] DOM rendu : article.card.skill > ul.meta et ul.links en ul/li (corrigés) ; mais div.tags > span.chip ×11 (rubrique « Outillage », competences.html:188 : Git GitHub / GitLab, Docker, CI/CD, Composer, Drush, Bash, Twig, JavaScript…) reste en div/span, hors ul/li. | [9.3.2] Aucune liste ordonnée. | [9.3.3] Aucun <dl> ni liste terme/description.",
-    "remarque": "[9.3.1] Passer div.tags > span.chip de competences.html:188 en ul.tags > li.chip (la règle CSS :where(ul.tags…) existe déjà). Rangée de 4 liens du pied de page : à trancher, voir mentions.",
+    "statut": "C",
+    "preuve": "Rejeu : 0 div.tags / span.chip dans competences.html ; rubrique Outillage en ul.tags > li.chip ; menu et pied de page en ul/li.",
+    "remarque": "Corrigé après évaluation.",
     "source": "ia"
    },
    "mentions": {
