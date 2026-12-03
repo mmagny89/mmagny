@@ -280,3 +280,12 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 .skill .links li{display:inline-flex}
 :where(h3.label,h4.label){margin:0}
 .flinks{display:flex;flex-wrap:wrap;gap:8px 24px;list-style:none;margin:0;padding:0}
+/* Pages de texte (mentions légales, accessibilité, plan du site) : respiration entre les blocs */
+.texte{max-width:760px}
+.texte h2{font-size:1.5rem;margin:2.75rem 0 .9rem}
+.texte p,.texte ul,.texte ol{margin:0 0 1.15rem;line-height:1.8}
+.texte ul,.texte ol{padding-left:1.4rem}
+.texte li{margin-bottom:.55rem}
+.texte li>ul{margin:.55rem 0 0}
+.texte dt{font-weight:600;margin-top:1rem}
+.texte dd{margin:.2rem 0 0}
