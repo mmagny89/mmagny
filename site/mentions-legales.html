@@ -32,7 +32,7 @@
             "DenyAllCta" : true, /* Afficher le bouton Tout refuser */
             "AcceptAllCta" : true, /* Afficher le bouton Tout accepter */
             "highPrivacy": true, /* Attendre le consentement */
-            "alwaysNeedConsent": false, /* Demander le consentement même pour les services "Privacy by design" */
+            "alwaysNeedConsent": true, /* Demander le consentement même pour les services "Privacy by design" */
 
             "handleBrowserDNTRequest": false, /* Refuser tout par défaut si Do Not Track est activé sur le navigateur */
 
@@ -51,7 +51,7 @@
 
             //"customCloserId": "", /* Optionnel a11y: ID personnalisé pour ouvrir le panel */
 
-            "googleConsentMode": true, /* Activer le Google Consent Mode v2 pour Google ads & GA4 */
+            "googleConsentMode": false, /* Activer le Google Consent Mode v2 pour Google ads & GA4 */
             "bingConsentMode": true, /* Activer le Bing Consent Mode pour Clarity & Bing Ads */
             "pianoConsentMode": true, /* Activer le Consent Mode pour Piano Analytics */
             "pianoConsentModeEssential": false, /* Activer par défaut le mode Essential de Piano */
@@ -69,6 +69,9 @@
         // tarteaucitron.user.gtagCrossdomain = ['example.com', 'example2.com'];
         tarteaucitron.user.gtagMore = function () { /* add here your optionnal gtag() */ };
         (tarteaucitron.job = tarteaucitron.job || []).push('gtag');
+        tarteaucitron.user.matomoId = 1;
+        tarteaucitron.user.matomoHost = 'https://matomo.mmagny.fr/';
+        (tarteaucitron.job = tarteaucitron.job || []).push('matomo');
     </script>
 
     <meta charset="utf-8" />
@@ -108,27 +111,9 @@
     <link rel="manifest" href="./assets/favicon/site.webmanifest">
     <meta name="theme-color" content="#0f172a">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./assets/css/site.css?v=20261203">
+    <link rel="stylesheet" href="./assets/css/site.css?v=20261203b">
     <script>try{var th=localStorage.getItem('theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
 
-<!-- Matomo -->
-    <script>
-        var _paq = window._paq = window._paq || [];
-        /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
-        _paq.push(['trackPageView']);
-        _paq.push(['enableLinkTracking']);
-        (function() {
-            var u="//matomo.mmagny.fr/";
-            _paq.push(['setTrackerUrl', u+'matomo.php']);
-            _paq.push(['setSiteId', '1']);
-            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-            g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
-        })();
-    </script>
-    <!-- End Matomo Code -->
 </head>
 
 
@@ -166,13 +151,12 @@
     <p>Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Chypre. Site : <a href="https://www.hostinger.com/" rel="noopener">hostinger.com</a>.</p>
 
     <h2>Données personnelles et cookies</h2>
-    <p>Le site n’a ni compte, ni formulaire : il ne collecte pas de données autrement que par les services ci-dessous.</p>
+    <p>Le site n’a ni compte, ni formulaire : il ne collecte pas de données autrement que par les deux services de mesure d’audience ci-dessous. <strong>Aucun des deux n’est chargé, et aucun cookie n’est déposé, avant votre accord</strong> donné avec le bandeau de gestion des cookies.</p>
     <ul>
-      <li><strong>Matomo</strong>, installé sur un serveur de l’éditrice (<code>matomo.mmagny.fr</code>) : statistiques de fréquentation. Il dépose des cookies de mesure d’audience (<code>_pk_id</code>, <code>_pk_ses</code>) dès l’arrivée sur le site.</li>
-      <li><strong>Google Analytics</strong> : son script est chargé avec le site. Les cookies <code>_ga</code> ne sont déposés qu’après votre accord, donné ou refusé avec le bandeau de gestion des cookies. Avant votre choix, Google peut recevoir un signal de visite sans cookie.</li>
-      <li><strong>Google Fonts</strong> : les polices du site sont servies par Google, ce qui lui transmet votre adresse IP.</li>
+      <li><strong>Matomo</strong>, installé sur un serveur de l’éditrice (<code>matomo.mmagny.fr</code>) : statistiques de fréquentation. Cookies : <code>_pk_id</code>, <code>_pk_ses</code>.</li>
+      <li><strong>Google Analytics</strong> : statistiques de fréquentation. Cookies : <code>_ga</code>, <code>_ga_7Z94XRN9K2</code>.</li>
     </ul>
-    <p>Vous pouvez modifier votre choix à tout moment avec le panneau de gestion des cookies (<a href="#tarteaucitron">ouvrir le panneau</a>). Vous disposez d’un droit d’accès, de rectification et d’effacement des données vous concernant : écrivez à <a href="mailto:contact@mmagny.fr">contact@mmagny.fr</a>. En cas de désaccord, vous pouvez saisir la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">CNIL</a>.</p>
+    <p>Les polices du site sont servies par le site lui-même : aucune requête n’est envoyée à un tiers au chargement des pages. Vous pouvez modifier votre choix à tout moment avec le panneau de gestion des cookies (<a href="#tarteaucitron">ouvrir le panneau</a>). Vous disposez d’un droit d’accès, de rectification et d’effacement des données vous concernant : écrivez à <a href="mailto:contact@mmagny.fr">contact@mmagny.fr</a>. En cas de désaccord, vous pouvez saisir la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">CNIL</a>.</p>
 
     <h2>Propriété intellectuelle</h2>
     <p>Les textes, illustrations et le code des pages sont l’œuvre de l’éditrice, sauf mention contraire. Toute reproduction sans accord préalable est interdite, en dehors des courtes citations avec indication de la source.</p>
@@ -182,7 +166,7 @@
   </section>
 </main>
 <footer class="wrap"><span>© <span id="year"></span> Mylène Magny, développeuse back-⁠end PHP</span><a class="mono" href="/plan-du-site.html">Plan du site</a><a class="mono" href="/mentions-legales.html" aria-current="page">Mentions légales</a><a class="mono" href="/accessibilite.html">Accessibilité : non conforme</a><a class="mono" href="mailto:contact@mmagny.fr">contact@mmagny.fr</a></footer>
-<script src="./assets/js/icons.js?v=20261203"></script>
-<script src="./assets/js/theme.js?v=20261203"></script>
+<script src="./assets/js/icons.js?v=20261203b"></script>
+<script src="./assets/js/theme.js?v=20261203b"></script>
 </body>
 </html>
