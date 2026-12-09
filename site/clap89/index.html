@@ -72,6 +72,9 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
 .shots{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:28px}
 .shots.mob{grid-template-columns:repeat(auto-fit,minmax(200px,260px));justify-content:start}
 .note{font-size:.9rem;color:var(--muted);margin-top:20px}
+.sub{margin:40px 0 4px;font-size:1.15rem}
+.shots.tall .zoom{max-height:440px;overflow:hidden}
+.shots.tall .zoom img{height:440px;object-fit:cover;object-position:top}
 .prices{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:28px}
 .price{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
 .price .amount{font:700 2rem/1 var(--display)}
@@ -170,21 +173,36 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 
 <section id="captures" aria-labelledby="t-captures">
   <h2 id="t-captures">Quelques écrans</h2>
-  <p class="lead">Captures de la version de démonstration, avec des données fictives : d’abord un festival de cinéma, puis un festival de jeux.</p>
-  <div class="shots">
-    <figure><button type="button" class="zoom" aria-label="Agrandir : Programme public du festival, filtrable par jour, salle et section, avec boutons agenda et PDF"><img src="img/public-programme.jpg" width="1280" height="800" loading="lazy" alt="Programme public du festival, filtrable par jour, salle et section, avec boutons agenda et PDF"></button><figcaption>Programme public : par jour, par salle, par section.</figcaption></figure>
-    <figure><button type="button" class="zoom" aria-label="Agrandir : Liste des séances côté organisateur avec salle, horaire et boutons de modification"><img src="img/seances.jpg" width="1280" height="800" loading="lazy" alt="Liste des séances côté organisateur avec salle, horaire et boutons de modification"></button><figcaption>Côté organisateur : les séances, avec salle et horaires.</figcaption></figure>
-    <figure><button type="button" class="zoom" aria-label="Agrandir : Proposition de placements de bénévoles sur des créneaux, cases à cocher pour valider"><img src="img/affectations.jpg" width="1280" height="800" loading="lazy" alt="Proposition de placements de bénévoles sur des créneaux, cases à cocher pour valider"></button><figcaption>Placement des bénévoles : une proposition que l'on valide ou ajuste.</figcaption></figure>
-    <figure><button type="button" class="zoom" aria-label="Agrandir : Tableau de bord listant les créneaux qui manquent de bénévoles"><img src="img/tableau-de-bord.jpg" width="1280" height="800" loading="lazy" alt="Tableau de bord listant les créneaux qui manquent de bénévoles"></button><figcaption>Tableau de bord : où il manque du monde, en priorité.</figcaption></figure>
-    <figure><button type="button" class="zoom" aria-label="Agrandir : Liste des candidatures d'exposants d'un festival de jeux, avec statuts, emplacements et pièces manquantes"><img src="img/exposants.jpg" width="1280" height="800" loading="lazy" alt="Liste des candidatures d'exposants d'un festival de jeux, avec statuts, emplacements et pièces manquantes"></button><figcaption>Festival de jeux : candidatures d'exposants, statuts, pièces manquantes, solde.</figcaption></figure>
-    <figure><button type="button" class="zoom" aria-label="Agrandir : Attribution d'un emplacement à un exposant dans un festival de jeux"><img src="img/emplacements.jpg" width="1280" height="800" loading="lazy" alt="Attribution d'un emplacement à un exposant dans un festival de jeux"></button><figcaption>Festival de jeux : attribution des emplacements aux exposants.</figcaption></figure>
-  </div>
+  <p class="lead">Données fictives. <strong>Rien de ce qui suit n’est le design définitif</strong> : l’habillage visuel de l’outil n’est pas encore posé. Je te montre d’abord où va le design, puis ce que fait l’outil aujourd’hui.</p>
+
+  <h3 class="sub">Le design en préparation (presque définitif)</h3>
+  <p class="note">Maquettes de l’habillage provisoire : couleurs, boutons, navigation sur téléphone. Elles ne sont pas encore branchées sur l’outil.</p>
   <div class="shots mob">
-    <figure><button type="button" class="zoom" aria-label="Agrandir : Planning personnel d'un bénévole sur téléphone avec bouton d'ajout à l'agenda"><img src="img/planning-mobile.jpg" width="780" height="1560" loading="lazy" alt="Planning personnel d'un bénévole sur téléphone avec bouton d'ajout à l'agenda"></button><figcaption>Le planning d'un bénévole, sur téléphone.</figcaption></figure>
-    <figure><button type="button" class="zoom" aria-label="Agrandir : Écran de vote d'un membre du jury sur téléphone, avec notes de un à cinq"><img src="img/jury-mobile.jpg" width="780" height="1560" loading="lazy" alt="Écran de vote d'un membre du jury sur téléphone, avec notes de un à cinq"></button><figcaption>Le vote d'un membre du jury.</figcaption></figure>
-    <figure><button type="button" class="zoom" aria-label="Agrandir : Compteur d'entrées sur téléphone"><img src="img/compteur-mobile.jpg" width="780" height="1560" loading="lazy" alt="Compteur d'entrées sur téléphone"></button><figcaption>Le comptage des entrées le jour J.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de l'accueil d'un événement sur téléphone : tâches à traiter et jauges de remplissage"><img src="img/design-tableau-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de l'accueil d'un événement sur téléphone : tâches à traiter et jauges de remplissage"></button><figcaption>Accueil : ce qu'il y a à traiter, et le remplissage d'un coup d'œil.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Maquette du planning des bénévoles sur téléphone, avec créneaux sous-dotés et alerte de conflit"><img src="img/design-planning-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette du planning des bénévoles sur téléphone, avec créneaux sous-dotés et alerte de conflit"></button><figcaption>Planning : les créneaux qui manquent de monde, avec détection des conflits.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Maquette du comptage des entrées sur téléphone, avec jauge et gros boutons, utilisable hors ligne"><img src="img/design-jourj-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette du comptage des entrées sur téléphone, avec jauge et gros boutons, utilisable hors ligne"></button><figcaption>Jour J : comptage à gros boutons, même sans réseau.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de la page publique du festival sur téléphone"><img src="img/design-public-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de la page publique du festival sur téléphone"></button><figcaption>Page publique du festival, sur téléphone.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de l'accueil d'un festival de jeux, aux couleurs violettes"><img src="img/design-jeux-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de l'accueil d'un festival de jeux, aux couleurs violettes"></button><figcaption>Festival de jeux : même outil, autres couleurs.</figcaption></figure>
   </div>
-  <p class="note">L'apparence est sobre et sera personnalisable aux couleurs de CLAP 89 (logo, couleurs, nom d'expéditeur des e-mails).</p>
+  <div class="shots">
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Maquette d'un écran de gestion sur ordinateur"><img src="img/design-bureau.jpg" width="2560" height="1600" loading="lazy" alt="Maquette d'un écran de gestion sur ordinateur"></button><figcaption>Sur ordinateur : l'écran de gestion.</figcaption></figure>
+  </div>
+
+  <h3 class="sub">L’outil aujourd’hui (apparence provisoire)</h3>
+  <p class="note">Ces captures montrent les fonctions, pas le rendu : le style est volontairement neutre en attendant le design ci-dessus.</p>
+  <div class="shots tall">
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Tableau de bord : remplissage des créneaux par pôle, candidatures de bénévoles, exposants, occupation des emplacements"><img src="img/outil-tableau-de-bord.jpg" width="1800" height="3000" loading="lazy" alt="Tableau de bord : remplissage des créneaux par pôle, candidatures de bénévoles, exposants, occupation des emplacements"></button><figcaption>Tableau de bord : remplissage par pôle, candidatures, exposants, emplacements.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Liste des séances du festival avec salle, horaire, films et statut public ou interne"><img src="img/outil-seances.jpg" width="1800" height="2500" loading="lazy" alt="Liste des séances du festival avec salle, horaire, films et statut public ou interne"></button><figcaption>Séances : salle, horaire, films, public ou interne.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Remplissage des séances : spectateurs présents sur la jauge de chaque salle, par film et par section"><img src="img/outil-remplissage.jpg" width="1800" height="2600" loading="lazy" alt="Remplissage des séances : spectateurs présents sur la jauge de chaque salle, par film et par section"></button><figcaption>Remplissage des salles, séance par séance, par film et par section.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Suivi d'un prix : membres du jury, films notés, films en compétition, bouton de clôture du vote"><img src="img/outil-jury.jpg" style="height:auto" width="1800" height="1544" loading="lazy" alt="Suivi d'un prix : membres du jury, films notés, films en compétition, bouton de clôture du vote"></button><figcaption>Jury : qui a voté quoi, et clôture du vote en un geste.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Entrées du jour : présents, entrées et sorties par point de comptage, par salle et par catégorie, alerte de jauge atteinte"><img src="img/outil-entrees.jpg" width="1800" height="2200" loading="lazy" alt="Entrées du jour : présents, entrées et sorties par point de comptage, par salle et par catégorie, alerte de jauge atteinte"></button><figcaption>Entrées : présents, par porte, par salle, alerte de jauge.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Candidatures de bénévoles avec filtres par état, disponibilité et compétence, et export CSV"><img src="img/outil-benevoles.jpg" width="1800" height="2700" loading="lazy" alt="Candidatures de bénévoles avec filtres par état, disponibilité et compétence, et export CSV"></button><figcaption>Bénévoles : candidatures, filtres, validation, export.</figcaption></figure>
+  </div>
+  <div class="shots mob tall">
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Remplissage des séances sur téléphone"><img src="img/outil-remplissage-mobile.jpg" width="780" height="3000" loading="lazy" alt="Remplissage des séances sur téléphone"></button><figcaption>Remplissage, sur téléphone.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Entrées du jour sur téléphone"><img src="img/outil-entrees-mobile.jpg" width="780" height="3000" loading="lazy" alt="Entrées du jour sur téléphone"></button><figcaption>Entrées, sur téléphone.</figcaption></figure>
+  </div>
+  <p class="note">L’apparence sera personnalisable aux couleurs de CLAP 89 (logo, couleurs, nom d’expéditeur des e-mails).</p>
 </section>
 
 <section id="formules" aria-labelledby="t-formules">
