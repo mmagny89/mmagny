@@ -264,12 +264,14 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
     <li><label for="q21">Qui d'autre devrait voir cette présentation (bureau, autres festivals que tu connais) ?</label><textarea id="q21" name="q21" rows="2"></textarea></li>
   </ol></div>
   <div class="q-actions">
-    <button type="button" id="q-copier">Copier mes réponses</button>
-    <button type="button" id="q-json">Télécharger (JSON)</button>
+    <button type="button" id="q-envoyer">Envoyer mes réponses</button>
+    <input type="text" id="q-site" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <button class="ghost" type="button" id="q-copier">Copier mes réponses</button>
+    <button type="button" id="q-json" class="ghost">Télécharger (JSON)</button>
     <button type="button" id="q-vider" class="ghost">Tout effacer</button>
     <p id="q-etat" role="status" aria-live="polite"></p>
   </div>
-  <p class="q-note">Tes réponses sont enregistrées automatiquement sur cet appareil, dans ce navigateur, et ne sont envoyées nulle part. Copie-les ou télécharge-les pour me les transmettre.</p>
+  <p class="q-note">Tes réponses sont gardées automatiquement sur cet appareil. Elles ne me sont transmises que si tu cliques sur « Envoyer mes réponses » (aucune donnée personnelle demandée) ; tu peux aussi les copier ou les télécharger.</p>
   </div>
 </section>
 
@@ -315,6 +317,15 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
     return out}
   function dire(m){etat.textContent=m;setTimeout(function(){etat.textContent=''},4000)}
   function texte(){return reponses().map(function(r){return r.theme+'\n'+r.question+'\n→ '+(r.choix?r.choix.join(', '):'')+(r.choix&&r.reponse?' — ':'')+(r.reponse||'')}).join('\n\n')}
+  document.getElementById('q-envoyer').addEventListener('click',function(){
+    var b=this;
+    if(!reponses().length){dire('Rien à envoyer pour le moment.');return}
+    b.disabled=true;
+    fetch('enregistrer.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({texte:texte(),site:document.getElementById('q-site').value})})
+      .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
+      .then(function(x){dire(x.ok?x.j.message:(x.j.message||'Envoi impossible.')+' Télécharge le fichier pour me le transmettre.')})
+      .catch(function(){dire('Envoi impossible. Télécharge le fichier pour me le transmettre.')})
+      .then(function(){b.disabled=false})});
   document.getElementById('q-copier').addEventListener('click',function(){
     if(!reponses().length){dire('Rien à copier pour le moment.');return}
     if(navigator.clipboard){navigator.clipboard.writeText(texte()).then(function(){dire('Réponses copiées.')},function(){dire('Copie impossible : utilise le téléchargement.')})}else{dire('Copie impossible : utilise le téléchargement.')}});
