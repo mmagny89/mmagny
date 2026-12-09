@@ -68,6 +68,15 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
 .rules li{padding-left:28px;position:relative}
 .rules li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
 .q-group{margin-top:28px}
+.q-group textarea{display:block;width:100%;margin-top:6px;min-height:44px;padding:10px 12px;font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:8px;resize:vertical}
+.q-group textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.q-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px}
+.q-actions button{min-height:44px;padding:0 18px;font:600 1rem var(--body, inherit);color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:8px;cursor:pointer}
+.q-actions button.ghost{color:var(--accent);background:transparent}
+.q-actions button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#q-etat{color:var(--muted);margin:0}
+.q-note{color:var(--muted);font-size:.9rem;margin-top:12px}
+@media print{.q-actions,.q-note{display:none}}
 .q-group ol{margin:12px 0 0;padding-left:1.4em}
 .q-group li{margin-top:8px}
 .q-group li::marker{color:var(--accent);font-weight:600}
@@ -194,46 +203,55 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 
 <section id="questions" aria-labelledby="t-questions">
   <h2 id="t-questions">Tes retours, Simon</h2>
-  <p class="lead">Quelques questions pour caler l'outil sur la réalité de tes deux festivals.</p>
+  <p class="lead">Quelques questions pour caler l'outil sur la réalité de tes deux festivals. Réponds comme tu veux, même en quelques mots : tout est facultatif.</p>
+  <div id="retours">
 
   <div class="q-group"><h3>Au quotidien</h3><ol>
-    <li>Quels outils utilises-tu aujourd'hui (tableurs, formulaires, messageries, billetterie) et lesquels te font perdre du temps ?</li>
-    <li>De quoi as-tu besoin tous les jours, et de quoi seulement la semaine du festival ?</li>
-    <li>Parmi les autres événements prévus (tournois sportifs, vide-greniers, marchés, trails), lesquels organises-tu ou connais-tu autour de toi ?</li>
-    <li>Un plan interactif (glisser-déposer, ton propre fond de plan, impression, version publique en temps réel) : quelle utilité et quelles contraintes concrètes (nombre de salles, de tables, de stands) ?</li>
-    <li>Qui l'utiliserait dans l'équipe, et avec quelle aisance numérique ?</li>
+    <li><label for="q1">Quels outils utilises-tu aujourd'hui (tableurs, formulaires, messageries, billetterie) et lesquels te font perdre du temps ?</label><textarea id="q1" name="q1" rows="2"></textarea></li>
+    <li><label for="q2">De quoi as-tu besoin tous les jours, et de quoi seulement la semaine du festival ?</label><textarea id="q2" name="q2" rows="2"></textarea></li>
+    <li><label for="q3">Parmi les autres événements prévus (tournois sportifs, vide-greniers, marchés, trails), lesquels organises-tu ou connais-tu autour de toi ?</label><textarea id="q3" name="q3" rows="2"></textarea></li>
+    <li><label for="q4">Un plan interactif (glisser-déposer, ton propre fond de plan, impression, version publique en temps réel) : quelle utilité et quelles contraintes concrètes (nombre de salles, de tables, de stands) ?</label><textarea id="q4" name="q4" rows="2"></textarea></li>
+    <li><label for="q5">Qui l'utiliserait dans l'équipe, et avec quelle aisance numérique ?</label><textarea id="q5" name="q5" rows="2"></textarea></li>
   </ol></div>
 
   <div class="q-group"><h3>Bénévoles</h3><ol>
-    <li>Combien de bénévoles, répartis dans quels pôles ? Comment les recrutes-tu aujourd'hui ?</li>
-    <li>Beaucoup de tes bénévoles reviennent-ils d'une année ou d'un festival à l'autre ? Un compte facultatif leur serait-il utile ?</li>
-    <li>Comment leur communiques-tu leurs créneaux, et que se passe-t-il quand quelqu'un se désiste ?</li>
+    <li><label for="q6">Combien de bénévoles, répartis dans quels pôles ? Comment les recrutes-tu aujourd'hui ?</label><textarea id="q6" name="q6" rows="2"></textarea></li>
+    <li><label for="q7">Beaucoup de tes bénévoles reviennent-ils d'une année ou d'un festival à l'autre ? Un compte facultatif leur serait-il utile ?</label><textarea id="q7" name="q7" rows="2"></textarea></li>
+    <li><label for="q8">Comment leur communiques-tu leurs créneaux, et que se passe-t-il quand quelqu'un se désiste ?</label><textarea id="q8" name="q8" rows="2"></textarea></li>
   </ol></div>
 
   <div class="q-group"><h3>Festival de cinéma (CLAP 89)</h3><ol>
-    <li>Combien de films et de séances, dans combien de salles ? D'où viennent les films (plateformes de dépôt, envois directs) ?</li>
-    <li>Comment fonctionnent le jury et la sélection ? Y a-t-il un prix du public ?</li>
-    <li>Comment comptes-tu les entrées et gères-tu la billetterie ?</li>
+    <li><label for="q9">Combien de films et de séances, dans combien de salles ? D'où viennent les films (plateformes de dépôt, envois directs) ?</label><textarea id="q9" name="q9" rows="2"></textarea></li>
+    <li><label for="q10">Comment fonctionnent le jury et la sélection ? Y a-t-il un prix du public ?</label><textarea id="q10" name="q10" rows="2"></textarea></li>
+    <li><label for="q11">Comment comptes-tu les entrées et gères-tu la billetterie ?</label><textarea id="q11" name="q11" rows="2"></textarea></li>
   </ol></div>
 
   <div class="q-group"><h3>Festival de jeux</h3><ol>
-    <li>Combien d'exposants, d'éditeurs, de tables, de jeux ? Comment les suis-tu aujourd'hui ?</li>
-    <li>Le public cherche-t-il un jeu précis ? Un « où jouer à X ? » avec QR code par table t'aiderait-il ?</li>
-    <li>Y a-t-il des tournois, une ludothèque, des prêts de jeux à gérer ?</li>
-    <li>Quel festival aimerais-tu équiper en premier ?</li>
+    <li><label for="q12">Combien d'exposants, d'éditeurs, de tables, de jeux ? Comment les suis-tu aujourd'hui ?</label><textarea id="q12" name="q12" rows="2"></textarea></li>
+    <li><label for="q13">Le public cherche-t-il un jeu précis ? Un « où jouer à X ? » avec QR code par table t'aiderait-il ?</label><textarea id="q13" name="q13" rows="2"></textarea></li>
+    <li><label for="q14">Y a-t-il des tournois, une ludothèque, des prêts de jeux à gérer ?</label><textarea id="q14" name="q14" rows="2"></textarea></li>
+    <li><label for="q15">Quel festival aimerais-tu équiper en premier ?</label><textarea id="q15" name="q15" rows="2"></textarea></li>
   </ol></div>
 
   <div class="q-group"><h3>Prix et formules</h3><ol>
-    <li>Quel budget outils est réaliste pour tes associations, par an ?</li>
-    <li>Ces formules et ces prix te paraissent-ils cohérents ? Qu'est-ce qui manque ou ne sert à rien ?</li>
-    <li>Préfères-tu payer à l'année ou seulement la saison du festival ?</li>
+    <li><label for="q16">Quel budget outils est réaliste pour tes associations, par an ?</label><textarea id="q16" name="q16" rows="2"></textarea></li>
+    <li><label for="q17">Ces formules et ces prix te paraissent-ils cohérents ? Qu'est-ce qui manque ou ne sert à rien ?</label><textarea id="q17" name="q17" rows="2"></textarea></li>
+    <li><label for="q18">Préfères-tu payer à l'année ou seulement la saison du festival ?</label><textarea id="q18" name="q18" rows="2"></textarea></li>
   </ol></div>
 
   <div class="q-group"><h3>Suite</h3><ol>
-    <li>Quel support attends-tu : chat en ligne, visio, les deux ? À quels moments en aurais-tu le plus besoin ?</li>
-    <li>Qu'est-ce qui serait indispensable pour que tu l'utilises dès avril 2027 ?</li>
-    <li>Qui d'autre devrait voir cette présentation (bureau, autres festivals que tu connais) ?</li>
+    <li><label for="q19">Quel support attends-tu : chat en ligne, visio, les deux ? À quels moments en aurais-tu le plus besoin ?</label><textarea id="q19" name="q19" rows="2"></textarea></li>
+    <li><label for="q20">Qu'est-ce qui serait indispensable pour que tu l'utilises dès avril 2027 ?</label><textarea id="q20" name="q20" rows="2"></textarea></li>
+    <li><label for="q21">Qui d'autre devrait voir cette présentation (bureau, autres festivals que tu connais) ?</label><textarea id="q21" name="q21" rows="2"></textarea></li>
   </ol></div>
+  <div class="q-actions">
+    <button type="button" id="q-copier">Copier mes réponses</button>
+    <button type="button" id="q-json">Télécharger (JSON)</button>
+    <button type="button" id="q-vider" class="ghost">Tout effacer</button>
+    <p id="q-etat" role="status" aria-live="polite"></p>
+  </div>
+  <p class="q-note">Tes réponses sont enregistrées automatiquement sur cet appareil, dans ce navigateur, et ne sont envoyées nulle part. Copie-les ou télécharge-les pour me les transmettre.</p>
+  </div>
 </section>
 
 <footer>
@@ -241,5 +259,31 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 </footer>
 
 </div>
+<script>
+(function(){
+  var KEY='clap89-retours',form=document.getElementById('retours'),etat=document.getElementById('q-etat');
+  if(!form)return;
+  var champs=Array.prototype.slice.call(form.querySelectorAll('textarea'));
+  function lire(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
+  function ecrire(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
+  var d=lire();champs.forEach(function(c){if(d[c.id])c.value=d[c.id]});
+  form.addEventListener('input',function(e){var t=e.target;if(t.tagName!=='TEXTAREA')return;var x=lire();if(t.value.trim())x[t.id]=t.value;else delete x[t.id];ecrire(x)});
+  function reponses(){return champs.filter(function(c){return c.value.trim()}).map(function(c){
+    var g=c.closest('.q-group').querySelector('h3').textContent;
+    return{theme:g,question:form.querySelector('label[for="'+c.id+'"]').textContent,reponse:c.value.trim()}})}
+  function dire(m){etat.textContent=m;setTimeout(function(){etat.textContent=''},4000)}
+  function texte(){return reponses().map(function(r){return r.theme+'\n'+r.question+'\n→ '+r.reponse}).join('\n\n')}
+  document.getElementById('q-copier').addEventListener('click',function(){
+    if(!reponses().length){dire('Rien à copier pour le moment.');return}
+    if(navigator.clipboard){navigator.clipboard.writeText(texte()).then(function(){dire('Réponses copiées.')},function(){dire('Copie impossible : utilise le téléchargement.')})}else{dire('Copie impossible : utilise le téléchargement.')}});
+  document.getElementById('q-json').addEventListener('click',function(){
+    if(!reponses().length){dire('Rien à télécharger pour le moment.');return}
+    var b=new Blob([JSON.stringify({date:new Date().toISOString(),reponses:reponses()},null,2)],{type:'application/json'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='clap89-retours.json';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000);dire('Fichier téléchargé.')});
+  document.getElementById('q-vider').addEventListener('click',function(){
+    if(!reponses().length)return;
+    if(confirm('Effacer toutes tes réponses sur cet appareil ?')){champs.forEach(function(c){c.value=''});ecrire({});dire('Réponses effacées.')}});
+})();
+</script>
 </body>
 </html>
