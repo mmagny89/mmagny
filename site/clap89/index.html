@@ -84,6 +84,11 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
 .q-group{margin-top:28px}
 .q-group textarea{display:block;width:100%;margin-top:6px;min-height:44px;padding:10px 12px;font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:8px;resize:vertical}
 .q-group textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.choix{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.opt{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;background:var(--surface);border:1px solid var(--line);border-radius:99px;cursor:pointer}
+.opt input{width:18px;height:18px;accent-color:var(--accent);margin:0}
+.opt:has(input:checked){background:var(--accent-soft);border-color:var(--accent)}
+.opt:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:2px}
 .q-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px}
 .q-actions button{min-height:44px;padding:0 18px;font:600 1rem var(--body, inherit);color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:8px;cursor:pointer}
 .q-actions button.ghost{color:var(--accent);background:transparent}
@@ -223,14 +228,14 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
   <div class="q-group"><h3>Au quotidien</h3><ol>
     <li><label for="q1">Quels outils utilises-tu aujourd'hui (tableurs, formulaires, messageries, billetterie) et lesquels te font perdre du temps ?</label><textarea id="q1" name="q1" rows="2"></textarea></li>
     <li><label for="q2">De quoi as-tu besoin tous les jours, et de quoi seulement la semaine du festival ?</label><textarea id="q2" name="q2" rows="2"></textarea></li>
-    <li><label for="q3">Parmi les autres événements prévus (tournois sportifs, vide-greniers, marchés, trails), lesquels organises-tu ou connais-tu autour de toi ?</label><textarea id="q3" name="q3" rows="2"></textarea></li>
-    <li><label for="q4">Un plan interactif (glisser-déposer, ton propre fond de plan, impression, version publique en temps réel) : quelle utilité et quelles contraintes concrètes (nombre de salles, de tables, de stands) ?</label><textarea id="q4" name="q4" rows="2"></textarea></li>
+    <li><label for="q3" id="l3">Parmi les autres événements prévus (tournois sportifs, vide-greniers, marchés, trails), lesquels organises-tu ou connais-tu autour de toi ?</label><div class="choix" role="group" aria-labelledby="l3"><label class="opt"><input type="checkbox" name="q3-c1" value="Tournois sportifs"><span>Tournois sportifs</span></label><label class="opt"><input type="checkbox" name="q3-c2" value="Vide-greniers et brocantes"><span>Vide-greniers et brocantes</span></label><label class="opt"><input type="checkbox" name="q3-c3" value="Marchés et fêtes locales"><span>Marchés et fêtes locales</span></label><label class="opt"><input type="checkbox" name="q3-c4" value="Trails et courses nature"><span>Trails et courses nature</span></label><label class="opt"><input type="checkbox" name="q3-c5" value="Aucun"><span>Aucun</span></label></div><textarea id="q3" name="q3" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q4" id="l4">Un plan interactif (glisser-déposer, ton propre fond de plan, impression, version publique en temps réel) : quelle utilité et quelles contraintes concrètes (nombre de salles, de tables, de stands) ?</label><div class="choix" role="group" aria-labelledby="l4"><label class="opt"><input type="radio" name="q4-c" value="Indispensable"><span>Indispensable</span></label><label class="opt"><input type="radio" name="q4-c" value="Utile"><span>Utile</span></label><label class="opt"><input type="radio" name="q4-c" value="Secondaire"><span>Secondaire</span></label><label class="opt"><input type="radio" name="q4-c" value="Inutile"><span>Inutile</span></label></div><textarea id="q4" name="q4" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
     <li><label for="q5">Qui l'utiliserait dans l'équipe, et avec quelle aisance numérique ?</label><textarea id="q5" name="q5" rows="2"></textarea></li>
   </ol></div>
 
   <div class="q-group"><h3>Bénévoles</h3><ol>
     <li><label for="q6">Combien de bénévoles, répartis dans quels pôles ? Comment les recrutes-tu aujourd'hui ?</label><textarea id="q6" name="q6" rows="2"></textarea></li>
-    <li><label for="q7">Beaucoup de tes bénévoles reviennent-ils d'une année ou d'un festival à l'autre ? Un compte facultatif leur serait-il utile ?</label><textarea id="q7" name="q7" rows="2"></textarea></li>
+    <li><label for="q7" id="l7">Beaucoup de tes bénévoles reviennent-ils d'une année ou d'un festival à l'autre ? Un compte facultatif leur serait-il utile ?</label><div class="choix" role="group" aria-labelledby="l7"><label class="opt"><input type="radio" name="q7-c" value="Oui, beaucoup"><span>Oui, beaucoup</span></label><label class="opt"><input type="radio" name="q7-c" value="Un peu"><span>Un peu</span></label><label class="opt"><input type="radio" name="q7-c" value="Non"><span>Non</span></label></div><textarea id="q7" name="q7" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
     <li><label for="q8">Comment leur communiques-tu leurs créneaux, et que se passe-t-il quand quelqu'un se désiste ?</label><textarea id="q8" name="q8" rows="2"></textarea></li>
   </ol></div>
 
@@ -242,19 +247,19 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 
   <div class="q-group"><h3>Festival de jeux</h3><ol>
     <li><label for="q12">Combien d'exposants, d'éditeurs, de tables, de jeux ? Comment les suis-tu aujourd'hui ?</label><textarea id="q12" name="q12" rows="2"></textarea></li>
-    <li><label for="q13">Le public cherche-t-il un jeu précis ? Un « où jouer à X ? » avec QR code par table t'aiderait-il ?</label><textarea id="q13" name="q13" rows="2"></textarea></li>
+    <li><label for="q13" id="l13">Le public cherche-t-il un jeu précis ? Un « où jouer à X ? » avec QR code par table t'aiderait-il ?</label><div class="choix" role="group" aria-labelledby="l13"><label class="opt"><input type="radio" name="q13-c" value="Oui, très utile"><span>Oui, très utile</span></label><label class="opt"><input type="radio" name="q13-c" value="Pourquoi pas"><span>Pourquoi pas</span></label><label class="opt"><input type="radio" name="q13-c" value="Pas utile"><span>Pas utile</span></label></div><textarea id="q13" name="q13" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
     <li><label for="q14">Y a-t-il des tournois, une ludothèque, des prêts de jeux à gérer ?</label><textarea id="q14" name="q14" rows="2"></textarea></li>
-    <li><label for="q15">Quel festival aimerais-tu équiper en premier ?</label><textarea id="q15" name="q15" rows="2"></textarea></li>
+    <li><label for="q15" id="l15">Quel festival aimerais-tu équiper en premier ?</label><div class="choix" role="group" aria-labelledby="l15"><label class="opt"><input type="radio" name="q15-c" value="Le festival de cinéma"><span>Le festival de cinéma</span></label><label class="opt"><input type="radio" name="q15-c" value="Le festival de jeux"><span>Le festival de jeux</span></label><label class="opt"><input type="radio" name="q15-c" value="Les deux en même temps"><span>Les deux en même temps</span></label></div><textarea id="q15" name="q15" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
   </ol></div>
 
   <div class="q-group"><h3>Prix et formules</h3><ol>
-    <li><label for="q16">Quel budget outils est réaliste pour tes associations, par an ?</label><textarea id="q16" name="q16" rows="2"></textarea></li>
+    <li><label for="q16" id="l16">Quel budget outils est réaliste pour tes associations, par an ?</label><div class="choix" role="group" aria-labelledby="l16"><label class="opt"><input type="radio" name="q16-c" value="Moins de 400 € HT"><span>Moins de 400 € HT</span></label><label class="opt"><input type="radio" name="q16-c" value="400 à 700 € HT"><span>400 à 700 € HT</span></label><label class="opt"><input type="radio" name="q16-c" value="700 à 1 200 € HT"><span>700 à 1 200 € HT</span></label><label class="opt"><input type="radio" name="q16-c" value="Plus de 1 200 € HT"><span>Plus de 1 200 € HT</span></label></div><textarea id="q16" name="q16" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
     <li><label for="q17">Ces formules et ces prix te paraissent-ils cohérents ? Qu'est-ce qui manque ou ne sert à rien ?</label><textarea id="q17" name="q17" rows="2"></textarea></li>
-    <li><label for="q18">Préfères-tu payer à l'année ou seulement la saison du festival ?</label><textarea id="q18" name="q18" rows="2"></textarea></li>
+    <li><label for="q18" id="l18">Préfères-tu payer à l'année ou seulement la saison du festival ?</label><div class="choix" role="group" aria-labelledby="l18"><label class="opt"><input type="radio" name="q18-c" value="À l’année"><span>À l’année</span></label><label class="opt"><input type="radio" name="q18-c" value="Seulement la saison du festival"><span>Seulement la saison du festival</span></label><label class="opt"><input type="radio" name="q18-c" value="Au mois"><span>Au mois</span></label></div><textarea id="q18" name="q18" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
   </ol></div>
 
   <div class="q-group"><h3>Suite</h3><ol>
-    <li><label for="q19">Quel support attends-tu : chat en ligne, visio, les deux ? À quels moments en aurais-tu le plus besoin ?</label><textarea id="q19" name="q19" rows="2"></textarea></li>
+    <li><label for="q19" id="l19">Quel support attends-tu : chat en ligne, visio, les deux ? À quels moments en aurais-tu le plus besoin ?</label><div class="choix" role="group" aria-labelledby="l19"><label class="opt"><input type="checkbox" name="q19-c1" value="Chat en ligne"><span>Chat en ligne</span></label><label class="opt"><input type="checkbox" name="q19-c2" value="Visioconférence"><span>Visioconférence</span></label><label class="opt"><input type="checkbox" name="q19-c3" value="E-mail"><span>E-mail</span></label><label class="opt"><input type="checkbox" name="q19-c4" value="Téléphone"><span>Téléphone</span></label></div><textarea id="q19" name="q19" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
     <li><label for="q20">Qu'est-ce qui serait indispensable pour que tu l'utilises dès avril 2027 ?</label><textarea id="q20" name="q20" rows="2"></textarea></li>
     <li><label for="q21">Qui d'autre devrait voir cette présentation (bureau, autres festivals que tu connais) ?</label><textarea id="q21" name="q21" rows="2"></textarea></li>
   </ol></div>
@@ -288,18 +293,28 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 </script>
 <script>
 (function(){
-  var KEY='clap89-retours',form=document.getElementById('retours'),etat=document.getElementById('q-etat');
-  if(!form)return;
-  var champs=Array.prototype.slice.call(form.querySelectorAll('textarea'));
+  var KEY='clap89-retours',box=document.getElementById('retours'),etat=document.getElementById('q-etat');
+  if(!box)return;
+  var champs=Array.prototype.slice.call(box.querySelectorAll('textarea,input'));
   function lire(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
   function ecrire(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
-  var d=lire();champs.forEach(function(c){if(d[c.id])c.value=d[c.id]});
-  form.addEventListener('input',function(e){var t=e.target;if(t.tagName!=='TEXTAREA')return;var x=lire();if(t.value.trim())x[t.id]=t.value;else delete x[t.id];ecrire(x)});
-  function reponses(){return champs.filter(function(c){return c.value.trim()}).map(function(c){
-    var g=c.closest('.q-group').querySelector('h3').textContent;
-    return{theme:g,question:form.querySelector('label[for="'+c.id+'"]').textContent,reponse:c.value.trim()}})}
+  function cle(c){return c.type==='textarea'||c.tagName==='TEXTAREA'?c.id:c.name+'|'+c.value}
+  var d=lire();champs.forEach(function(c){var k=cle(c);if(c.tagName==='TEXTAREA'){if(d[k])c.value=d[k]}else if(d[k])c.checked=true});
+  box.addEventListener('input',function(e){var t=e.target,x=lire(),k=cle(t);
+    if(t.tagName==='TEXTAREA'){if(t.value.trim())x[k]=t.value;else delete x[k]}
+    else{if(t.type==='radio'){champs.forEach(function(c){if(c.name===t.name)delete x[cle(c)]})}
+      if(t.checked)x[k]=1;else delete x[k]}
+    ecrire(x)});
+  function reponses(){var out=[];
+    Array.prototype.forEach.call(box.querySelectorAll('li'),function(li){
+      var l=li.querySelector('label[for]'),ta=li.querySelector('textarea');if(!l||!ta)return;
+      var ch=Array.prototype.map.call(li.querySelectorAll('input:checked'),function(i){return i.value});
+      var tx=ta.value.trim();if(!ch.length&&!tx)return;
+      var r={theme:li.closest('.q-group').querySelector('h3').textContent,question:l.textContent};
+      if(ch.length)r.choix=ch;if(tx)r.reponse=tx;out.push(r)});
+    return out}
   function dire(m){etat.textContent=m;setTimeout(function(){etat.textContent=''},4000)}
-  function texte(){return reponses().map(function(r){return r.theme+'\n'+r.question+'\n→ '+r.reponse}).join('\n\n')}
+  function texte(){return reponses().map(function(r){return r.theme+'\n'+r.question+'\n→ '+(r.choix?r.choix.join(', '):'')+(r.choix&&r.reponse?' — ':'')+(r.reponse||'')}).join('\n\n')}
   document.getElementById('q-copier').addEventListener('click',function(){
     if(!reponses().length){dire('Rien à copier pour le moment.');return}
     if(navigator.clipboard){navigator.clipboard.writeText(texte()).then(function(){dire('Réponses copiées.')},function(){dire('Copie impossible : utilise le téléchargement.')})}else{dire('Copie impossible : utilise le téléchargement.')}});
@@ -309,7 +324,7 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
     var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='clap89-retours.json';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000);dire('Fichier téléchargé.')});
   document.getElementById('q-vider').addEventListener('click',function(){
     if(!reponses().length)return;
-    if(confirm('Effacer toutes tes réponses sur cet appareil ?')){champs.forEach(function(c){c.value=''});ecrire({});dire('Réponses effacées.')}});
+    if(confirm('Effacer toutes tes réponses sur cet appareil ?')){champs.forEach(function(c){if(c.tagName==='TEXTAREA')c.value='';else c.checked=false});ecrire({});dire('Réponses effacées.')}});
 })();
 </script>
 </body>
