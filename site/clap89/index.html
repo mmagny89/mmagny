@@ -55,6 +55,20 @@ nav a:hover{border-color:var(--accent);color:var(--accent)}
 figure{margin:0}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
 figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px}
+.zoom img{display:block;width:100%;height:auto;border-radius:10px}
+.zoom:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#zoom-dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh}
+#zoom-dialog::backdrop{background:rgba(20,16,35,.88)}
+#zoom-dialog .z-box{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;overflow:auto;padding:56px 12px 12px;box-sizing:border-box}
+#zoom-dialog img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:8px;background:#fff}
+#zoom-dialog.plein img{max-width:none;max-height:none;cursor:zoom-out}
+#zoom-dialog.plein .z-box{align-items:flex-start;justify-content:flex-start}
+#zoom-dialog button{position:fixed;top:8px;min-width:44px;min-height:44px;padding:0 14px;font:600 1rem var(--body);color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);border-radius:8px;cursor:pointer}
+#z-fermer{right:8px}
+#z-taille{right:64px}
+#zoom-dialog button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media print{#zoom-dialog{display:none}}
 .shots{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:28px}
 .shots.mob{grid-template-columns:repeat(auto-fit,minmax(200px,260px));justify-content:start}
 .note{font-size:.9rem;color:var(--muted);margin-top:20px}
@@ -153,17 +167,17 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
   <h2 id="t-captures">Quelques écrans</h2>
   <p class="lead">Captures de la version de démonstration, avec des données fictives : d’abord un festival de cinéma, puis un festival de jeux.</p>
   <div class="shots">
-    <figure><img src="img/public-programme.jpg" width="1280" height="800" loading="lazy" alt="Programme public du festival, filtrable par jour, salle et section, avec boutons agenda et PDF"><figcaption>Programme public : par jour, par salle, par section.</figcaption></figure>
-    <figure><img src="img/seances.jpg" width="1280" height="800" loading="lazy" alt="Liste des séances côté organisateur avec salle, horaire et boutons de modification"><figcaption>Côté organisateur : les séances, avec salle et horaires.</figcaption></figure>
-    <figure><img src="img/affectations.jpg" width="1280" height="800" loading="lazy" alt="Proposition de placements de bénévoles sur des créneaux, cases à cocher pour valider"><figcaption>Placement des bénévoles : une proposition que l'on valide ou ajuste.</figcaption></figure>
-    <figure><img src="img/tableau-de-bord.jpg" width="1280" height="800" loading="lazy" alt="Tableau de bord listant les créneaux qui manquent de bénévoles"><figcaption>Tableau de bord : où il manque du monde, en priorité.</figcaption></figure>
-    <figure><img src="img/exposants.jpg" width="1280" height="800" loading="lazy" alt="Liste des candidatures d'exposants d'un festival de jeux, avec statuts, emplacements et pièces manquantes"><figcaption>Festival de jeux : candidatures d'exposants, statuts, pièces manquantes, solde.</figcaption></figure>
-    <figure><img src="img/emplacements.jpg" width="1280" height="800" loading="lazy" alt="Attribution d'un emplacement à un exposant dans un festival de jeux"><figcaption>Festival de jeux : attribution des emplacements aux exposants.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Programme public du festival, filtrable par jour, salle et section, avec boutons agenda et PDF"><img src="img/public-programme.jpg" width="1280" height="800" loading="lazy" alt="Programme public du festival, filtrable par jour, salle et section, avec boutons agenda et PDF"></button><figcaption>Programme public : par jour, par salle, par section.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Liste des séances côté organisateur avec salle, horaire et boutons de modification"><img src="img/seances.jpg" width="1280" height="800" loading="lazy" alt="Liste des séances côté organisateur avec salle, horaire et boutons de modification"></button><figcaption>Côté organisateur : les séances, avec salle et horaires.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Proposition de placements de bénévoles sur des créneaux, cases à cocher pour valider"><img src="img/affectations.jpg" width="1280" height="800" loading="lazy" alt="Proposition de placements de bénévoles sur des créneaux, cases à cocher pour valider"></button><figcaption>Placement des bénévoles : une proposition que l'on valide ou ajuste.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Tableau de bord listant les créneaux qui manquent de bénévoles"><img src="img/tableau-de-bord.jpg" width="1280" height="800" loading="lazy" alt="Tableau de bord listant les créneaux qui manquent de bénévoles"></button><figcaption>Tableau de bord : où il manque du monde, en priorité.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Liste des candidatures d'exposants d'un festival de jeux, avec statuts, emplacements et pièces manquantes"><img src="img/exposants.jpg" width="1280" height="800" loading="lazy" alt="Liste des candidatures d'exposants d'un festival de jeux, avec statuts, emplacements et pièces manquantes"></button><figcaption>Festival de jeux : candidatures d'exposants, statuts, pièces manquantes, solde.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Attribution d'un emplacement à un exposant dans un festival de jeux"><img src="img/emplacements.jpg" width="1280" height="800" loading="lazy" alt="Attribution d'un emplacement à un exposant dans un festival de jeux"></button><figcaption>Festival de jeux : attribution des emplacements aux exposants.</figcaption></figure>
   </div>
   <div class="shots mob">
-    <figure><img src="img/planning-mobile.jpg" width="780" height="1560" loading="lazy" alt="Planning personnel d'un bénévole sur téléphone avec bouton d'ajout à l'agenda"><figcaption>Le planning d'un bénévole, sur téléphone.</figcaption></figure>
-    <figure><img src="img/jury-mobile.jpg" width="780" height="1560" loading="lazy" alt="Écran de vote d'un membre du jury sur téléphone, avec notes de un à cinq"><figcaption>Le vote d'un membre du jury.</figcaption></figure>
-    <figure><img src="img/compteur-mobile.jpg" width="780" height="1560" loading="lazy" alt="Compteur d'entrées sur téléphone"><figcaption>Le comptage des entrées le jour J.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Planning personnel d'un bénévole sur téléphone avec bouton d'ajout à l'agenda"><img src="img/planning-mobile.jpg" width="780" height="1560" loading="lazy" alt="Planning personnel d'un bénévole sur téléphone avec bouton d'ajout à l'agenda"></button><figcaption>Le planning d'un bénévole, sur téléphone.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Écran de vote d'un membre du jury sur téléphone, avec notes de un à cinq"><img src="img/jury-mobile.jpg" width="780" height="1560" loading="lazy" alt="Écran de vote d'un membre du jury sur téléphone, avec notes de un à cinq"></button><figcaption>Le vote d'un membre du jury.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Compteur d'entrées sur téléphone"><img src="img/compteur-mobile.jpg" width="780" height="1560" loading="lazy" alt="Compteur d'entrées sur téléphone"></button><figcaption>Le comptage des entrées le jour J.</figcaption></figure>
   </div>
   <p class="note">L'apparence est sobre et sera personnalisable aux couleurs de CLAP 89 (logo, couleurs, nom d'expéditeur des e-mails).</p>
 </section>
@@ -259,6 +273,19 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 </footer>
 
 </div>
+<dialog id="zoom-dialog" aria-label="Capture agrandie"><button type="button" id="z-taille">Taille réelle</button><button type="button" id="z-fermer" aria-label="Fermer">✕</button><div class="z-box"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></div></dialog>
+<script>
+(function(){
+  var d=document.getElementById('zoom-dialog');if(!d||!d.showModal)return;
+  var img=d.querySelector('img'),t=document.getElementById('z-taille');
+  function taille(plein){d.classList.toggle('plein',plein);t.textContent=plein?'Ajuster':'Taille réelle'}
+  document.addEventListener('click',function(e){var b=e.target.closest('.zoom');if(!b)return;var i=b.querySelector('img');img.src=i.currentSrc||i.src;img.alt=i.alt;d.setAttribute('aria-label',i.alt);taille(false);d.showModal()});
+  t.addEventListener('click',function(){taille(!d.classList.contains('plein'))});
+  img.addEventListener('click',function(){taille(!d.classList.contains('plein'))});
+  document.getElementById('z-fermer').addEventListener('click',function(){d.close()});
+  d.addEventListener('click',function(e){if(e.target===d||e.target.classList.contains('z-box'))d.close()});
+})();
+</script>
 <script>
 (function(){
   var KEY='clap89-retours',form=document.getElementById('retours'),etat=document.getElementById('q-etat');
