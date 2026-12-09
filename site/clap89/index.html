@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Présentation de travail d'une plateforme de gestion d'événements associatifs pour le festival CLAP 89.">
 <link rel="canonical" href="https://mmagny.fr/clap89/">
-<title>CLAP 89 : une plateforme pour votre festival</title>
+<title>CLAP 89 : une plateforme pour tes festivals</title>
 <style>
 @font-face{font-family:'Bricolage Grotesque';font-weight:500 800;font-display:swap;src:url(/assets/fonts/bricolage-grotesque-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
 @font-face{font-family:'IBM Plex Sans';font-weight:400 600;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
@@ -33,6 +33,21 @@ nav a:hover{border-color:var(--accent);color:var(--accent)}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:28px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
 .card h3{margin-bottom:8px}
+.group{margin-top:40px}
+.group>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;border-left:4px solid var(--accent);padding-left:14px}
+.group>header p{color:var(--muted);flex-basis:100%}
+.group.games>header{border-color:#0B7A55}
+.group.common>header{border-color:#8A8699}
+.feat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.feat h4{font:700 1.1rem/1.25 var(--display);margin:0}
+.feat .why{color:var(--fg)}
+.feat ul{margin:4px 0 0;padding-left:1.1em;color:var(--muted)}
+.feat li+li{margin-top:4px}
+.badge{align-self:flex-start;font-size:.75rem;font-weight:600;padding:2px 10px;border-radius:99px;border:1px solid}
+.badge.ok{color:#1F6B40;background:#E6F4EC;border-color:#B7DEC6}
+.badge.draft{color:#8A4B00;background:#FFF1DC;border-color:#F0CE9B}
+.badge.next{color:#4C4863;background:#EEEDF3;border-color:#D3D0DE}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:20px;font-size:.9rem;color:var(--muted)}
 .card ul{margin:8px 0 0;padding-left:1.1em;color:var(--muted)}
 .card li+li{margin-top:4px}
 .card p{color:var(--muted)}
@@ -66,14 +81,14 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 
 <header class="hero">
   <p class="tag">Document de travail · CLAP 89</p>
-  <h1 style="margin-top:16px">Une plateforme pour gérer votre festival</h1>
-  <p class="lead">Bénévoles, programme des films, jury, jour J : un seul outil en français, pensé pour les associations. Cette page montre ce qui existe déjà et sert de support à notre échange.</p>
+  <h1 style="margin-top:16px">Une plateforme pour gérer tes festivals</h1>
+  <p class="lead">Bénévoles, exposants, programme, jury, jour J : un seul outil en français, pensé pour les associations. Cette page montre ce qui existe déjà, pour le cinéma comme pour le jeu, et sert de support à notre échange.</p>
   <nav aria-label="Sommaire">
     <ul>
       <li><a href="#fonctions">Fonctionnalités</a></li>
       <li><a href="#captures">Captures</a></li>
       <li><a href="#formules">Formules et prix</a></li>
-      <li><a href="#questions">Vos retours</a></li>
+      <li><a href="#questions">Tes retours</a></li>
     </ul>
   </nav>
 </header>
@@ -88,53 +103,46 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 </section>
 
 <section id="fonctions" aria-labelledby="t-fonctions">
-  <h2 id="t-fonctions">Ce que la plateforme fait aujourd'hui</h2>
-  <p class="lead">Pour un festival de cinéma, avec la base commune à tous les événements.</p>
-  <div class="grid">
-    <div class="card"><h3>Bénévoles</h3><ul>
-      <li>Formulaire de candidature public</li>
-      <li>Pôles (accueil, billetterie, buvette, salles…), postes et créneaux</li>
-      <li>Placement sans chevauchement, avec une proposition automatique que vous validez</li>
-      <li>Planning personnel par lien, rappels par e-mail</li>
-      <li>Tableau de bord des créneaux qui manquent de monde</li>
-    </ul></div>
-    <div class="card"><h3>Films et programme</h3><ul>
-      <li>Fiches films (réalisation, durée, synopsis, affiche)</li>
-      <li>Séances par salle, avec avant-première, version, débat ; conflits de salle signalés</li>
-      <li>Programme public par jour, par salle ou par section</li>
-      <li>Export agenda (.ics) et PDF, lien vers la billetterie HelloAsso</li>
-    </ul></div>
-    <div class="card"><h3>Jour J</h3><ul>
-      <li>Comptage des entrées depuis un téléphone, même sans réseau</li>
-      <li>Remplissage de chaque séance en direct</li>
-      <li>Responsables de pôle qui gèrent leur équipe</li>
-    </ul></div>
-    <div class="card"><h3>Jury et sélection</h3><ul>
-      <li>Dossiers de films à examiner, avis du comité</li>
-      <li>Votes du jury sur téléphone, validés avant la clôture</li>
-      <li>Palmarès publiable</li>
-    </ul></div>
-    <div class="card"><h3>Invités et dossiers</h3><ul>
-      <li>Suivi des dossiers (exposants, partenaires) et de leurs pièces</li>
-      <li>Accréditations, version minimale</li>
-    </ul></div>
-    <div class="card"><h3>Communication et données</h3><ul>
-      <li>Annonces ciblées par e-mail</li>
-      <li>Exports CSV complets, import de listes existantes</li>
-      <li>Journal des actions, consentements, droits par rôle</li>
-    </ul></div>
-  </div>
-  <p class="soon"><strong>Pas encore construit :</strong> billetterie intégrée (seul le lien vers HelloAsso existe), vote du public, certaines fonctions d'accréditation avancées. Elles dépendent de vos besoins : c'est justement l'objet de nos questions.</p>
+  <h2 id="t-fonctions">Les fonctionnalités, par type de festival</h2>
+  <p class="lead">Une base commune à tous les événements, puis des modules propres au cinéma et au jeu. Tu animes les deux : voici ce qui te concerne.</p>
+  <p class="legend"><span class="badge ok">Disponible</span> construit et testé <span class="badge draft">Première version, à reprendre</span> existe, à refaire sur la nouvelle base <span class="badge next">Prévu</span> pas encore commencé</p>
+<div class="group common"><header><h3>La base, pour tous les festivals</h3><p>Bénévoles, exposants, lieux, entrées, communication.</p></header><div class="grid">
+<article class="feat"><span class="badge ok">Disponible</span><h4>Bénévoles</h4><p class="why">Recruter, organiser et prévenir ton équipe.</p><ul><li>Candidature en ligne, sans compte</li><li>Pôles, postes et créneaux</li><li>Proposition de placements que tu valides, sans chevauchement</li><li>Planning personnel par lien, rappels par e-mail</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Exposants</h4><p class="why">Suivre les candidatures et les dossiers.</p><ul><li>Candidature en ligne, statuts (accepté, liste d’attente, confirmé…)</li><li>Pièces justificatives et solde suivis</li><li>Tarif gratuit ou payant, paiement noté à la main</li><li>Reprise de la liste d’une année sur l’autre</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Lieux et emplacements</h4><p class="why">Savoir qui est où.</p><ul><li>Salles, zones, tables et stands</li><li>Création en série (« T1 à T40 ») ou par import</li><li>Un emplacement n’a jamais deux occupants</li><li>Plan d’attribution</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Comptage des entrées</h4><p class="why">Le point fort du jour J.</p><ul><li>Fonctionne sans réseau, sur téléphone ou tablette</li><li>Plusieurs portes et catégories (plein, réduit, gratuit)</li><li>Totaux en direct, alerte à 90 % de la jauge</li><li>Un lot envoyé deux fois n’est jamais compté deux fois</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Page publique</h4><p class="why">Une vitrine prête à partager.</p><ul><li>Page de l’événement, agenda (.ics), lien vers la billetterie HelloAsso</li><li>Sans cookie ni traceur</li><li>Candidatures ouvertes et fermées aux dates voulues</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Communication et bilan</h4><p class="why">Garder le contact, rendre des comptes.</p><ul><li>Annonces ciblées par e-mail</li><li>Tableau de bord et statistiques</li><li>Exports CSV complets</li><li>Données personnelles purgées automatiquement</li></ul></article>
+</div></div>
+<div class="group cinema"><header><h3>Festival de cinéma</h3><p>Module Cinéma, en priorité pour CLAP 89.</p></header><div class="grid">
+<article class="feat"><span class="badge ok">Disponible</span><h4>Films</h4><p class="why">Une fiche par film, de la sélection au programme.</p><ul><li>Réalisation, durée, synopsis, affiche</li><li>Dossiers de films à examiner, avis du comité</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Séances et programme</h4><p class="why">Construire la grille sans conflit.</p><ul><li>Séances par salle : avant-première, version, débat</li><li>Conflit de salle signalé</li><li>Programme public par jour, par salle ou par section</li><li>Export agenda et PDF</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Remplissage</h4><p class="why">Voir les séances se remplir.</p><ul><li>Entrées comptées par séance</li><li>Remplissage affiché en direct</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Jury et palmarès</h4><p class="why">Voter depuis son téléphone.</p><ul><li>Notes de 1 à 5, votes validés avant la clôture</li><li>Palmarès publiable</li></ul></article>
+<article class="feat"><span class="badge draft">Première version, à reprendre</span><h4>Accréditations et invités</h4><p class="why">Gérer les badges.</p><ul><li>Version minimale aujourd’hui</li><li>Le reste dépend de tes besoins</li></ul></article>
+</div></div>
+<div class="group games"><header><h3>Festival de jeux de société</h3><p>Module Ludique : une première version a été réalisée, elle sera reprise après le cinéma.</p></header><div class="grid">
+<article class="feat"><span class="badge draft">Première version, à reprendre</span><h4>Catalogue de jeux</h4><p class="why">Chaque jeu saisi une fois, réutilisé partout.</p><ul><li>Titre, éditeur, joueurs, âge, durée, catégories, mécaniques</li><li>Recherche tolérante aux fautes (« catane » trouve « Catan »)</li><li>Import d’un tableur, avec aperçu avant enregistrement</li></ul></article>
+<article class="feat"><span class="badge draft">Première version, à reprendre</span><h4>Jeux présents et tables</h4><p class="why">Savoir quel jeu est sur quelle table.</p><ul><li>Provenance : exposant, ludothèque, animation</li><li>Nouveautés, avant-premières, vente sur place</li><li>Placement sur une ou plusieurs tables</li><li>Programme des jeux en PDF à imprimer</li></ul></article>
+<article class="feat"><span class="badge draft">Première version, à reprendre</span><h4>« Où jouer à X ? »</h4><p class="why">Le public trouve son jeu depuis son téléphone.</p><ul><li>Page publique légère, sans compte</li><li>Filtres : joueurs, âge, durée, catégorie, éditeur</li><li>QR code imprimable par table</li></ul></article>
+<article class="feat"><span class="badge draft">Première version, à reprendre</span><h4>Éditeurs</h4><p class="why">Les éditeurs gèrent leurs propres jeux.</p><ul><li>Un éditeur vérifié ajoute ses jeux au festival</li><li>Liste verrouillable à une date</li></ul></article>
+<article class="feat"><span class="badge next">Prévu</span><h4>Tournois</h4><p class="why">Inscriptions, poules, scores en direct.</p><ul><li>Prévu après le cinéma</li><li>À valider avec toi : en as-tu besoin ?</li></ul></article>
+</div></div>
+
+  <article class="feat" style="margin-top:24px"><span class="badge next">Prévu</span><h4>Support</h4><p class="why">Être aidé quand on en a besoin, surtout la semaine du festival.</p><ul><li>Chat en ligne pour les questions rapides</li><li>Visioconférence pour la mise en route, la formation et les cas compliqués</li><li>Pas encore mis en place : le niveau de support par formule reste à définir avec toi</li></ul></article>
+  <p class="soon"><strong>Pas de billetterie intégrée</strong> : seul le lien vers HelloAsso existe. Pas de paiement en ligne ni de SMS. Ce que tu me diras de tes priorités décidera de l’ordre des chantiers.</p>
 </section>
 
 <section id="captures" aria-labelledby="t-captures">
   <h2 id="t-captures">Quelques écrans</h2>
-  <p class="lead">Captures de la version de démonstration, avec des données fictives.</p>
+  <p class="lead">Captures de la version de démonstration, avec des données fictives : d’abord un festival de cinéma, puis un festival de jeux.</p>
   <div class="shots">
     <figure><img src="img/public-programme.jpg" width="1280" height="800" loading="lazy" alt="Programme public du festival, filtrable par jour, salle et section, avec boutons agenda et PDF"><figcaption>Programme public : par jour, par salle, par section.</figcaption></figure>
     <figure><img src="img/seances.jpg" width="1280" height="800" loading="lazy" alt="Liste des séances côté organisateur avec salle, horaire et boutons de modification"><figcaption>Côté organisateur : les séances, avec salle et horaires.</figcaption></figure>
     <figure><img src="img/affectations.jpg" width="1280" height="800" loading="lazy" alt="Proposition de placements de bénévoles sur des créneaux, cases à cocher pour valider"><figcaption>Placement des bénévoles : une proposition que l'on valide ou ajuste.</figcaption></figure>
     <figure><img src="img/tableau-de-bord.jpg" width="1280" height="800" loading="lazy" alt="Tableau de bord listant les créneaux qui manquent de bénévoles"><figcaption>Tableau de bord : où il manque du monde, en priorité.</figcaption></figure>
+    <figure><img src="img/exposants.jpg" width="1280" height="800" loading="lazy" alt="Liste des candidatures d'exposants d'un festival de jeux, avec statuts, emplacements et pièces manquantes"><figcaption>Festival de jeux : candidatures d'exposants, statuts, pièces manquantes, solde.</figcaption></figure>
+    <figure><img src="img/emplacements.jpg" width="1280" height="800" loading="lazy" alt="Attribution d'un emplacement à un exposant dans un festival de jeux"><figcaption>Festival de jeux : attribution des emplacements aux exposants.</figcaption></figure>
   </div>
   <div class="shots mob">
     <figure><img src="img/planning-mobile.jpg" width="780" height="1560" loading="lazy" alt="Planning personnel d'un bénévole sur téléphone avec bouton d'ajout à l'agenda"><figcaption>Le planning d'un bénévole, sur téléphone.</figcaption></figure>
@@ -146,73 +154,80 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 
 <section id="formules" aria-labelledby="t-formules">
   <h2 id="t-formules">Formules et prix</h2>
-  <p class="lead">Hypothèses de travail, pas encore définitives : j'aimerais votre avis. Tout se fait à distance, avec 14 jours d'essai.</p>
+  <p class="lead"><strong>Prix indicatifs pour le moment</strong>, rien n'est arrêté : j'aimerais ton avis. Tout se fait à distance, avec 14 jours d'essai.</p>
   <div class="prices">
     <div class="price pilot">
       <h3>CLAP 89 · pilote</h3>
       <p class="amount">Gratuit <small>pour le moment</small></p>
-      <ul><li>Mise en ligne pour l'édition d'avril 2027</li><li>Offre définitive fixée après le pilote, avec vos retours</li></ul>
+      <ul><li>Mise en ligne pour l'édition d'avril 2027</li><li>Offre définitive fixée après le pilote, avec tes retours</li></ul>
     </div>
     <div class="price">
       <h3>Essentiel</h3>
       <p class="amount">375 € <small>HT / an</small></p>
-      <ul><li>1 événement</li><li>Bénévoles, programme, page publique</li><li>Un poste de comptage</li><li>Documentation</li></ul>
+      <ul><li>1 événement</li><li>Bénévoles, programme, page publique</li><li>Un poste de comptage</li><li>Documentation en ligne</li></ul>
     </div>
     <div class="price">
       <h3>Pro</h3>
       <p class="amount">690 € <small>HT / an</small></p>
-      <ul><li>Jusqu'à 5 événements</li><li>Comptage multi-postes, plan visuel, QR</li><li>Statistiques et bilan PDF</li><li>Support par e-mail</li></ul>
+      <ul><li>Jusqu'à 5 événements</li><li>Comptage multi-postes, plan visuel, QR</li><li>Statistiques et bilan PDF</li><li>Support : chat en ligne</li></ul>
     </div>
     <div class="price">
       <h3>Premium</h3>
       <p class="amount">1 190 € <small>HT / an</small></p>
-      <ul><li>Événements illimités</li><li>Aux couleurs de l'association</li><li>Mise en route, formation, reprise de vos données</li><li>Support prioritaire</li></ul>
+      <ul><li>Événements illimités</li><li>Aux couleurs de l'association</li><li>Mise en route, formation, reprise de tes données</li><li>Support prioritaire : chat et visio</li></ul>
     </div>
   </div>
   <ul class="rules">
     <li>Au mois (à partir de 59 € HT) ou à l'année, résiliable à tout moment.</li>
     <li>Jamais de facturation aux bénévoles ni au public.</li>
-    <li>Après résiliation : archive en lecture seule et export complet de vos données pendant 3 mois.</li>
-    <li>Les données personnelles de vos bénévoles restent les vôtres (contrat de sous-traitance RGPD inclus).</li>
+    <li>Après résiliation : archive en lecture seule et export complet de tes données pendant 3 mois.</li>
+    <li>Les données personnelles de tes bénévoles restent les tiennes (contrat de sous-traitance RGPD inclus).</li>
   </ul>
 </section>
 
 <section id="questions" aria-labelledby="t-questions">
-  <h2 id="t-questions">Vos retours, Simon</h2>
-  <p class="lead">Quelques questions pour caler l'outil sur la réalité de CLAP 89.</p>
+  <h2 id="t-questions">Tes retours, Simon</h2>
+  <p class="lead">Quelques questions pour caler l'outil sur la réalité de tes deux festivals.</p>
 
   <div class="q-group"><h3>Au quotidien</h3><ol>
-    <li>Quels outils utilisez-vous aujourd'hui (tableurs, formulaires, messageries, billetterie) et lesquels vous font perdre du temps ?</li>
-    <li>De quoi avez-vous besoin tous les jours, et de quoi seulement la semaine du festival ?</li>
-    <li>Qui l'utiliserait dans l'équipe, et avec quel niveau d'aisance numérique ?</li>
+    <li>Quels outils utilises-tu aujourd'hui (tableurs, formulaires, messageries, billetterie) et lesquels te font perdre du temps ?</li>
+    <li>De quoi as-tu besoin tous les jours, et de quoi seulement la semaine du festival ?</li>
+    <li>Qui l'utiliserait dans l'équipe, et avec quelle aisance numérique ?</li>
   </ol></div>
 
   <div class="q-group"><h3>Bénévoles</h3><ol>
-    <li>Combien de bénévoles, répartis dans quels pôles ? Comment les recrutez-vous aujourd'hui ?</li>
-    <li>Comment leur communiquez-vous leurs créneaux, et que se passe-t-il quand quelqu'un se désiste ?</li>
+    <li>Combien de bénévoles, répartis dans quels pôles ? Comment les recrutes-tu aujourd'hui ?</li>
+    <li>Comment leur communiques-tu leurs créneaux, et que se passe-t-il quand quelqu'un se désiste ?</li>
   </ol></div>
 
-  <div class="q-group"><h3>Programme et jour J</h3><ol>
+  <div class="q-group"><h3>Festival de cinéma (CLAP 89)</h3><ol>
     <li>Combien de films et de séances, dans combien de salles ? D'où viennent les films (plateformes de dépôt, envois directs) ?</li>
-    <li>Comment fonctionne le jury et la sélection ? Y a-t-il un prix du public ?</li>
-    <li>Comment comptez-vous les entrées et gérez-vous la billetterie ?</li>
-    <li>Quels documents sortez-vous (programme papier, bilan pour les financeurs) ?</li>
+    <li>Comment fonctionnent le jury et la sélection ? Y a-t-il un prix du public ?</li>
+    <li>Comment comptes-tu les entrées et gères-tu la billetterie ?</li>
+  </ol></div>
+
+  <div class="q-group"><h3>Festival de jeux</h3><ol>
+    <li>Combien d'exposants, d'éditeurs, de tables, de jeux ? Comment les suis-tu aujourd'hui ?</li>
+    <li>Le public cherche-t-il un jeu précis ? Un « où jouer à X ? » avec QR code par table t'aiderait-il ?</li>
+    <li>Y a-t-il des tournois, une ludothèque, des prêts de jeux à gérer ?</li>
+    <li>Quel festival aimerais-tu équiper en premier ?</li>
   </ol></div>
 
   <div class="q-group"><h3>Prix et formules</h3><ol>
-    <li>Quel budget outils est réaliste pour l'association, par an ?</li>
-    <li>Ces formules et ces prix vous paraissent-ils cohérents ? Qu'est-ce qui manque ou sert à rien ?</li>
-    <li>Préférez-vous payer à l'année ou seulement la saison du festival ?</li>
+    <li>Quel budget outils est réaliste pour tes associations, par an ?</li>
+    <li>Ces formules et ces prix te paraissent-ils cohérents ? Qu'est-ce qui manque ou ne sert à rien ?</li>
+    <li>Préfères-tu payer à l'année ou seulement la saison du festival ?</li>
   </ol></div>
 
   <div class="q-group"><h3>Suite</h3><ol>
-    <li>Qu'est-ce qui serait indispensable pour que vous l'utilisiez dès avril 2027 ?</li>
-    <li>Qui d'autre devrait voir cette présentation (bureau, autres festivals que vous connaissez) ?</li>
+    <li>Quel support attends-tu : chat en ligne, visio, les deux ? À quels moments en aurais-tu le plus besoin ?</li>
+    <li>Qu'est-ce qui serait indispensable pour que tu l'utilises dès avril 2027 ?</li>
+    <li>Qui d'autre devrait voir cette présentation (bureau, autres festivals que tu connais) ?</li>
   </ol></div>
 </section>
 
 <footer>
-  <p>Mylène Magny · Document de travail, sans engagement · Prix indicatifs et susceptibles d'évoluer.</p>
+  <p>Mylène Magny · Document de travail, sans engagement · Prix indicatifs, susceptibles d'évoluer.</p>
 </footer>
 
 </div>
