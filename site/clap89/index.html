@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Présentation de travail d'une plateforme de gestion d'événements associatifs pour le festival CLAP 89.">
+<link rel="canonical" href="https://mmagny.fr/clap89/">
+<title>CLAP 89 : une plateforme pour tes festivals</title>
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:500 800;font-display:swap;src:url(/assets/fonts/bricolage-grotesque-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'IBM Plex Sans';font-weight:400 600;font-display:swap;src:url(/assets/fonts/ibm-plex-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+:root{--bg:#F7F6FB;--surface:#fff;--line:#DDD9EA;--fg:#1A1726;--muted:#575266;--accent:#6D28D9;--accent-soft:#EDE7FB;--ok:#2F7D4F;
+--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.6 var(--body);
+padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:800}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem);font-weight:700;margin-bottom:12px}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0}
+section{padding-block:56px;border-top:1px solid var(--line)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:62ch;margin-top:16px}
+.tag{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 12px;border-radius:99px}
+header.hero{padding-block:56px 48px}
+nav ul{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:99px;background:var(--surface);color:var(--fg);text-decoration:none;font-weight:500}
+nav a:hover{border-color:var(--accent);color:var(--accent)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin-bottom:8px}
+.group{margin-top:40px}
+.group>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;border-left:4px solid var(--accent);padding-left:14px}
+.group>header p{color:var(--muted);flex-basis:100%}
+.group.games>header{border-color:#0B7A55}
+.group.common>header{border-color:#8A8699}
+.feat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.feat h4{font:700 1.1rem/1.25 var(--display);margin:0}
+.feat .why{color:var(--fg)}
+.feat ul{margin:4px 0 0;padding-left:1.1em;color:var(--muted)}
+.feat li+li{margin-top:4px}
+.badge{align-self:flex-start;font-size:.75rem;font-weight:600;padding:2px 10px;border-radius:99px;border:1px solid}
+.badge.ok{color:#1F6B40;background:#E6F4EC;border-color:#B7DEC6}
+.badge.draft{color:#8A4B00;background:#FFF1DC;border-color:#F0CE9B}
+.badge.next{color:#4C4863;background:#EEEDF3;border-color:#D3D0DE}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:20px;font-size:.9rem;color:var(--muted)}
+.card ul{margin:8px 0 0;padding-left:1.1em;color:var(--muted)}
+.card li+li{margin-top:4px}
+.card p{color:var(--muted)}
+.soon{color:var(--muted);font-size:.9rem;margin-top:20px}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px}
+.zoom img{display:block;width:100%;height:auto;border-radius:10px}
+.zoom:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#zoom-dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh}
+#zoom-dialog::backdrop{background:rgba(20,16,35,.88)}
+#zoom-dialog .z-box{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;overflow:auto;padding:56px 12px 12px;box-sizing:border-box}
+#zoom-dialog img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:8px;background:#fff}
+#zoom-dialog.plein img{max-width:none;max-height:none;cursor:zoom-out}
+#zoom-dialog.plein .z-box{align-items:flex-start;justify-content:flex-start}
+#zoom-dialog button{position:fixed;top:8px;min-width:44px;min-height:44px;padding:0 14px;font:600 1rem var(--body);color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);border-radius:8px;cursor:pointer}
+#z-fermer{right:8px}
+#z-taille{right:64px}
+#zoom-dialog button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media print{#zoom-dialog{display:none}}
+.shots{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:28px}
+.shots.mob{grid-template-columns:repeat(auto-fit,minmax(200px,260px));justify-content:start}
+.note{font-size:.9rem;color:var(--muted);margin-top:20px}
+.prices{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:28px}
+.price{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.price .amount{font:700 2rem/1 var(--display)}
+.price .amount small{font:500 .95rem var(--body);color:var(--muted)}
+.price ul{margin:8px 0 0;padding-left:1.1em;color:var(--muted)}
+.price.pilot{border:2px solid var(--accent);background:var(--accent-soft)}
+.rules{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.rules li{padding-left:28px;position:relative}
+.rules li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+.q-group{margin-top:28px}
+.q-group textarea{display:block;width:100%;margin-top:6px;min-height:44px;padding:10px 12px;font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:8px;resize:vertical}
+.q-group textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.choix{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.opt{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;background:var(--surface);border:1px solid var(--line);border-radius:99px;cursor:pointer}
+.opt input{width:18px;height:18px;accent-color:var(--accent);margin:0}
+.opt:has(input:checked){background:var(--accent-soft);border-color:var(--accent)}
+.opt:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:2px}
+.q-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px}
+.q-actions button{min-height:44px;padding:0 18px;font:600 1rem var(--body, inherit);color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:8px;cursor:pointer}
+.q-actions button.ghost{color:var(--accent);background:transparent}
+.q-actions button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#q-etat{color:var(--muted);margin:0}
+.q-note{color:var(--muted);font-size:.9rem;margin-top:12px}
+@media print{.q-actions,.q-note{display:none}}
+.q-group ol{margin:12px 0 0;padding-left:1.4em}
+.q-group li{margin-top:8px}
+.q-group li::marker{color:var(--accent);font-weight:600}
+footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media print{nav,.noprint{display:none}section{break-inside:avoid;padding-block:24px}body{background:#fff}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <p class="tag">Document de travail · CLAP 89</p>
+  <h1 style="margin-top:16px">Une plateforme pour gérer tes festivals</h1>
+  <p class="lead">Bénévoles, exposants, programme, jury, jour J : un seul outil en français, pensé pour les associations. Cette page montre ce qui existe déjà, pour le cinéma comme pour le jeu, et sert de support à notre échange.</p>
+  <nav aria-label="Sommaire">
+    <ul>
+      <li><a href="#fonctions">Fonctionnalités</a></li>
+      <li><a href="#captures">Captures</a></li>
+      <li><a href="#formules">Formules et prix</a></li>
+      <li><a href="#questions">Tes retours</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="principe" aria-labelledby="t-principe">
+  <h2 id="t-principe">L'idée en trois points</h2>
+  <div class="grid">
+    <div class="card"><h3>Un outil pour tout l'événement</h3><p>Au lieu de tableurs, de formulaires et de mails dispersés : candidatures, plannings, programme et statistiques au même endroit.</p></div>
+    <div class="card"><h3>Simple pour les bénévoles</h3><p>Ils candidatent sans créer de compte et reçoivent leur planning par un lien personnel, avec un bouton « ajouter à mon agenda ». Ceux qui reviennent souvent pourront, s'ils le souhaitent, créer un compte (prévu).</p></div>
+    <div class="card"><h3>Respectueux des données</h3><p>Hébergé en Europe, sans traceur ni service externe, avec purge automatique des données personnelles après l'événement.</p></div>
+  </div>
+</section>
+
+<section id="fonctions" aria-labelledby="t-fonctions">
+  <h2 id="t-fonctions">Les fonctionnalités, par type de festival</h2>
+  <p class="lead">Une base commune à tous les événements, puis des modules propres au cinéma et au jeu. Tu animes les deux : voici ce qui te concerne.</p>
+  <p class="legend"><span class="badge ok">Disponible</span> déjà fonctionnel dans la démo <span class="badge next">À venir</span> pas encore dans la démo</p>
+<div class="group common"><header><h3>La base, pour tous les festivals</h3><p>Bénévoles, exposants, lieux, entrées, communication, support.</p></header><div class="grid">
+<article class="feat"><span class="badge ok">Disponible</span><h4>Bénévoles</h4><p class="why">Recruter, organiser et prévenir ton équipe.</p><ul><li>Candidature en ligne, sans compte</li><li>Pôles, postes et créneaux</li><li>Proposition de placements que tu valides, sans chevauchement</li><li>Planning personnel par lien, rappels par e-mail</li><li><em>Prévu :</em> compte facultatif pour les bénévoles réguliers, avec leurs informations et leur historique d'un événement à l'autre</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Exposants</h4><p class="why">Suivre les candidatures et les dossiers.</p><ul><li>Candidature en ligne, statuts (accepté, liste d’attente, confirmé…)</li><li>Pièces justificatives et solde suivis</li><li>Tarif gratuit ou payant, paiement noté à la main</li><li>Reprise de la liste d’une année sur l’autre</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Lieux et emplacements</h4><p class="why">Savoir qui est où.</p><ul><li>Salles, zones, tables et stands</li><li>Création en série (« T1 à T40 ») ou par import</li><li>Un emplacement n’a jamais deux occupants</li><li>Plan d’attribution (le plan interactif est détaillé ci-dessous)</li></ul></article>
+<article class="feat"><span class="badge next">À venir</span><h4>Plan interactif</h4><p class="why">Un vrai plan de ton festival, qu'on manipule à la souris ou au doigt.</p><ul><li>Glisser-déposer des exposants, des jeux ou des équipes sur le plan</li><li>Fond personnalisable : ton propre plan de salle ou de site importé en image</li><li>Impression du plan, prêt pour l'affichage sur place</li><li>Publication en ligne : le public voit le plan, mis à jour en temps réel</li><li>Aujourd'hui : un plan d'attribution sous forme de formulaire, avec glisser-déposer simple</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Comptage des entrées</h4><p class="why">Le point fort du jour J.</p><ul><li>Fonctionne sans réseau, sur téléphone ou tablette</li><li>Plusieurs portes et catégories (plein, réduit, gratuit)</li><li>Totaux en direct, alerte à 90 % de la jauge</li><li>Un lot envoyé deux fois n’est jamais compté deux fois</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Page publique</h4><p class="why">Une vitrine prête à partager.</p><ul><li>Page de l’événement, agenda (.ics), lien vers la billetterie HelloAsso</li><li>Sans cookie ni traceur</li><li>Candidatures ouvertes et fermées aux dates voulues</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Communication et bilan</h4><p class="why">Garder le contact, rendre des comptes.</p><ul><li>Annonces ciblées par e-mail</li><li>Tableau de bord et statistiques</li><li>Exports CSV complets</li><li>Données personnelles purgées automatiquement</li></ul></article>
+<article class="feat"><span class="badge next">À venir</span><h4>Support</h4><p class="why">Être aidé quand on en a besoin, surtout la semaine du festival. Le niveau dépend de la formule.</p><ul><li><strong>Essentiel :</strong> documentation en ligne</li><li><strong>Pro :</strong> + chat en ligne pour les questions rapides</li><li><strong>Premium :</strong> + visioconférence (mise en route, formation, cas compliqués), réponse prioritaire</li></ul></article>
+</div></div>
+<div class="group cinema"><header><h3>Festival de cinéma</h3><p>Module Cinéma, en priorité pour CLAP 89.</p></header><div class="grid">
+<article class="feat"><span class="badge ok">Disponible</span><h4>Films</h4><p class="why">Une fiche par film, de la sélection au programme.</p><ul><li>Réalisation, durée, synopsis, affiche</li><li>Dossiers de films à examiner, avis du comité</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Séances et programme</h4><p class="why">Construire la grille sans conflit.</p><ul><li>Séances par salle : avant-première, version, débat</li><li>Conflit de salle signalé</li><li>Programme public par jour, par salle ou par section</li><li>Export agenda et PDF</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Remplissage</h4><p class="why">Voir les séances se remplir.</p><ul><li>Entrées comptées par séance</li><li>Remplissage affiché en direct</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Jury et palmarès</h4><p class="why">Voter depuis son téléphone.</p><ul><li>Notes de 1 à 5, votes validés avant la clôture</li><li>Palmarès publiable</li></ul></article>
+<article class="feat"><span class="badge ok">Disponible</span><h4>Accréditations et invités</h4><p class="why">Gérer les badges.</p><ul><li>Version minimale aujourd’hui</li><li>Le reste dépend de tes besoins</li></ul></article>
+</div></div>
+<div class="group games"><header><h3>Festival de jeux de société</h3><p>Module Ludique : rien n'est encore dans la démo. Une première version avait été essayée, on la refera proprement après le cinéma.</p></header><div class="grid">
+<article class="feat"><span class="badge next">À venir</span><h4>Catalogue de jeux</h4><p class="why">Chaque jeu saisi une fois, réutilisé partout.</p><ul><li>Titre, éditeur, joueurs, âge, durée, catégories, mécaniques</li><li>Recherche tolérante aux fautes (« catane » trouve « Catan »)</li><li>Import d’un tableur, avec aperçu avant enregistrement</li></ul></article>
+<article class="feat"><span class="badge next">À venir</span><h4>Jeux présents et tables</h4><p class="why">Savoir quel jeu est sur quelle table.</p><ul><li>Provenance : exposant, ludothèque, animation</li><li>Nouveautés, avant-premières, vente sur place</li><li>Placement sur une ou plusieurs tables</li><li>Programme des jeux en PDF à imprimer</li></ul></article>
+<article class="feat"><span class="badge next">À venir</span><h4>« Où jouer à X ? »</h4><p class="why">Le public trouve son jeu depuis son téléphone.</p><ul><li>Page publique légère, sans compte</li><li>Filtres : joueurs, âge, durée, catégorie, éditeur</li><li>QR code imprimable par table</li></ul></article>
+<article class="feat"><span class="badge next">À venir</span><h4>Éditeurs</h4><p class="why">Les éditeurs gèrent leurs propres jeux.</p><ul><li>Un éditeur vérifié ajoute ses jeux au festival</li><li>Liste verrouillable à une date</li></ul></article>
+<article class="feat"><span class="badge next">À venir</span><h4>Tournois</h4><p class="why">Inscriptions, poules, scores en direct.</p><ul><li>Prévu après le cinéma</li><li>À valider avec toi : en as-tu besoin ?</li></ul></article>
+</div></div>
+
+  <div class="group common"><header><h3>Et ensuite : d'autres types d'événements</h3><p>La même base sert à d'autres événements associatifs. Rien de tout cela n'est encore dans la démo.</p></header><div class="grid">
+<article class="feat"><span class="badge next">À venir</span><h4>Tournois sportifs</h4><p class="why">Du tableur au tournoi en direct.</p><ul><li>Inscription des équipes, quota et liste d'attente</li><li>Poules, élimination directe, consolante</li><li>Matchs placés sur les terrains, sans chevauchement</li><li>Arbitres et tables de marque pris parmi les bénévoles</li><li>Scores saisis depuis un téléphone, classements et page publique en direct (QR code)</li></ul></article>
+<article class="feat"><span class="badge next">À venir</span><h4>Vide-greniers et brocantes</h4><p class="why">Les inscriptions d'exposants, sans papier.</p><ul><li>Inscription des exposants et plan des emplacements</li><li>Registre des exposants, obligatoire pour un vide-grenier</li><li>Droits de place et réservation au mètre linéaire</li></ul></article>
+<article class="feat"><span class="badge next">À venir</span><h4>Marchés et fêtes locales</h4><p class="why">Un seul outil toute l'année, une équipe par événement.</p><ul><li>Marché de Noël, fête du village, marché de producteurs</li><li>Catégories d'exposants, dossiers et sélection</li><li>Tarifs, matériel loué, arrivée des exposants par QR code</li><li>Pour une simple fête : bénévoles, buvette, page publique</li></ul></article>
+<article class="feat"><span class="badge next">À venir</span><h4>Trails et courses nature</h4><p class="why">Tes bénévoles sur le parcours, sans carte papier.</p><ul><li>Épreuves, parcours GPX et points de ravitaillement</li><li>Bénévoles placés sur les points, fiche de poste PDF</li><li>Inscriptions, dossards et résultats du chronométreur</li></ul></article>
+</div></div>
+  <p class="soon"><strong>Pas de billetterie intégrée</strong> : seul le lien vers HelloAsso existe. Pas de paiement en ligne ni de SMS. Ce que tu me diras de tes priorités décidera de l’ordre des chantiers.</p>
+</section>
+
+<section id="captures" aria-labelledby="t-captures">
+  <h2 id="t-captures">Quelques écrans</h2>
+  <p class="lead">Captures de la version de démonstration, avec des données fictives : d’abord un festival de cinéma, puis un festival de jeux.</p>
+  <div class="shots">
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Programme public du festival, filtrable par jour, salle et section, avec boutons agenda et PDF"><img src="img/public-programme.jpg" width="1280" height="800" loading="lazy" alt="Programme public du festival, filtrable par jour, salle et section, avec boutons agenda et PDF"></button><figcaption>Programme public : par jour, par salle, par section.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Liste des séances côté organisateur avec salle, horaire et boutons de modification"><img src="img/seances.jpg" width="1280" height="800" loading="lazy" alt="Liste des séances côté organisateur avec salle, horaire et boutons de modification"></button><figcaption>Côté organisateur : les séances, avec salle et horaires.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Proposition de placements de bénévoles sur des créneaux, cases à cocher pour valider"><img src="img/affectations.jpg" width="1280" height="800" loading="lazy" alt="Proposition de placements de bénévoles sur des créneaux, cases à cocher pour valider"></button><figcaption>Placement des bénévoles : une proposition que l'on valide ou ajuste.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Tableau de bord listant les créneaux qui manquent de bénévoles"><img src="img/tableau-de-bord.jpg" width="1280" height="800" loading="lazy" alt="Tableau de bord listant les créneaux qui manquent de bénévoles"></button><figcaption>Tableau de bord : où il manque du monde, en priorité.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Liste des candidatures d'exposants d'un festival de jeux, avec statuts, emplacements et pièces manquantes"><img src="img/exposants.jpg" width="1280" height="800" loading="lazy" alt="Liste des candidatures d'exposants d'un festival de jeux, avec statuts, emplacements et pièces manquantes"></button><figcaption>Festival de jeux : candidatures d'exposants, statuts, pièces manquantes, solde.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Attribution d'un emplacement à un exposant dans un festival de jeux"><img src="img/emplacements.jpg" width="1280" height="800" loading="lazy" alt="Attribution d'un emplacement à un exposant dans un festival de jeux"></button><figcaption>Festival de jeux : attribution des emplacements aux exposants.</figcaption></figure>
+  </div>
+  <div class="shots mob">
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Planning personnel d'un bénévole sur téléphone avec bouton d'ajout à l'agenda"><img src="img/planning-mobile.jpg" width="780" height="1560" loading="lazy" alt="Planning personnel d'un bénévole sur téléphone avec bouton d'ajout à l'agenda"></button><figcaption>Le planning d'un bénévole, sur téléphone.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Écran de vote d'un membre du jury sur téléphone, avec notes de un à cinq"><img src="img/jury-mobile.jpg" width="780" height="1560" loading="lazy" alt="Écran de vote d'un membre du jury sur téléphone, avec notes de un à cinq"></button><figcaption>Le vote d'un membre du jury.</figcaption></figure>
+    <figure><button type="button" class="zoom" aria-label="Agrandir : Compteur d'entrées sur téléphone"><img src="img/compteur-mobile.jpg" width="780" height="1560" loading="lazy" alt="Compteur d'entrées sur téléphone"></button><figcaption>Le comptage des entrées le jour J.</figcaption></figure>
+  </div>
+  <p class="note">L'apparence est sobre et sera personnalisable aux couleurs de CLAP 89 (logo, couleurs, nom d'expéditeur des e-mails).</p>
+</section>
+
+<section id="formules" aria-labelledby="t-formules">
+  <h2 id="t-formules">Formules et prix</h2>
+  <p class="lead"><strong>Prix indicatifs pour le moment</strong>, rien n'est arrêté : j'aimerais ton avis. Tout se fait à distance, avec 14 jours d'essai.</p>
+  <div class="prices">
+    <div class="price pilot">
+      <h3>CLAP 89 · pilote</h3>
+      <p class="amount">Gratuit <small>pour le moment</small></p>
+      <ul><li>Mise en ligne pour l'édition d'avril 2027</li><li>Offre définitive fixée après le pilote, avec tes retours</li></ul>
+    </div>
+    <div class="price">
+      <h3>Essentiel</h3>
+      <p class="amount">375 € <small>HT / an</small></p>
+      <ul><li>1 événement</li><li>Bénévoles, programme, page publique</li><li>Un poste de comptage</li><li>Support : documentation en ligne</li></ul>
+    </div>
+    <div class="price">
+      <h3>Pro</h3>
+      <p class="amount">690 € <small>HT / an</small></p>
+      <ul><li>Jusqu'à 5 événements</li><li>Comptage multi-postes, plan visuel, QR</li><li>Statistiques et bilan PDF</li><li>Support : documentation et chat en ligne</li></ul>
+    </div>
+    <div class="price">
+      <h3>Premium</h3>
+      <p class="amount">1 190 € <small>HT / an</small></p>
+      <ul><li>Événements illimités</li><li>Aux couleurs de l'association</li><li>Mise en route, formation, reprise de tes données</li><li>Support prioritaire : documentation, chat et visio</li></ul>
+    </div>
+  </div>
+  <ul class="rules">
+    <li>Au mois (à partir de 59 € HT) ou à l'année, résiliable à tout moment.</li>
+    <li>Jamais de facturation aux bénévoles ni au public.</li>
+    <li>Après résiliation : archive en lecture seule et export complet de tes données pendant 3 mois.</li>
+    <li>Les données personnelles de tes bénévoles restent les tiennes (contrat de sous-traitance RGPD inclus).</li>
+  </ul>
+</section>
+
+<section id="questions" aria-labelledby="t-questions">
+  <h2 id="t-questions">Tes retours, Simon</h2>
+  <p class="lead">Quelques questions pour caler l'outil sur tes deux festivals, le cinéma et les jeux de société. Réponds comme tu veux, même en quelques mots : tout est facultatif.</p>
+  <div id="retours">
+
+  <div class="q-group"><h3>Tes deux festivals</h3><ol>
+    <li><label for="q1" id="l1">Comment organises-tu aujourd’hui chacun des deux (équipe, outils, ce qui prend le plus de temps) ?</label><textarea id="q1" name="q1" rows="2"></textarea></li>
+    <li><label for="q2" id="l2">Les deux festivals partagent-ils les mêmes bénévoles et la même équipe ?</label><div class="choix" role="group" aria-labelledby="l2"><label class="opt"><input type="radio" name="q2-c" value="Oui, en grande partie"><span>Oui, en grande partie</span></label><label class="opt"><input type="radio" name="q2-c" value="En partie"><span>En partie</span></label><label class="opt"><input type="radio" name="q2-c" value="Non, équipes distinctes"><span>Non, équipes distinctes</span></label></div><textarea id="q2" name="q2" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q3" id="l3">Lequel est le plus lourd à organiser ?</label><div class="choix" role="group" aria-labelledby="l3"><label class="opt"><input type="radio" name="q3-c" value="Le festival de cinéma"><span>Le festival de cinéma</span></label><label class="opt"><input type="radio" name="q3-c" value="Le festival de jeux de société"><span>Le festival de jeux de société</span></label><label class="opt"><input type="radio" name="q3-c" value="Autant l’un que l’autre"><span>Autant l’un que l’autre</span></label></div><textarea id="q3" name="q3" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q4" id="l4">Aimerais-tu un seul outil pour les deux ?</label><div class="choix" role="group" aria-labelledby="l4"><label class="opt"><input type="radio" name="q4-c" value="Oui"><span>Oui</span></label><label class="opt"><input type="radio" name="q4-c" value="Non, un outil par festival"><span>Non, un outil par festival</span></label><label class="opt"><input type="radio" name="q4-c" value="Ça dépend"><span>Ça dépend</span></label></div><textarea id="q4" name="q4" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+  </ol></div>
+
+  <div class="q-group"><h3>Ton festival de cinéma (CLAP 89)</h3><ol>
+    <li><label for="q5" id="l5">Combien de films et de séances, dans combien de salles ? D’où viennent les films (plateformes de dépôt, envois directs) ?</label><textarea id="q5" name="q5" rows="2"></textarea></li>
+    <li><label for="q6" id="l6">Comment fonctionnent la sélection et le jury ? Y a-t-il un prix du public ?</label><textarea id="q6" name="q6" rows="2"></textarea></li>
+    <li><label for="q7" id="l7">Comment comptes-tu les entrées et gères-tu la billetterie aujourd’hui ?</label><textarea id="q7" name="q7" rows="2"></textarea></li>
+    <li><label for="q8" id="l8">Qu’est-ce qui t’aiderait le plus pour CLAP 89 ?</label><div class="choix" role="group" aria-labelledby="l8"><label class="opt"><input type="checkbox" name="q8-c1" value="Programme et séances"><span>Programme et séances</span></label><label class="opt"><input type="checkbox" name="q8-c2" value="Jury et votes"><span>Jury et votes</span></label><label class="opt"><input type="checkbox" name="q8-c3" value="Comptage des entrées"><span>Comptage des entrées</span></label><label class="opt"><input type="checkbox" name="q8-c4" value="Bénévoles et plannings"><span>Bénévoles et plannings</span></label><label class="opt"><input type="checkbox" name="q8-c5" value="Page publique du festival"><span>Page publique du festival</span></label><label class="opt"><input type="checkbox" name="q8-c6" value="Accréditations et invités"><span>Accréditations et invités</span></label></div><textarea id="q8" name="q8" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+  </ol></div>
+
+  <div class="q-group"><h3>Ton festival de jeux de société</h3><ol>
+    <li><label for="q9" id="l9">Combien d’exposants, d’éditeurs, de tables et de jeux ? Comment les suis-tu aujourd’hui ?</label><textarea id="q9" name="q9" rows="2"></textarea></li>
+    <li><label for="q10" id="l10">Comment gères-tu la liste des jeux présents et leur emplacement sur les tables ?</label><textarea id="q10" name="q10" rows="2"></textarea></li>
+    <li><label for="q11" id="l11">Un « où jouer à X ? » pour le public (page sur téléphone, QR code par table) : utile ?</label><div class="choix" role="group" aria-labelledby="l11"><label class="opt"><input type="radio" name="q11-c" value="Oui, très utile"><span>Oui, très utile</span></label><label class="opt"><input type="radio" name="q11-c" value="Pourquoi pas"><span>Pourquoi pas</span></label><label class="opt"><input type="radio" name="q11-c" value="Pas utile"><span>Pas utile</span></label></div><textarea id="q11" name="q11" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q12" id="l12">Qu’y a-t-il d’autre à gérer chez toi ?</label><div class="choix" role="group" aria-labelledby="l12"><label class="opt"><input type="checkbox" name="q12-c1" value="Tournois"><span>Tournois</span></label><label class="opt"><input type="checkbox" name="q12-c2" value="Ludothèque"><span>Ludothèque</span></label><label class="opt"><input type="checkbox" name="q12-c3" value="Prêts de jeux"><span>Prêts de jeux</span></label><label class="opt"><input type="checkbox" name="q12-c4" value="Vente sur place"><span>Vente sur place</span></label><label class="opt"><input type="checkbox" name="q12-c5" value="Avant-premières d’éditeurs"><span>Avant-premières d’éditeurs</span></label><label class="opt"><input type="checkbox" name="q12-c6" value="Rien de tout cela"><span>Rien de tout cela</span></label></div><textarea id="q12" name="q12" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q13" id="l13">Un plan interactif des tables et des stands (glisser-déposer, ton propre fond de plan, impression, version publique en temps réel) : quel intérêt ?</label><div class="choix" role="group" aria-labelledby="l13"><label class="opt"><input type="radio" name="q13-c" value="Indispensable"><span>Indispensable</span></label><label class="opt"><input type="radio" name="q13-c" value="Utile"><span>Utile</span></label><label class="opt"><input type="radio" name="q13-c" value="Secondaire"><span>Secondaire</span></label><label class="opt"><input type="radio" name="q13-c" value="Inutile"><span>Inutile</span></label></div><textarea id="q13" name="q13" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+  </ol></div>
+
+  <div class="q-group"><h3>Bénévoles de tes deux festivals</h3><ol>
+    <li><label for="q14" id="l14">Combien de bénévoles, répartis dans quels pôles ? Comment les recrutes-tu aujourd’hui ?</label><textarea id="q14" name="q14" rows="2"></textarea></li>
+    <li><label for="q15" id="l15">Reviennent-ils d’une année ou d’un festival à l’autre ? Un compte facultatif leur serait-il utile ?</label><div class="choix" role="group" aria-labelledby="l15"><label class="opt"><input type="radio" name="q15-c" value="Oui, beaucoup reviennent"><span>Oui, beaucoup reviennent</span></label><label class="opt"><input type="radio" name="q15-c" value="Un peu"><span>Un peu</span></label><label class="opt"><input type="radio" name="q15-c" value="Non"><span>Non</span></label></div><textarea id="q15" name="q15" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q16" id="l16">Comment leur communiques-tu leurs créneaux, et que se passe-t-il quand quelqu’un se désiste ?</label><textarea id="q16" name="q16" rows="2"></textarea></li>
+  </ol></div>
+
+  <div class="q-group"><h3>Prix, support et suite</h3><ol>
+    <li><label for="q17" id="l17">Quel budget outils est réaliste pour ton association, par an ?</label><div class="choix" role="group" aria-labelledby="l17"><label class="opt"><input type="radio" name="q17-c" value="Moins de 400 € HT"><span>Moins de 400 € HT</span></label><label class="opt"><input type="radio" name="q17-c" value="400 à 700 € HT"><span>400 à 700 € HT</span></label><label class="opt"><input type="radio" name="q17-c" value="700 à 1 200 € HT"><span>700 à 1 200 € HT</span></label><label class="opt"><input type="radio" name="q17-c" value="Plus de 1 200 € HT"><span>Plus de 1 200 € HT</span></label></div><textarea id="q17" name="q17" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q18" id="l18">Plutôt…</label><div class="choix" role="group" aria-labelledby="l18"><label class="opt"><input type="radio" name="q18-c" value="Un abonnement pour les deux festivals"><span>Un abonnement pour les deux festivals</span></label><label class="opt"><input type="radio" name="q18-c" value="Un abonnement par festival"><span>Un abonnement par festival</span></label><label class="opt"><input type="radio" name="q18-c" value="Je ne sais pas encore"><span>Je ne sais pas encore</span></label></div><textarea id="q18" name="q18" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q19" id="l19">Préfères-tu payer…</label><div class="choix" role="group" aria-labelledby="l19"><label class="opt"><input type="radio" name="q19-c" value="À l’année"><span>À l’année</span></label><label class="opt"><input type="radio" name="q19-c" value="Seulement la saison du festival"><span>Seulement la saison du festival</span></label><label class="opt"><input type="radio" name="q19-c" value="Au mois"><span>Au mois</span></label></div><textarea id="q19" name="q19" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q20" id="l20">Ces formules et ces prix te paraissent-ils cohérents ? Qu’est-ce qui manque ou ne sert à rien ?</label><textarea id="q20" name="q20" rows="2"></textarea></li>
+    <li><label for="q21" id="l21">Quel support attends-tu ?</label><div class="choix" role="group" aria-labelledby="l21"><label class="opt"><input type="checkbox" name="q21-c1" value="Chat en ligne"><span>Chat en ligne</span></label><label class="opt"><input type="checkbox" name="q21-c2" value="Visioconférence"><span>Visioconférence</span></label><label class="opt"><input type="checkbox" name="q21-c3" value="E-mail"><span>E-mail</span></label><label class="opt"><input type="checkbox" name="q21-c4" value="Téléphone"><span>Téléphone</span></label></div><textarea id="q21" name="q21" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q22" id="l22">Qu’est-ce qui serait indispensable pour que tu l’utilises dès avril 2027 ?</label><textarea id="q22" name="q22" rows="2"></textarea></li>
+    <li><label for="q23" id="l23">Connais-tu d’autres organisateurs (tournois sportifs, vide-greniers, marchés) qui pourraient en avoir besoin ?</label><textarea id="q23" name="q23" rows="2"></textarea></li>
+  </ol></div>
+
+  <div class="q-actions">
+    <button type="button" id="q-envoyer">Envoyer mes réponses</button>
+    <input type="text" id="q-site" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <button class="ghost" type="button" id="q-copier">Copier mes réponses</button>
+    <button type="button" id="q-json" class="ghost">Télécharger (JSON)</button>
+    <button type="button" id="q-vider" class="ghost">Tout effacer</button>
+    <p id="q-etat" role="status" aria-live="polite"></p>
+  </div>
+  <p class="q-note">Tes réponses sont gardées automatiquement sur cet appareil. Elles ne me sont transmises que si tu cliques sur « Envoyer mes réponses » (aucune donnée personnelle demandée) ; tu peux aussi les copier ou les télécharger.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Mylène Magny · Document de travail, sans engagement · Prix indicatifs, susceptibles d'évoluer.</p>
+</footer>
+
+</div>
+<dialog id="zoom-dialog" aria-label="Capture agrandie"><button type="button" id="z-taille">Taille réelle</button><button type="button" id="z-fermer" aria-label="Fermer">✕</button><div class="z-box"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></div></dialog>
+<script>
+(function(){
+  var d=document.getElementById('zoom-dialog');if(!d||!d.showModal)return;
+  var img=d.querySelector('img'),t=document.getElementById('z-taille');
+  function taille(plein){d.classList.toggle('plein',plein);t.textContent=plein?'Ajuster':'Taille réelle'}
+  document.addEventListener('click',function(e){var b=e.target.closest('.zoom');if(!b)return;var i=b.querySelector('img');img.src=i.currentSrc||i.src;img.alt=i.alt;d.setAttribute('aria-label',i.alt);taille(false);d.showModal()});
+  t.addEventListener('click',function(){taille(!d.classList.contains('plein'))});
+  img.addEventListener('click',function(){taille(!d.classList.contains('plein'))});
+  document.getElementById('z-fermer').addEventListener('click',function(){d.close()});
+  d.addEventListener('click',function(e){if(e.target===d||e.target.classList.contains('z-box'))d.close()});
+})();
+</script>
+<script>
+(function(){
+  var KEY='clap89-retours',box=document.getElementById('retours'),etat=document.getElementById('q-etat');
+  if(!box)return;
+  var champs=Array.prototype.slice.call(box.querySelectorAll('textarea,input'));
+  function lire(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
+  function ecrire(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
+  function cle(c){return c.type==='textarea'||c.tagName==='TEXTAREA'?c.id:c.name+'|'+c.value}
+  var d=lire();champs.forEach(function(c){var k=cle(c);if(c.tagName==='TEXTAREA'){if(d[k])c.value=d[k]}else if(d[k])c.checked=true});
+  box.addEventListener('input',function(e){var t=e.target,x=lire(),k=cle(t);
+    if(t.tagName==='TEXTAREA'){if(t.value.trim())x[k]=t.value;else delete x[k]}
+    else{if(t.type==='radio'){champs.forEach(function(c){if(c.name===t.name)delete x[cle(c)]})}
+      if(t.checked)x[k]=1;else delete x[k]}
+    ecrire(x)});
+  function reponses(){var out=[];
+    Array.prototype.forEach.call(box.querySelectorAll('li'),function(li){
+      var l=li.querySelector('label[for]'),ta=li.querySelector('textarea');if(!l||!ta)return;
+      var ch=Array.prototype.map.call(li.querySelectorAll('input:checked'),function(i){return i.value});
+      var tx=ta.value.trim();if(!ch.length&&!tx)return;
+      var r={theme:li.closest('.q-group').querySelector('h3').textContent,question:l.textContent};
+      if(ch.length)r.choix=ch;if(tx)r.reponse=tx;out.push(r)});
+    return out}
+  function dire(m){etat.textContent=m;setTimeout(function(){etat.textContent=''},4000)}
+  function texte(){return reponses().map(function(r){return r.theme+'\n'+r.question+'\n→ '+(r.choix?r.choix.join(', '):'')+(r.choix&&r.reponse?' — ':'')+(r.reponse||'')}).join('\n\n')}
+  document.getElementById('q-envoyer').addEventListener('click',function(){
+    var b=this;
+    if(!reponses().length){dire('Rien à envoyer pour le moment.');return}
+    b.disabled=true;
+    fetch('enregistrer.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({texte:texte(),site:document.getElementById('q-site').value})})
+      .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
+      .then(function(x){dire(x.ok?x.j.message:(x.j.message||'Envoi impossible.')+' Télécharge le fichier pour me le transmettre.')})
+      .catch(function(){dire('Envoi impossible. Télécharge le fichier pour me le transmettre.')})
+      .then(function(){b.disabled=false})});
+  document.getElementById('q-copier').addEventListener('click',function(){
+    if(!reponses().length){dire('Rien à copier pour le moment.');return}
+    if(navigator.clipboard){navigator.clipboard.writeText(texte()).then(function(){dire('Réponses copiées.')},function(){dire('Copie impossible : utilise le téléchargement.')})}else{dire('Copie impossible : utilise le téléchargement.')}});
+  document.getElementById('q-json').addEventListener('click',function(){
+    if(!reponses().length){dire('Rien à télécharger pour le moment.');return}
+    var b=new Blob([JSON.stringify({date:new Date().toISOString(),reponses:reponses()},null,2)],{type:'application/json'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='clap89-retours.json';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000);dire('Fichier téléchargé.')});
+  document.getElementById('q-vider').addEventListener('click',function(){
+    if(!reponses().length)return;
+    if(confirm('Effacer toutes tes réponses sur cet appareil ?')){champs.forEach(function(c){if(c.tagName==='TEXTAREA')c.value='';else c.checked=false});ecrire({});dire('Réponses effacées.')}});
+})();
+</script>
+</body>
+</html>
