@@ -4,9 +4,8 @@ declare(strict_types=1);
 /**
  * Enregistre les réponses du questionnaire /clap89/ dans un fichier texte.
  *
- * Le fichier n'est JAMAIS écrit sous la racine web : il vit dans un dossier frère
- * de la racine (« donnees-clap89 »), donc impossible à télécharger depuis le site.
- * On le lit par SSH, FTP ou le gestionnaire de fichiers de l'hébergeur.
+ * Le fichier vit dans « donnees-clap89 », à la racine du site, protégé par un .htaccess
+ * qui interdit tout accès HTTP. On le lit par FTP ou le gestionnaire de fichiers.
  */
 
 const MAX_CORPS = 20000;          // octets reçus
@@ -58,14 +57,17 @@ if ($texte === '') {
     repondre(400, 'Aucune réponse à enregistrer.');
 }
 
-$dossier = dirname(rtrim((string) ($_SERVER['DOCUMENT_ROOT'] ?? ''), '/')) . '/donnees-clap89';
+$dossier = rtrim((string) ($_SERVER['DOCUMENT_ROOT'] ?? ''), '/') . '/donnees-clap89';
 if (!is_dir($dossier) && !@mkdir($dossier, 0750, true) && !is_dir($dossier)) {
     error_log('clap89 : dossier ' . $dossier . ' impossible à créer');
     repondre(500, 'Enregistrement impossible pour le moment.');
 }
-// Défense en profondeur si l'hébergeur place malgré tout ce dossier sous la racine web.
+// Le dossier est sous la racine web : le .htaccess en interdit tout accès HTTP.
 if (!is_file($dossier . '/.htaccess')) {
-    @file_put_contents($dossier . '/.htaccess', "Require all denied\nDeny from all\n");
+    @file_put_contents(
+        $dossier . '/.htaccess',
+        "<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\nDeny from all\n</IfModule>\n"
+    );
 }
 
 $fichier = $dossier . '/retours-clap89.txt';
