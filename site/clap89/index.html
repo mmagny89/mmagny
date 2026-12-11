@@ -442,7 +442,7 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
     <div class="price pilot">
       <h3>CLAP 89 · pilote</h3>
       <p class="amount">Gratuit</p>
-      <ul><li>Mise en ligne pour l'édition d'avril 2027</li><li>L’offre définitive se construit avec tes retours</li></ul>
+      <ul><li>L’offre définitive se construit avec tes retours</li></ul>
     </div>
     <div class="price">
       <h3>Essentiel</h3>
@@ -514,12 +514,10 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
   <div class="q-actions">
     <button type="button" id="q-envoyer">Envoyer mes réponses</button>
     <input type="text" id="q-site" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-    <button class="ghost" type="button" id="q-copier">Copier mes réponses</button>
-    <button type="button" id="q-json" class="ghost">Télécharger (JSON)</button>
     <button type="button" id="q-vider" class="ghost">Tout effacer</button>
     <p id="q-etat" role="status" aria-live="polite"></p>
   </div>
-  <p class="q-note">Tes réponses sont gardées automatiquement sur cet appareil. Elles ne me sont transmises que si tu cliques sur « Envoyer mes réponses » (aucune donnée personnelle demandée) ; tu peux aussi les copier ou les télécharger.</p>
+  <p class="q-note">Tes réponses sont gardées automatiquement sur cet appareil. Elles ne me sont transmises que si tu cliques sur « Envoyer mes réponses » (aucune donnée personnelle demandée).</p>
   </div>
 </section>
 
@@ -571,16 +569,9 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
     b.disabled=true;
     fetch('enregistrer.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({texte:texte(),site:document.getElementById('q-site').value})})
       .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
-      .then(function(x){dire(x.ok?x.j.message:(x.j.message||'Envoi impossible.')+' Télécharge le fichier pour me le transmettre.')})
-      .catch(function(){dire('Envoi impossible. Télécharge le fichier pour me le transmettre.')})
+      .then(function(x){dire(x.ok?x.j.message:(x.j.message||'Envoi impossible.')+' Réessaie un peu plus tard.')})
+      .catch(function(){dire('Envoi impossible. Réessaie un peu plus tard.')})
       .then(function(){b.disabled=false})});
-  document.getElementById('q-copier').addEventListener('click',function(){
-    if(!reponses().length){dire('Rien à copier pour le moment.');return}
-    if(navigator.clipboard){navigator.clipboard.writeText(texte()).then(function(){dire('Réponses copiées.')},function(){dire('Copie impossible : utilise le téléchargement.')})}else{dire('Copie impossible : utilise le téléchargement.')}});
-  document.getElementById('q-json').addEventListener('click',function(){
-    if(!reponses().length){dire('Rien à télécharger pour le moment.');return}
-    var b=new Blob([JSON.stringify({date:new Date().toISOString(),reponses:reponses()},null,2)],{type:'application/json'});
-    var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='clap89-retours.json';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000);dire('Fichier téléchargé.')});
   document.getElementById('q-vider').addEventListener('click',function(){
     if(!reponses().length)return;
     if(confirm('Effacer toutes tes réponses sur cet appareil ?')){champs.forEach(function(c){if(c.tagName==='TEXTAREA')c.value='';else c.checked=false});ecrire({});dire('Réponses effacées.')}});
