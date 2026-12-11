@@ -97,9 +97,18 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
 .pas-liste{list-style:none;margin:0;padding:0;display:grid;gap:20px}
 .pas{display:grid;gap:20px;grid-template-columns:1fr;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
 .pas .qui{font-size:.85rem;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.05em}
-.pas h3{margin:4px 0 8px;font-size:1.3rem}
 .pas figure{max-width:240px}
 .pas figure.crop img{height:300px;object-fit:cover;object-position:top}
+.tutos-nav{margin-top:20px}
+.tuto{margin-top:24px}
+.tuto-titre{font-size:1.5rem}
+.tuto-sous{color:var(--muted);margin-top:4px}
+.vues{margin-top:12px;padding:12px 16px;background:var(--accent-soft);border-radius:10px;font-size:.95rem}
+.tuto .pas-liste{margin-top:16px}
+.pas h4{font:700 1.3rem/1.25 var(--display);margin:4px 0 8px}
+.pas.large{grid-template-columns:1fr}
+.pas.large figure{max-width:760px}
+.pas.large figure.crop img{height:380px}
 @media (min-width:700px){.pas{grid-template-columns:1fr 260px}}
 .pas-nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
 .pas-nav button{min-height:44px;min-width:44px;padding:0 16px;font:600 1rem var(--body);color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:8px;cursor:pointer}
@@ -145,10 +154,10 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 <header class="hero">
   <p class="tag">Document de travail · CLAP 89</p>
   <h1 style="margin-top:16px">Une plateforme pour gérer tes festivals</h1>
-  <p class="lead">Bénévoles, exposants, programme, jury, jour J : un seul outil en français, pensé pour les associations. Pas besoin de connaître l’outil : suis un exemple pas à pas, puis parcours chaque fonctionnalité, expliquée en une ou deux phrases. Cette page sert de support à notre échange.</p>
+  <p class="lead">Bénévoles, exposants, programme, jury, jour J : un seul outil en français, pensé pour les associations. Pas besoin de connaître l’outil : suis un tuto pas à pas, puis parcours chaque fonctionnalité, expliquée en une ou deux phrases. Cette page sert de support à notre échange.</p>
   <nav aria-label="Sommaire">
     <ul>
-      <li><a href="#exemple">Un exemple pas à pas</a></li>
+      <li><a href="#exemple">Tutos pas à pas</a></li>
       <li><a href="#fonctions">Toutes les fonctionnalités</a></li>
       <li><a href="#captures">Captures</a></li>
       <li><a href="#formules">Formules et prix</a></li>
@@ -167,16 +176,145 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
 </section>
 
 <section id="exemple" aria-labelledby="t-exemple">
-<h2 id="t-exemple">Un exemple pas à pas</h2>
-<p class="lead">Suis Camille, bénévole, de sa candidature au jour J. Tu vois ce qu’elle voit, et ce que tu vois de ton côté.</p>
-<div id="histoire" class="histoire">
+<h2 id="t-exemple">Les fonctionnalités en pratique</h2>
+<p class="lead">Choisis un thème : chaque tuto montre, étape par étape, comment ça se passe, avec les fonctions concernées. Commence par la vue d’ensemble.</p>
+<div class="chips tutos-nav noprint" role="group" aria-label="Choisir un tuto"><button type="button" class="chip" data-tuto="camille" aria-pressed="true">Vue d’ensemble</button><button type="button" class="chip" data-tuto="benevoles" aria-pressed="false">Recruter des bénévoles</button><button type="button" class="chip" data-tuto="planning" aria-pressed="false">Construire le planning</button><button type="button" class="chip" data-tuto="exposants" aria-pressed="false">Gérer les exposants</button><button type="button" class="chip" data-tuto="lieux" aria-pressed="false">Décrire les lieux et le plan</button><button type="button" class="chip" data-tuto="annoncer" aria-pressed="false">Annoncer son événement</button><button type="button" class="chip" data-tuto="jourj" aria-pressed="false">Compter les entrées le jour J</button><button type="button" class="chip" data-tuto="cinema" aria-pressed="false">Programmer un festival de cinéma</button><button type="button" class="chip" data-tuto="jury" aria-pressed="false">Faire voter un jury</button><button type="button" class="chip" data-tuto="bilan" aria-pressed="false">Faire le bilan</button><button type="button" class="chip" data-tuto="jeux" aria-pressed="false">Organiser un festival de jeux (à venir)</button><button type="button" class="chip" data-tuto="autres" aria-pressed="false">Autres types d’événements (à venir)</button></div>
+<div class="tuto histoire" id="tuto-camille" data-tuto="camille">
+<h3 class="tuto-titre">Vue d’ensemble : le parcours de Camille</h3>
+<p class="tuto-sous">Une bénévole, de sa candidature au bilan.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Candidature en ligne sans compte · Planning · Comptage des entrées · Bilan</p>
 <ol class="pas-liste">
-<li class="pas" data-n="1"><div class="pas-texte"><p class="qui">Camille, bénévole</p><h3>Elle candidate depuis son téléphone</h3><p>Elle découvre la page de ton festival, choisit les pôles qui l’intéressent et envoie sa candidature. Pas de compte à créer.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de la page publique du festival sur téléphone"><img src="img/design-public-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de la page publique du festival sur téléphone"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
-<li class="pas" data-n="2"><div class="pas-texte"><p class="qui">Toi, organisateur</p><h3>Tu vois arriver la candidature</h3><p>Sur ton accueil, un compteur « candidatures à valider » s’allume, à côté des créneaux qui manquent encore de monde.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de l’accueil organisateur : tâches à traiter et jauges de remplissage"><img src="img/design-tableau-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de l’accueil organisateur : tâches à traiter et jauges de remplissage"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
-<li class="pas" data-n="3"><div class="pas-texte"><p class="qui">Toi, organisateur</p><h3>Tu la places sur un créneau</h3><p>L’outil te montre les postes qui manquent de monde et t’alerte si Camille est déjà prise ailleurs à la même heure. Tu valides.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette du planning avec un créneau sous-doté et une alerte de conflit"><img src="img/design-planning-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette du planning avec un créneau sous-doté et une alerte de conflit"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
-<li class="pas" data-n="4"><div class="pas-texte"><p class="qui">Camille, bénévole</p><h3>Elle reçoit son planning</h3><p>Un lien personnel affiche ses créneaux, avec un bouton « ajouter à mon agenda » et un rappel par e-mail avant le jour J. Toujours sans compte.</p></div></li>
-<li class="pas" data-n="5"><div class="pas-texte"><p class="qui">Jour J</p><h3>Les entrées sont comptées, même sans réseau</h3><p>Camille compte les entrées à la porte avec de gros boutons. Si le réseau saute, tout est gardé sur le téléphone puis envoyé au retour, sans doublon.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette du comptage des entrées sur téléphone, hors ligne"><img src="img/design-jourj-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette du comptage des entrées sur téléphone, hors ligne"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
-<li class="pas" data-n="6"><div class="pas-texte"><p class="qui">Toi, après l’événement</p><h3>Tu fais le bilan</h3><p>Un tableau de bord résume la fréquentation et les équipes, tu exportes tes données en CSV, et les données personnelles sont effacées automatiquement.</p></div><figure class="crop"><button type="button" class="zoom" aria-label="Agrandir : Tableau de bord de l’outil : remplissage par pôle, candidatures, exposants, emplacements"><img src="img/outil-tableau-de-bord.jpg" width="1800" height="3000" loading="lazy" alt="Tableau de bord de l’outil : remplissage par pôle, candidatures, exposants, emplacements"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Camille, bénévole</p><h4>Elle candidate depuis son téléphone</h4><p>Elle découvre la page de ton festival, choisit les pôles qui l’intéressent et envoie sa candidature. Pas de compte à créer.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de la page publique du festival sur téléphone"><img src="img/design-public-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de la page publique du festival sur téléphone"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Toi, organisateur</p><h4>Tu vois arriver la candidature</h4><p>Sur ton accueil, un compteur « candidatures à valider » s’allume, à côté des créneaux qui manquent encore de monde.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de l’accueil organisateur : tâches à traiter et jauges de remplissage"><img src="img/design-tableau-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de l’accueil organisateur : tâches à traiter et jauges de remplissage"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Toi, organisateur</p><h4>Tu la places sur un créneau</h4><p>L’outil te montre les postes qui manquent de monde et t’alerte si Camille est déjà prise ailleurs à la même heure. Tu valides.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette du planning avec un créneau sous-doté et une alerte de conflit"><img src="img/design-planning-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette du planning avec un créneau sous-doté et une alerte de conflit"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Camille, bénévole</p><h4>Elle reçoit son planning</h4><p>Un lien personnel affiche ses créneaux, avec un bouton « ajouter à mon agenda » et un rappel par e-mail avant le jour J. Toujours sans compte.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Jour J</p><h4>Les entrées sont comptées, même sans réseau</h4><p>Camille compte les entrées à la porte avec de gros boutons. Si le réseau saute, tout est gardé sur le téléphone puis envoyé au retour, sans doublon.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette du comptage des entrées sur téléphone, hors ligne"><img src="img/design-jourj-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette du comptage des entrées sur téléphone, hors ligne"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas large"><div class="pas-texte"><p class="qui">Toi, après l’événement</p><h4>Tu fais le bilan</h4><p>Un tableau de bord résume la fréquentation et les équipes, tu exportes tes données en CSV, et les données personnelles sont effacées automatiquement.</p></div><figure class="crop"><button type="button" class="zoom" aria-label="Agrandir : Outil : tableau de bord, remplissage par pôle, candidatures, exposants, emplacements"><img src="img/outil-tableau-de-bord.jpg" width="1800" height="3000" loading="lazy" alt="Outil : tableau de bord, remplissage par pôle, candidatures, exposants, emplacements"></button><figcaption>Capture de l’outil actuel (apparence provisoire).</figcaption></figure></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-benevoles" data-tuto="benevoles" hidden>
+<h3 class="tuto-titre">Recruter des bénévoles</h3>
+<p class="tuto-sous">De l’appel à candidatures à la validation.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Ouverture et fermeture aux dates voulues · Candidature bénévole en ligne, sans compte · Placements proposés, tu valides · Compte facultatif (à venir)</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 1 · Toi</p><h4>Tu fixes les dates</h4><p>Tu choisis quand les candidatures ouvrent et ferment. Le formulaire se ferme tout seul à la date prévue.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 2 · Le bénévole</p><h4>Il candidate en une minute</h4><p>Il remplit un formulaire depuis son téléphone : ses coordonnées, ses disponibilités, les pôles qui l’intéressent. Aucun compte ni mot de passe.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de la page publique du festival sur téléphone"><img src="img/design-public-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de la page publique du festival sur téléphone"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas large"><div class="pas-texte"><p class="qui">Étape 3 · Toi</p><h4>Tu tries les candidatures</h4><p>Tu filtres par état, par disponibilité ou par compétence, tu valides ou tu refuses, et tu peux exporter la liste en CSV.</p></div><figure class="crop"><button type="button" class="zoom" aria-label="Agrandir : Outil : candidatures de bénévoles avec filtres et export"><img src="img/outil-benevoles.jpg" width="1800" height="2700" loading="lazy" alt="Outil : candidatures de bénévoles avec filtres et export"></button><figcaption>Capture de l’outil actuel (apparence provisoire).</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 4 · Toi</p><h4>Tu valides les placements proposés</h4><p>L’outil propose où placer chaque bénévole, sans chevauchement d’horaires. Rien n’est décidé sans ton accord.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette du planning avec un créneau sous-doté et une alerte de conflit"><img src="img/design-planning-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette du planning avec un créneau sous-doté et une alerte de conflit"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir</p><h4>Le compte facultatif pour les réguliers</h4><p>Un bénévole qui revient chaque année pourra créer un compte pour garder ses informations et son historique. Ce ne sera jamais obligatoire.</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-planning" data-tuto="planning" hidden>
+<h3 class="tuto-titre">Construire le planning</h3>
+<p class="tuto-sous">Pôles, postes, créneaux, et trouver les trous.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Pôles, postes et créneaux · Planning des bénévoles · Aucun bénévole à deux endroits à la fois · Planning personnel par lien · Rappels par e-mail</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 1</p><h4>Tu découpes ton équipe</h4><p>Tu crées des pôles (accueil, bar, projection…), puis des postes et des créneaux horaires avec le nombre de personnes voulu.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 2</p><h4>Tu repères les trous</h4><p>Ton accueil affiche les créneaux sous-dotés : par exemple « Accueil, vendredi 10 h–12 h : 1 sur 3 ».</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de l’accueil organisateur : tâches à traiter et jauges de remplissage"><img src="img/design-tableau-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de l’accueil organisateur : tâches à traiter et jauges de remplissage"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 3</p><h4>Tu affectes sans conflit</h4><p>Tu places un bénévole d’un geste. S’il est déjà pris ailleurs à la même heure, l’outil te prévient avant que tu valides.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette du planning avec un créneau sous-doté et une alerte de conflit"><img src="img/design-planning-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette du planning avec un créneau sous-doté et une alerte de conflit"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 4</p><h4>Chacun reçoit son planning</h4><p>Chaque bénévole a un lien personnel avec son planning et un bouton « ajouter à mon agenda ». Un rappel part par e-mail avant son créneau.</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-exposants" data-tuto="exposants" hidden>
+<h3 class="tuto-titre">Gérer les exposants</h3>
+<p class="tuto-sous">Du dossier reçu à l’emplacement attribué.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Candidature des exposants · Pièces justificatives et solde · Tarif gratuit ou payant · Reprise d’une année sur l’autre · Plan d’attribution</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 1</p><h4>Ils candidatent en ligne</h4><p>Chaque exposant remplit son dossier sur ta page, sans papier.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 2</p><h4>Tu suis chaque dossier</h4><p>Un statut par exposant : accepté, liste d’attente, confirmé… Tu vois d’un coup d’œil qui a fourni ses pièces et qui a réglé son solde.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 3</p><h4>Tu fixes le tarif</h4><p>Stand gratuit ou payant. L’outil n’encaisse rien : tu notes toi-même qu’un paiement est arrivé.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 4</p><h4>Tu attribues les emplacements</h4><p>Sur un écran dédié, tu places chaque exposant sur sa table ou son stand, avec un glisser-déposer simple.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 5</p><h4>L’an prochain, tu repars de la liste</h4><p>Tu reprends la liste de cette année au lieu de tout ressaisir.</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-lieux" data-tuto="lieux" hidden>
+<h3 class="tuto-titre">Décrire les lieux et le plan</h3>
+<p class="tuto-sous">Salles, tables, stands, puis plan interactif (à venir).</p>
+<p class="vues"><strong>Fonctions vues :</strong> Salles, zones, tables et stands · Création en série ou par import · Jamais deux occupants au même endroit · Plan interactif (à venir) · Ton propre plan en fond (à venir) · Impression du plan (à venir) · Plan en ligne, en temps réel (à venir)</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 1</p><h4>Tu décris tes lieux</h4><p>Salles, zones, tables, stands : chaque lieu devient un emplacement qu’on retrouve partout dans l’outil.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 2</p><h4>Tu en crées 40 d’un coup</h4><p>Au lieu de saisir chaque table, tu écris « T1 à T40 » ou tu importes une liste.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 3</p><h4>L’outil évite les doublons</h4><p>Un emplacement n’a jamais deux occupants : si tu essaies, l’outil refuse.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir</p><h4>Le plan interactif</h4><p>Tu importes ton plan de salle en image, puis tu glisses exposants, jeux ou équipes dessus, à la souris ou au doigt.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir</p><h4>Impression et publication</h4><p>Le plan s’imprime pour l’affichage sur place, et le public le voit en ligne, mis à jour en temps réel.</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-annoncer" data-tuto="annoncer" hidden>
+<h3 class="tuto-titre">Annoncer son événement</h3>
+<p class="tuto-sous">Page publique, agenda, billetterie, messages.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Page publique de l’événement · Ajout à l’agenda · Lien vers ta billetterie HelloAsso · Sans cookie ni traceur · Annonces ciblées par e-mail</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 1</p><h4>Une page prête à partager</h4><p>Présentation, dates et programme sur une page publique, sans cookie ni traceur : aucun bandeau à accepter.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de la page publique du festival sur téléphone"><img src="img/design-public-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de la page publique du festival sur téléphone"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 2</p><h4>Le public ajoute les dates à son agenda</h4><p>Un clic télécharge un fichier d’agenda (.ics) compatible avec tous les calendriers.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 3</p><h4>Un bouton vers ta billetterie</h4><p>Le bouton renvoie vers HelloAsso. L’outil ne vend pas de billets lui-même.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 4</p><h4>Tu écris à la bonne personne</h4><p>Tu rédiges une annonce et tu choisis qui la reçoit, au lieu d’écrire à toute la liste.</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-jourj" data-tuto="jourj" hidden>
+<h3 class="tuto-titre">Compter les entrées le jour J</h3>
+<p class="tuto-sous">Sur téléphone, même sans réseau.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Comptage des entrées sans réseau · Plusieurs portes et catégories · Totaux en direct et alerte à 90 % · Aucun comptage en double</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 1</p><h4>Un gros bouton par personne</h4><p>Sur téléphone ou tablette, tu touches +1 à chaque entrée, −1 pour corriger, +5 pour un groupe. Tu peux annuler la dernière saisie.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette du comptage des entrées sur téléphone, hors ligne"><img src="img/design-jourj-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette du comptage des entrées sur téléphone, hors ligne"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 2</p><h4>Le réseau saute ? Pas grave</h4><p>Les entrées sont gardées sur l’appareil et partent dès que le réseau revient, sans jamais être comptées deux fois.</p></div></li>
+<li class="pas large"><div class="pas-texte"><p class="qui">Étape 3</p><h4>Chaque porte compte de son côté</h4><p>Plusieurs portes, plusieurs catégories (plein tarif, réduit, gratuit). Les totaux s’additionnent en direct.</p></div><figure class="crop"><button type="button" class="zoom" aria-label="Agrandir : Outil : entrées du jour par porte, salle et catégorie, avec alerte de jauge"><img src="img/outil-entrees.jpg" width="1800" height="2200" loading="lazy" alt="Outil : entrées du jour par porte, salle et catégorie, avec alerte de jauge"></button><figcaption>Capture de l’outil actuel (apparence provisoire).</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 4</p><h4>L’alerte arrive avant que ce soit plein</h4><p>À 90 % de la jauge, l’outil te prévient pour que tu puisses réagir.</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-cinema" data-tuto="cinema" hidden>
+<h3 class="tuto-titre">Programmer un festival de cinéma</h3>
+<p class="tuto-sous">Films, séances, programme et remplissage.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Fiche film · Dossiers de films et avis du comité · Séances par salle · Conflit de salle signalé · Programme public · Programme en agenda et en PDF · Remplissage des séances · Accréditations et invités</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 1</p><h4>Une fiche par film</h4><p>Réalisation, durée, synopsis, affiche. Les films proposés arrivent en dossiers : le comité les examine et donne son avis avant que tu décides.</p></div></li>
+<li class="pas large"><div class="pas-texte"><p class="qui">Étape 2</p><h4>Tu construis la grille</h4><p>Tu choisis le film, la salle, l’horaire et le type de séance (avant-première, version, débat). Si deux séances se chevauchent dans une salle, l’outil te le signale.</p></div><figure class="crop"><button type="button" class="zoom" aria-label="Agrandir : Outil : liste des séances avec salle, horaire et films"><img src="img/outil-seances.jpg" width="1800" height="2500" loading="lazy" alt="Outil : liste des séances avec salle, horaire et films"></button><figcaption>Capture de l’outil actuel (apparence provisoire).</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 3</p><h4>Le public consulte le programme</h4><p>Par jour, par salle ou par section. Il s’exporte en agenda et en PDF.</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de la page publique du festival sur téléphone"><img src="img/design-public-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de la page publique du festival sur téléphone"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas large"><div class="pas-texte"><p class="qui">Étape 4</p><h4>Tu vois les salles se remplir</h4><p>Les entrées sont comptées séance par séance, film par film, en direct.</p></div><figure class="crop"><button type="button" class="zoom" aria-label="Agrandir : Outil : remplissage des séances, film par film"><img src="img/outil-remplissage.jpg" width="1800" height="2600" loading="lazy" alt="Outil : remplissage des séances, film par film"></button><figcaption>Capture de l’outil actuel (apparence provisoire).</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">En plus</p><h4>Badges et invités</h4><p>Une version minimale existe déjà pour les accréditations. La suite dépendra de tes besoins.</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-jury" data-tuto="jury" hidden>
+<h3 class="tuto-titre">Faire voter un jury</h3>
+<p class="tuto-sous">Notes, clôture, palmarès.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Vote du jury sur téléphone · Votes validés avant la clôture · Palmarès publiable</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 1</p><h4>Chaque juré note depuis son téléphone</h4><p>Une note de 1 à 5 par film, sans rien installer.</p></div></li>
+<li class="pas large"><div class="pas-texte"><p class="qui">Étape 2</p><h4>Tu suis l’avancement</h4><p>Tu vois qui a voté, quels films ont été notés et lesquels manquent encore.</p></div><figure class="crop"><button type="button" class="zoom" aria-label="Agrandir : Outil : suivi d’un prix, jury, films notés, clôture du vote"><img src="img/outil-jury.jpg" width="1800" height="1544" loading="lazy" alt="Outil : suivi d’un prix, jury, films notés, clôture du vote"></button><figcaption>Capture de l’outil actuel (apparence provisoire).</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 3</p><h4>Tu clos le vote</h4><p>Les votes sont validés avant la clôture, pour éviter les erreurs.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 4</p><h4>Tu publies le palmarès</h4><p>Une fois le prix clos, tu publies le palmarès sur la page de l’événement.</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-bilan" data-tuto="bilan" hidden>
+<h3 class="tuto-titre">Faire le bilan</h3>
+<p class="tuto-sous">Statistiques, exports, purge.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Tableau de bord et statistiques · Exports CSV complets · Purge automatique des données personnelles</p>
+<ol class="pas-liste">
+<li class="pas large"><div class="pas-texte"><p class="qui">Étape 1</p><h4>Un tableau de bord</h4><p>Remplissage des créneaux par pôle, candidatures, exposants, occupation des emplacements : tout au même endroit.</p></div><figure class="crop"><button type="button" class="zoom" aria-label="Agrandir : Outil : tableau de bord, remplissage par pôle, candidatures, exposants, emplacements"><img src="img/outil-tableau-de-bord.jpg" width="1800" height="3000" loading="lazy" alt="Outil : tableau de bord, remplissage par pôle, candidatures, exposants, emplacements"></button><figcaption>Capture de l’outil actuel (apparence provisoire).</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 2</p><h4>Tes données sortent en CSV</h4><p>Tu exportes tout pour ton tableur ou tes archives. Elles restent à toi.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">Étape 3</p><h4>Le ménage se fait tout seul</h4><p>Après l’événement, les données personnelles sont effacées automatiquement.</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-jeux" data-tuto="jeux" hidden>
+<h3 class="tuto-titre">Organiser un festival de jeux (à venir)</h3>
+<p class="tuto-sous">Catalogue, tables, « où jouer à X ? », éditeurs.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Catalogue de jeux · Recherche tolérante aux fautes · Import d’un tableur · Provenance des jeux · Nouveautés, avant-premières, vente sur place · Placement sur les tables · Programme des jeux en PDF · « Où jouer à X ? » · QR code par table · Espace éditeurs · Tournois de jeux</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">À venir · Étape 1</p><h4>Un catalogue de jeux</h4><p>Chaque jeu est saisi une fois (titre, éditeur, joueurs, âge, durée…) puis réutilisé d’un événement à l’autre. Tu peux importer ton tableur, avec un aperçu avant enregistrement. La recherche pardonne les fautes : « catane » trouve « Catan ».</p></div><figure><button type="button" class="zoom" aria-label="Agrandir : Maquette de l’accueil d’un festival de jeux, en violet"><img src="img/design-jeux-mobile.jpg" width="780" height="1688" loading="lazy" alt="Maquette de l’accueil d’un festival de jeux, en violet"></button><figcaption>Maquette, pas le design définitif.</figcaption></figure></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir · Étape 2</p><h4>Chaque jeu a sa place</h4><p>Tu notes d’où vient le jeu (exposant, ludothèque, animation), s’il est nouveau, et sur quelle table il est. Un programme PDF est prêt à imprimer.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir · Étape 3</p><h4>Le public trouve son jeu</h4><p>Depuis son téléphone et sans compte, il cherche un jeu (filtres : joueurs, âge, durée, catégorie, éditeur) et voit sa table. Un QR code est posé sur chaque table.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir · Étape 4</p><h4>Les éditeurs s’en occupent</h4><p>Un éditeur vérifié ajoute lui-même ses jeux. Tu peux verrouiller la liste à une date.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir · Option</p><h4>Tournois</h4><p>Prévu après le cinéma, à valider avec toi : en as-tu besoin ?</p></div></li>
+</ol>
+</div>
+<div class="tuto histoire" id="tuto-autres" data-tuto="autres" hidden>
+<h3 class="tuto-titre">Autres types d’événements (à venir)</h3>
+<p class="tuto-sous">Tournois sportifs, vide-greniers, marchés, trails.</p>
+<p class="vues"><strong>Fonctions vues :</strong> Tournois sportifs · Vide-greniers et brocantes · Marchés et fêtes locales · Trails et courses nature</p>
+<ol class="pas-liste">
+<li class="pas"><div class="pas-texte"><p class="qui">À venir</p><h4>Tournois sportifs</h4><p>Les équipes s’inscrivent (quota et liste d’attente), l’outil construit poules, élimination directe et consolante, place les matchs sur les terrains sans chevauchement, et les scores se saisissent depuis un téléphone avec page publique en direct.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir</p><h4>Vide-greniers et brocantes</h4><p>Inscription des exposants sans papier, plan des emplacements, registre des exposants (obligatoire), droits de place et réservation au mètre linéaire.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir</p><h4>Marchés et fêtes locales</h4><p>Marché de Noël, fête du village : catégories d’exposants, dossiers, tarifs, matériel loué, arrivée par QR code. Pour une simple fête : bénévoles, buvette, page publique.</p></div></li>
+<li class="pas"><div class="pas-texte"><p class="qui">À venir</p><h4>Trails et courses nature</h4><p>Épreuves, parcours GPX, ravitaillements, bénévoles placés sur les points avec fiche de poste PDF, inscriptions, dossards et résultats du chronométreur.</p></div></li>
 </ol>
 </div>
 </section>
@@ -490,23 +628,29 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
   maj();
 })();
 (function(){
-  var r=document.getElementById('histoire');if(!r)return;
-  var pas=[].slice.call(r.querySelectorAll('.pas')),i=0;
-  var nav=document.createElement('div');nav.className='pas-nav';nav.setAttribute('role','group');nav.setAttribute('aria-label','Étapes de l’exemple');
-  var prec=document.createElement('button');prec.type='button';prec.textContent='← Précédent';
-  var suiv=document.createElement('button');suiv.type='button';suiv.textContent='Suivant →';
-  var pts=pas.map(function(p,k){var b=document.createElement('button');b.type='button';b.textContent=String(k+1);b.setAttribute('aria-label','Étape '+(k+1)+' sur '+pas.length);b.addEventListener('click',function(){aller(k)});return b});
-  var sep=document.createElement('span');sep.className='sep';
-  nav.appendChild(prec);pts.forEach(function(b){nav.appendChild(b)});nav.appendChild(sep);nav.appendChild(suiv);
-  r.appendChild(nav);
-  function aller(k){i=Math.max(0,Math.min(pas.length-1,k));
-    pas.forEach(function(p,j){p.hidden=j!==i});
-    pts.forEach(function(b,j){b.classList.toggle('on',j===i);if(j===i)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
-    prec.disabled=i===0;suiv.disabled=i===pas.length-1}
-  prec.addEventListener('click',function(){aller(i-1)});suiv.addEventListener('click',function(){aller(i+1)});
-  aller(0);
-  window.addEventListener('beforeprint',function(){pas.forEach(function(p){p.hidden=false})});
-  window.addEventListener('afterprint',function(){aller(i)});
+  var tutos=[].slice.call(document.querySelectorAll('.tuto')),onglets=[].slice.call(document.querySelectorAll('[data-tuto].chip'));
+  if(!tutos.length)return;
+  tutos.forEach(function(r){
+    var pas=[].slice.call(r.querySelectorAll('.pas')),i=0;
+    var nav=document.createElement('div');nav.className='pas-nav';nav.setAttribute('role','group');nav.setAttribute('aria-label','Étapes du tuto');
+    var prec=document.createElement('button');prec.type='button';prec.textContent='← Précédent';
+    var suiv=document.createElement('button');suiv.type='button';suiv.textContent='Suivant →';
+    var pts=pas.map(function(p,k){var b=document.createElement('button');b.type='button';b.textContent=String(k+1);b.setAttribute('aria-label','Étape '+(k+1)+' sur '+pas.length);b.addEventListener('click',function(){aller(k)});return b});
+    var sep=document.createElement('span');sep.className='sep';
+    nav.appendChild(prec);pts.forEach(function(b){nav.appendChild(b)});nav.appendChild(sep);nav.appendChild(suiv);
+    r.appendChild(nav);
+    function aller(k){i=Math.max(0,Math.min(pas.length-1,k));
+      pas.forEach(function(p,j){p.hidden=j!==i});
+      pts.forEach(function(b,j){b.classList.toggle('on',j===i);if(j===i)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+      prec.disabled=i===0;suiv.disabled=i===pas.length-1}
+    prec.addEventListener('click',function(){aller(i-1)});suiv.addEventListener('click',function(){aller(i+1)});
+    r._aller=aller;aller(0);
+  });
+  onglets.forEach(function(b){b.addEventListener('click',function(){
+    tutos.forEach(function(t){t.hidden=t.dataset.tuto!==b.dataset.tuto});
+    onglets.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')})})});
+  window.addEventListener('beforeprint',function(){tutos.forEach(function(t){t.hidden=false;t.querySelectorAll('.pas').forEach(function(p){p.hidden=false})})});
+  window.addEventListener('afterprint',function(){var a=onglets.filter(function(o){return o.getAttribute('aria-pressed')==='true'})[0];tutos.forEach(function(t){t.hidden=!a||t.dataset.tuto!==a.dataset.tuto;if(t._aller)t._aller(0)})});
 })();
 </script>
 </body>
