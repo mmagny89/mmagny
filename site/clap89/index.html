@@ -115,6 +115,8 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
 .vnav button.on{color:#fff;background:var(--accent)}
 .vnav button:disabled{opacity:.4;cursor:default}
 .vnav .sep{flex:1}
+.vnav .pos{flex:1 1 100%;order:-1;font-size:.85rem;color:var(--muted);text-align:center}
+@media (min-width:760px){.vnav .pos{flex:0 1 auto;order:0}}
 .js .viewer{height:min(86svh,740px)}
 .js .vstep{flex:1;min-height:0;margin:0;border:0}
 .js .vsteps>.vstep[hidden]{display:none}
@@ -585,7 +587,7 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
   var nav=document.createElement('div');nav.className='vnav noprint';nav.setAttribute('role','group');nav.setAttribute('aria-label','Étapes du tuto');
   var prec=document.createElement('button');prec.type='button';prec.textContent='← Précédent';
   var suiv=document.createElement('button');suiv.type='button';suiv.textContent='Suivant →';
-  var pts=document.createElement('span');pts.style.cssText='display:contents';
+  var pts=document.createElement('span');pts.className='pos';pts.setAttribute('aria-live','polite');
   var sep=document.createElement('span');sep.className='sep';
   nav.appendChild(prec);nav.appendChild(pts);nav.appendChild(sep);nav.appendChild(suiv);v.appendChild(nav);
   tutos.forEach(function(t){t._i=0});
@@ -593,18 +595,23 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
   function montrer(t,k){
     var s=steps(t);k=Math.max(0,Math.min(s.length-1,k));t._i=k;
     s.forEach(function(p,j){p.hidden=j!==k;if(j===k){p.scrollTop=0;var x=p.querySelector('.vtexte');if(x)x.scrollTop=0;var f=p.querySelector('.vframe');if(f)f.scrollTop=0}});
-    pts.textContent='';
-    s.forEach(function(p,j){var b=document.createElement('button');b.type='button';b.textContent=String(j+1);b.setAttribute('aria-label','Étape '+(j+1)+' sur '+s.length);if(j===k){b.className='on';b.setAttribute('aria-current','step')}b.addEventListener('click',function(){montrer(t,j)});pts.appendChild(b)});
-    prec.disabled=k===0;suiv.disabled=k===s.length-1;
+    pts.textContent='Étape '+(k+1)+' sur '+s.length;
+    var ti=tutos.indexOf(t);prec.disabled=ti===0&&k===0;suiv.disabled=ti===tutos.length-1&&k===s.length-1;
   }
   function choisir(id){
     tutos.forEach(function(t){t.hidden=t.dataset.tuto!==id;if(!t.hidden){cur=t;montrer(t,t._i)}});
-    tabs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tuto===id?'true':'false')});
+    tabs.forEach(function(b){var on=b.dataset.tuto===id;b.setAttribute('aria-pressed',on?'true':'false');if(on&&b.scrollIntoView)b.scrollIntoView({block:'nearest',inline:'center'})});
   }
   tabs.forEach(function(b){b.addEventListener('click',function(){choisir(b.dataset.tuto)})});
-  prec.addEventListener('click',function(){montrer(cur,cur._i-1)});
-  suiv.addEventListener('click',function(){montrer(cur,cur._i+1)});
-  v.addEventListener('keydown',function(e){if(e.target.closest('input,textarea,select'))return;if(e.key==='ArrowRight'&&!suiv.disabled){montrer(cur,cur._i+1)}else if(e.key==='ArrowLeft'&&!prec.disabled){montrer(cur,cur._i-1)}});
+  function aller(d){
+    var ti=tutos.indexOf(cur),k=cur._i+d;
+    if(k<0){if(ti===0)return;var p=tutos[ti-1];p._i=steps(p).length-1;choisir(p.dataset.tuto)}
+    else if(k>=steps(cur).length){if(ti===tutos.length-1)return;var n=tutos[ti+1];n._i=0;choisir(n.dataset.tuto)}
+    else montrer(cur,k);
+  }
+  prec.addEventListener('click',function(){aller(-1)});
+  suiv.addEventListener('click',function(){aller(1)});
+  v.addEventListener('keydown',function(e){if(e.target.closest('input,textarea,select'))return;if(e.key==='ArrowRight'&&!suiv.disabled){aller(1)}else if(e.key==='ArrowLeft'&&!prec.disabled){aller(-1)}});
   window.addEventListener('beforeprint',function(){tutos.forEach(function(t){t.hidden=false;steps(t).forEach(function(p){p.hidden=false})})});
   window.addEventListener('afterprint',function(){var a=tabs.filter(function(b){return b.getAttribute('aria-pressed')==='true'})[0];choisir(a.dataset.tuto)});
   choisir(tabs[0].dataset.tuto);
