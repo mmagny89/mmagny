@@ -143,6 +143,17 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
 .price .alt{margin:0;font-size:.95rem;color:var(--muted)}
 .price ul{margin:8px 0 0;padding-left:1.1em;color:var(--muted)}
 .price.pilot{border:2px solid var(--accent);background:var(--accent-soft)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.compare-title{margin-top:40px}
+.compare{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.compare table{width:100%;border-collapse:collapse;font-size:.95rem}
+.compare th,.compare td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:center;vertical-align:top}
+.compare thead th{background:var(--accent-soft);font-weight:700}
+.compare tbody th[scope=row]{text-align:left;font-weight:500;width:40%}
+.compare tr.grp th{text-align:left;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);background:var(--bg)}
+.compare td span[aria-hidden]{font-weight:700}
+.compare tbody tr:last-child th,.compare tbody tr:last-child td{border-bottom:0}
+@media (max-width:520px){.compare table{font-size:.8rem}.compare th,.compare td{padding:8px 4px;hyphens:auto;overflow-wrap:anywhere}.compare tbody th[scope=row]{width:34%}.compare thead th{hyphens:manual;overflow-wrap:normal}}
 .rules{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:8px}
 .rules li{padding-left:28px;position:relative}
 .rules li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
@@ -465,6 +476,43 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
       <p class="alt">849 € la saison · 179 € / mois</p>
       <ul><li>Tout Pro, et événements illimités</li><li>Nom d'expéditeur personnalisé</li><li>Domaine personnalisé</li><li>Mise en route, formation, reprise de tes données</li><li>Support prioritaire</li></ul>
     </div>
+  </div>
+  <h3 id="t-comparer" class="compare-title">Comparer les formules</h3>
+  <p class="lead">Chaque formule reprend tout ce que contient la précédente. Le pilote CLAP 89 correspond à Pro.</p>
+  <div class="compare" role="region" aria-labelledby="t-comparer" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Fonctionnalité</th><th scope="col">Essentiel</th><th scope="col">Pro</th><th scope="col">Premium</th></tr></thead>
+      <tbody>
+        <tr class="grp"><th scope="colgroup" colspan="4">Le socle</th></tr>
+        <tr><th scope="row">Événements</th><td>1</td><td>5</td><td>Illimités</td></tr>
+        <tr><th scope="row">Éditions (années, sessions)</th><td>Illimitées</td><td>Illimitées</td><td>Illimitées</td></tr>
+        <tr><th scope="row">Bénévoles : candidatures, pôles, créneaux, plannings</th><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Exposants et emplacements</th><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Programme, page publique, billetterie en lien</th><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Plan interactif</th><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Ton logo et tes couleurs sur les pages publiques</th><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Exports en tableur</th><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Contrat de sous-traitance RGPD</th><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr class="grp"><th scope="colgroup" colspan="4">Le jour J et l'équipe</th></tr>
+        <tr><th scope="row">Comptage des entrées</th><td>Un poste</td><td>Multi-postes, hors ligne, en direct</td><td>Multi-postes, hors ligne, en direct</td></tr>
+        <tr><th scope="row">QR codes</th><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Placements proposés, rappels et annonces par e-mail</th><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Responsables de pôle</th><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Jury, remplissage des salles, accréditations</th><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr class="grp"><th scope="colgroup" colspan="4">Bilans et image</th></tr>
+        <tr><th scope="row">Statistiques, bilan PDF, import des années passées</th><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Statistiques comparées d'une année à l'autre, bilan pour les financeurs</th><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">E-mails à tes couleurs</th><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr><th scope="row">Nom d'expéditeur et domaine personnalisés</th><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">✓</span><span class="sr">Inclus</span></td></tr>
+        <tr class="grp"><th scope="colgroup" colspan="4">Accompagnement</th></tr>
+        <tr><th scope="row">Mise en route, formation, reprise de tes données</th><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td><span aria-hidden="true">—</span><span class="sr">Non inclus</span></td><td>Inclus</td></tr>
+        <tr><th scope="row">Support</th><td>Documentation</td><td>Documentation, chat et visio</td><td>Prioritaire, sous un jour ouvré</td></tr>
+        <tr class="grp"><th scope="colgroup" colspan="4">Prix HT</th></tr>
+        <tr><th scope="row">À l'année</th><td>290 €</td><td>690 €</td><td>1 290 €</td></tr>
+        <tr><th scope="row">À la saison (6 mois)</th><td>199 €</td><td>449 €</td><td>849 €</td></tr>
+        <tr><th scope="row">Au mois</th><td>35 €</td><td>89 €</td><td>179 €</td></tr>
+      </tbody>
+    </table>
   </div>
   <ul class="rules">
     <li>Au mois, à la saison (6 mois payés d'avance : préparation, festival, bilan) ou à l'année, résiliable à tout moment.</li>
