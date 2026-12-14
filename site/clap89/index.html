@@ -140,6 +140,7 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
 .price{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
 .price .amount{font:700 2rem/1 var(--display)}
 .price .amount small{font:500 .95rem var(--body);color:var(--muted)}
+.price .alt{margin:0;font-size:.95rem;color:var(--muted)}
 .price ul{margin:8px 0 0;padding-left:1.1em;color:var(--muted)}
 .price.pilot{border:2px solid var(--accent);background:var(--accent-soft)}
 .rules{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:8px}
@@ -448,22 +449,26 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
     </div>
     <div class="price">
       <h3>Essentiel</h3>
-      <p class="amount">375 € <small>HT / an</small></p>
+      <p class="amount">290 € <small>HT / an</small></p>
+      <p class="alt">199 € la saison · 35 € / mois</p>
       <ul><li>1 événement, un poste de comptage</li><li>Bénévoles, exposants et emplacements</li><li>Programme, page publique, billetterie en lien</li><li>Plan interactif</li><li>Ton logo et tes couleurs</li><li>Support : documentation en ligne</li></ul>
     </div>
     <div class="price">
       <h3>Pro</h3>
       <p class="amount">690 € <small>HT / an</small></p>
+      <p class="alt">449 € la saison · 89 € / mois</p>
       <ul><li>Tout Essentiel, et jusqu'à 5 événements</li><li>Placements proposés, rappels et annonces par e-mail</li><li>Comptage multi-postes, hors ligne</li><li>QR codes</li><li>E-mails à tes couleurs</li><li>Jury, remplissage des salles, accréditations</li><li>Statistiques, exports et bilan PDF</li><li>Support : documentation, chat et visio</li></ul>
     </div>
     <div class="price">
       <h3>Premium</h3>
-      <p class="amount">1 190 € <small>HT / an</small></p>
+      <p class="amount">1 290 € <small>HT / an</small></p>
+      <p class="alt">849 € la saison · 179 € / mois</p>
       <ul><li>Tout Pro, et événements illimités</li><li>Nom d'expéditeur personnalisé</li><li>Domaine personnalisé</li><li>Mise en route, formation, reprise de tes données</li><li>Support prioritaire</li></ul>
     </div>
   </div>
   <ul class="rules">
-    <li>Au mois (à partir de 59 € HT) ou à l'année, résiliable à tout moment.</li>
+    <li>Au mois, à la saison (6 mois payés d'avance : préparation, festival, bilan) ou à l'année, résiliable à tout moment.</li>
+    <li>Membres fondateurs : −35 % sur l'année pour les 50 premières associations, tarif garanti tant qu'elles restent.</li>
     <li>Jamais de facturation aux bénévoles ni au public.</li>
     <li>Après résiliation : archive en lecture seule et export complet de tes données pendant 3 mois.</li>
     <li>Les données personnelles de tes bénévoles restent les tiennes (contrat de sous-traitance RGPD inclus).</li>
@@ -506,7 +511,7 @@ footer{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--mute
   <div class="q-group"><h3>Prix, support et suite</h3><ol>
     <li><label for="q17" id="l17">Quel budget outils est réaliste pour ton association, par an ?</label><div class="choix" role="group" aria-labelledby="l17"><label class="opt"><input type="radio" name="q17-c" value="Moins de 400 € HT"><span>Moins de 400 € HT</span></label><label class="opt"><input type="radio" name="q17-c" value="400 à 700 € HT"><span>400 à 700 € HT</span></label><label class="opt"><input type="radio" name="q17-c" value="700 à 1 200 € HT"><span>700 à 1 200 € HT</span></label><label class="opt"><input type="radio" name="q17-c" value="Plus de 1 200 € HT"><span>Plus de 1 200 € HT</span></label></div><textarea id="q17" name="q17" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
     <li><label for="q18" id="l18">Plutôt…</label><div class="choix" role="group" aria-labelledby="l18"><label class="opt"><input type="radio" name="q18-c" value="Un abonnement pour les deux festivals"><span>Un abonnement pour les deux festivals</span></label><label class="opt"><input type="radio" name="q18-c" value="Un abonnement par festival"><span>Un abonnement par festival</span></label><label class="opt"><input type="radio" name="q18-c" value="Je ne sais pas encore"><span>Je ne sais pas encore</span></label></div><textarea id="q18" name="q18" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
-    <li><label for="q19" id="l19">Préfères-tu payer…</label><div class="choix" role="group" aria-labelledby="l19"><label class="opt"><input type="radio" name="q19-c" value="À l’année"><span>À l’année</span></label><label class="opt"><input type="radio" name="q19-c" value="Seulement la saison du festival"><span>Seulement la saison du festival</span></label><label class="opt"><input type="radio" name="q19-c" value="Au mois"><span>Au mois</span></label></div><textarea id="q19" name="q19" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
+    <li><label for="q19" id="l19">Préfères-tu payer…</label><div class="choix" role="group" aria-labelledby="l19"><label class="opt"><input type="radio" name="q19-c" value="À l’année"><span>À l’année</span></label><label class="opt"><input type="radio" name="q19-c" value="À la saison (6 mois)"><span>À la saison (6 mois)</span></label><label class="opt"><input type="radio" name="q19-c" value="Au mois"><span>Au mois</span></label></div><textarea id="q19" name="q19" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
     <li><label for="q20" id="l20">Ces formules et ces prix te paraissent-ils cohérents ? Qu’est-ce qui manque ou ne sert à rien ?</label><textarea id="q20" name="q20" rows="2"></textarea></li>
     <li><label for="q21" id="l21">Quel support attends-tu ?</label><div class="choix" role="group" aria-labelledby="l21"><label class="opt"><input type="checkbox" name="q21-c1" value="Chat en ligne"><span>Chat en ligne</span></label><label class="opt"><input type="checkbox" name="q21-c2" value="Visioconférence"><span>Visioconférence</span></label><label class="opt"><input type="checkbox" name="q21-c3" value="E-mail"><span>E-mail</span></label><label class="opt"><input type="checkbox" name="q21-c4" value="Téléphone"><span>Téléphone</span></label></div><textarea id="q21" name="q21" rows="2" placeholder="Précisions (facultatif)"></textarea></li>
     <li><label for="q22" id="l22">Qu’est-ce qui serait indispensable pour que tu l’utilises dès avril 2027 ?</label><textarea id="q22" name="q22" rows="2"></textarea></li>
