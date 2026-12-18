@@ -89,6 +89,7 @@ nav a[aria-current="page"]{color:var(--fg);background:var(--surface2);text-decor
 
 .hero{padding-block:64px 56px;border:0;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
 .hero>*{min-width:0}
+.hero h1 .h1-tail{display:block;margin-top:.35em;font-size:.55em;font-weight:700;letter-spacing:-.01em}
 .hero h1 em{font-style:normal;color:var(--php)}
 .avail{display:inline-flex;align-items:center;gap:8px;font:500 .85rem var(--f-mono);color:var(--muted);margin-bottom:22px}
 .avail::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 25%,transparent)}
@@ -140,6 +141,20 @@ button.card:hover{border-color:var(--php);transform:translateY(-2px)}
 .rule li .ic{margin-top:.25em;color:var(--php)}
 .rule.ia li .ic{color:var(--ia)}
 .rule .label{color:var(--php)}.rule.ia .label{color:var(--ia)}
+.temoignage{margin:0;padding:28px 32px 24px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--php);border-radius:10px;max-width:760px;position:relative}
+.temoignage::before{content:"\201C";position:absolute;top:2px;left:26px;font:800 4.5rem/1 var(--f-display);color:var(--php);opacity:.25}
+.temoignage blockquote{margin:0;padding-top:14px}
+.temoignage blockquote p{font:600 1.3rem/1.45 var(--f-display);letter-spacing:-.01em;color:var(--fg)}
+.temoignage figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:12px 14px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.temoignage .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--php-soft);color:var(--php);font:700 .8rem var(--f-mono);flex:none}
+.temoignage .who{display:flex;flex-direction:column;gap:2px;min-width:0}
+.temoignage .who b{font:700 .95rem/1.2 var(--f-display)}
+.temoignage .who span{color:var(--muted);font-size:.85rem}
+.temoignage .src{margin-left:auto}
+.temoignage a.src{text-decoration:none;color:var(--php);min-height:44px;transition:border-color .2s}
+.temoignage a.src:hover{border-color:var(--php)}
+.temoignage .src .ic{width:14px;height:14px}
+@media(max-width:620px){.temoignage{padding:24px 20px 20px}.temoignage blockquote p{font-size:1.12rem}.temoignage .src{margin-left:0}}
 .quote{border-left:3px solid var(--ia);padding:4px 0 4px 20px;font:500 1.1rem/1.5 var(--f-display);max-width:60ch}
 
 .tl>div{display:grid;grid-template-columns:150px 1fr;gap:12px 32px;padding-block:26px;border-top:1px solid var(--line)}
@@ -257,6 +272,11 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 .ia-wrap>*{position:relative}
 .ia-wrap>.wm{position:absolute;right:-70px;top:-30px;width:min(440px,70vw);height:auto;stroke:var(--ia);stroke-width:15;stroke-linecap:round;fill:none;opacity:.06;pointer-events:none}
 /* cartes d'appel à l'action et illustration qui comblent la dernière ligne */
+.card.cert{border-top:3px solid var(--php);gap:10px}
+.card.cert.ia{border-top-color:var(--ia)}
+.card.cert h4{font-size:1.2rem}
+.card.cert.ia .more{color:var(--ia)}
+.card.cert .more{white-space:nowrap;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);width:100%;justify-content:space-between}
 .card.cta{background:var(--php-soft);border-color:transparent}
 .card.cta .tile{background:var(--surface);}
 .collage .icons{display:flex;flex-wrap:wrap;gap:8px}

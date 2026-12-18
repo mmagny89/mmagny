@@ -8,8 +8,17 @@
 # mêmes volumes (§2).
 name: mmagny-${ENV:?ENV non definie. dev dans le .env racine, prod dans le fichier de secrets}
 
+# Plafond des journaux Docker (acces Caddy compris, avec adresses IP) : sans lui, le pilote
+# json-file les garde jusqu'a la recreation du conteneur (conventions, section reseau/journaux).
+x-journaux: &journaux
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
 services:
   web:
+    logging: *journaux
     build:
       context: .
       dockerfile: docker/nginx/Dockerfile
