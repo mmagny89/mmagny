@@ -140,9 +140,18 @@ button.card:hover{border-color:var(--php);transform:translateY(-2px)}
 .rule li .ic{margin-top:.25em;color:var(--php)}
 .rule.ia li .ic{color:var(--ia)}
 .rule .label{color:var(--php)}.rule.ia .label{color:var(--ia)}
-.temoignage{margin:36px 0 0}
-.temoignage .quote{font-size:1.05rem;max-width:70ch}
-.temoignage figcaption{margin:12px 0 0 23px;font:500 .74rem/1.5 var(--f-mono);color:var(--muted);max-width:70ch}
+.temoignage{margin:32px 0 0;padding:28px 32px 24px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--php);border-radius:10px;max-width:760px;position:relative}
+.temoignage::before{content:"\201C";position:absolute;top:2px;left:26px;font:800 4.5rem/1 var(--f-display);color:var(--php);opacity:.25}
+.temoignage blockquote{margin:0;padding-top:14px}
+.temoignage blockquote p{font:600 1.3rem/1.45 var(--f-display);letter-spacing:-.01em;color:var(--fg)}
+.temoignage figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:12px 14px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.temoignage .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--php-soft);color:var(--php);font:700 .8rem var(--f-mono);flex:none}
+.temoignage .who{display:flex;flex-direction:column;gap:2px;min-width:0}
+.temoignage .who b{font:700 .95rem/1.2 var(--f-display)}
+.temoignage .who span{color:var(--muted);font-size:.85rem}
+.temoignage .src{margin-left:auto}
+.temoignage .src .ic{width:14px;height:14px}
+@media(max-width:620px){.temoignage{padding:24px 20px 20px}.temoignage blockquote p{font-size:1.12rem}.temoignage .src{margin-left:0}}
 .quote{border-left:3px solid var(--ia);padding:4px 0 4px 20px;font:500 1.1rem/1.5 var(--f-display);max-width:60ch}
 
 .tl>div{display:grid;grid-template-columns:150px 1fr;gap:12px 32px;padding-block:26px;border-top:1px solid var(--line)}
