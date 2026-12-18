@@ -150,6 +150,8 @@ button.card:hover{border-color:var(--php);transform:translateY(-2px)}
 .temoignage .who b{font:700 .95rem/1.2 var(--f-display)}
 .temoignage .who span{color:var(--muted);font-size:.85rem}
 .temoignage .src{margin-left:auto}
+.temoignage a.src{text-decoration:none;color:var(--php);min-height:44px;transition:border-color .2s}
+.temoignage a.src:hover{border-color:var(--php)}
 .temoignage .src .ic{width:14px;height:14px}
 @media(max-width:620px){.temoignage{padding:24px 20px 20px}.temoignage blockquote p{font-size:1.12rem}.temoignage .src{margin-left:0}}
 .quote{border-left:3px solid var(--ia);padding:4px 0 4px 20px;font:500 1.1rem/1.5 var(--f-display);max-width:60ch}
