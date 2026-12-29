@@ -22,7 +22,8 @@ export default defineConfig({
     launchOptions: { args: [`--host-resolver-rules=MAP localhost ${host}`, '--ignore-certificate-errors'] },
   },
   projects: [
-    { name: 'mobile-390', use: { browserName: 'chromium', viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true } },
+    // Le mobile ne rejoue que le socle et les parcours étiquetés @mobile (écran utilisé au téléphone, menu, geste tactile).
+    { name: 'mobile-390', grep: /@smoke|@mobile/, use: { browserName: 'chromium', viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true } },
     { name: 'bureau', use: { browserName: 'chromium', viewport: { width: 1280, height: 800 } } },
   ],
 });
