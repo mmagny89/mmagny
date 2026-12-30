@@ -1,7 +1,9 @@
 #!/usr/bin/env sh
-# generer-cv — produit les deux PDF du CV depuis outils/cv/ :
+# generer-cv — produit les quatre PDF du CV depuis outils/cv/ :
 #   cv.html      → site/assets/cv/mylene-magny-cv.pdf   (publié sur le site)
 #   cv-ats.html  → outils/cv/mylene-magny-cv-ats.pdf    (CVthèques, non publié)
+#   cv-competences.html      → outils/cv/mylene-magny-cv-competences.pdf      (par compétences, non publié)
+#   cv-competences-ats.html  → outils/cv/mylene-magny-cv-competences-ats.pdf  (idem, CVthèques, non publié)
 #
 #   Usage : sh outils/generer-cv.sh
 #
@@ -36,3 +38,5 @@ imprimer() {
 
 imprimer "$racine/outils/cv/cv.html" "$racine/site/assets/cv/mylene-magny-cv.pdf"
 imprimer "$racine/outils/cv/cv-ats.html" "$racine/outils/cv/mylene-magny-cv-ats.pdf"
+imprimer "$racine/outils/cv/cv-competences.html" "$racine/outils/cv/mylene-magny-cv-competences.pdf"
+imprimer "$racine/outils/cv/cv-competences-ats.html" "$racine/outils/cv/mylene-magny-cv-competences-ats.pdf"

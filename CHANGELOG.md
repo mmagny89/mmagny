@@ -13,6 +13,8 @@ refonte visible par le visiteur, et non comme un changement d'API.
 
 - CV en version ATS pour les CVthèques (`outils/cv/cv-ats.html`), imprimé par
   `outils/generer-cv.sh` et non publié sur le site.
+- CV par compétences, en version classique et en version ATS
+  (`outils/cv/cv-competences*.html`), non publiés sur le site.
 
 ### Modifié
 
