@@ -5,7 +5,7 @@
 // qu'une année passe.
 //
 // `depuis` se déduit du parcours : 2011 pour ce qui date de l'entrée chez
-// Net.Com, 2017 pour ce qui vient du poste de lead dev Drupal 8+.
+// Net.Com, 2017 pour ce qui vient du poste de lead dev Drupal.
 // `vedettes` fixe les trois projets montrés en preuve ; `preuve` sélectionne
 // ceux qui sont comptés.
 
