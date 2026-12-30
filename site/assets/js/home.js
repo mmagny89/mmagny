@@ -96,7 +96,7 @@ const ST={production:'En ligne',beta:'Bêta',wip:'En cours',local:'En local',sta
 const pub=p=>[].concat(p.status??'wip').some(s=>s==='production'||s==='beta');
 const stat=p=>[].concat(p.status??'wip').map(s=>`<li class="status ${s}">${ST[s]||s}</li>`).join('')+(p.ai?`<li class="chip ia">${svg('sparkles')}IA</li>`:'')+(p.private?`<li class="status">${svg('lock')} Privé</li>`:'');
 const links=p=>`<div class="actions">${p.demo?`<a class="btn sm" href="${p.demo}" target="_blank" rel="noopener">${svg('ext')}Voir le site<span class="sr-only"> ${p.title} (nouvel onglet)</span></a>`:''}${p.private?'':`<a class="btn sm" href="${p.url}" target="_blank" rel="noopener">${svg('github')}GitHub<span class="sr-only"> de ${p.title} (nouvel onglet)</span></a>`}</div>`;
-const IC={mmagny:'idcard',niout:'landmark','bg-tcg':'layers',edj:'users',chauffage:'thermo',aqoj:'dice','dnd-oracle':'dragon',vigil:'eye',omraon:'orbit'};
+const IC={mmagny:'idcard',niout:'landmark','bg-tcg':'layers',edj:'users',aqoj:'dice','dnd-oracle':'dragon',vigil:'eye',omraon:'orbit'};
 const pcard=p=>`<article class="card"><div class="top"><span class="tile ${p.ai?'ia':''}">${svg(IC[p.id]||'code')}</span><h3>${p.title}</h3></div><ul class="tags">${stat(p)}</ul><p>${tx(p.desc)}</p><ul class="stackrow">${p.stack.slice(0,3).map(s=>`<li class="chip">${s}</li>`).join('')}</ul>${links(p)}</article>`;
 $('#perso-pub').innerHTML=PERSONAL_PROJECTS.filter(pub).map(pcard).join('');
 $('#perso-wip').innerHTML=PERSONAL_PROJECTS.filter(p=>!pub(p)).map(p=>`<div class="card" style="background:var(--bg)"><div class="top"><span class="tile sm ${p.ai?'ia':''}">${svg(IC[p.id]||'code')}</span><h4>${p.title}</h4></div><ul class="tags">${stat(p)}</ul><p>${tx(p.desc)}</p></div>`).join('');
