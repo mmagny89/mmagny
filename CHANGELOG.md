@@ -34,6 +34,7 @@ refonte visible par le visiteur, et non comme un changement d'API.
   web back-end PHP » (titres, métadonnées, données structurées, `llms.txt`).
 - Image de partage refaite à la charte du site, générée par
   `outils/generer-og.sh`.
+- « lead dev Drupal » remplace « lead dev Drupal 8+ », sur le site et dans le CV.
 
 ## [2.1.0] - 2026-12-03
 
