@@ -20,6 +20,8 @@ refonte visible par le visiteur, et non comme un changement d'API.
   vingtaine », qui ne comptait que les projets détaillés sur le site.
 - Projet « USH · Espaces Collaboratifs » : la vingtaine de sous-sites de la
   plateforme est indiquée, sur le site et dans le CV.
+- Projet « MNHN · Publications scientifiques » : « en ligne depuis plus de
+  10 ans », sur le site et dans le CV.
 
 ## [2.1.0] - 2026-12-03
 
