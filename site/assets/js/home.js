@@ -43,7 +43,7 @@ WHERE r.nid IS NULL;`],
 ['Candidature.php',`final readonly class Candidature
 {
     public function __construct(
-        public string $poste = 'Développeuse back-end PHP',
+        public string $poste = 'Développeuse web back-end PHP',
         public string $lieu = 'Yonne ou télétravail',
         public string $disponibilite = 'immédiate',
         public bool $humainAuCentre = true,

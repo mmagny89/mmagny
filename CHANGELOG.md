@@ -30,6 +30,8 @@ refonte visible par le visiteur, et non comme un changement d'API.
   DSFR) et intitulé « développeuse web back-end PHP ».
 - CV PDF : versions pratiquées (PHP 8, Drupal 10/11, Symfony 6/7), Docker
   Compose, et projets personnels avec API Platform et PHPUnit.
+- Site aligné sur les CV : mêmes versions et outils, intitulé « développeuse
+  web back-end PHP » (titres, métadonnées, données structurées, `llms.txt`).
 
 ## [2.1.0] - 2026-12-03
 

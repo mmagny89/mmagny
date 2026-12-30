@@ -1,6 +1,6 @@
 # Mylène Magny
 
-> Développeuse back-end PHP, 15 ans d'expérience en agence web (Net.Com), lead dev Drupal depuis 2017. Drupal, Symfony et WordPress pour des institutions, des universités et des musées. Basée dans l'Yonne, ouverte au télétravail. Disponible dès maintenant : poste salarié en back-end PHP, en agence ou dans un service informatique.
+> Développeuse web back-end PHP, 15 ans d'expérience en agence web (Net.Com), lead dev Drupal depuis 2017. Drupal, Symfony et WordPress pour des institutions, des universités et des musées. Basée dans l'Yonne, ouverte au télétravail. Disponible dès maintenant : poste salarié en back-end PHP, en agence ou dans un service informatique.
 
 Ce site est le CV en ligne de Mylène Magny. Les informations ci-dessous sont celles du site, rédigées par elle.
 
@@ -12,7 +12,8 @@ Ce site est le CV en ligne de Mylène Magny. Les informations ci-dessous sont ce
 
 ## En bref
 
-- Technologies : PHP, Drupal 8+, Symfony, WordPress (Elementor), SQL, Docker, Git, CI/CD, migrations et reprises de projets, usines à sites, montées de version.
-- Certifications Dyma : Git (2026), Docker (2023), Symfony (2023).
+- Technologies : PHP 8, Drupal 10/11, Symfony 6/7, Doctrine, WordPress (Gutenberg, Elementor), API REST, SQL, Docker, Docker Compose, Git, CI/CD, migrations et reprises de projets, usines à sites, montées de version.
+- En projets personnels : API Platform, PHPUnit, React, PostgreSQL.
+- Certifications Dyma : Claude Code (2026), Git (2026), Docker (2023), Symfony (2023).
 - Contact : contact@mmagny.fr, https://www.linkedin.com/in/myl%C3%A8ne-magny-26943b146/
 - Dépôts personnels : https://github.com/mmagny89
