@@ -9,6 +9,11 @@ refonte visible par le visiteur, et non comme un changement d'API.
 
 ## [Non publié]
 
+### Ajouté
+
+- CV en version ATS pour les CVthèques (`outils/cv/cv-ats.html`), imprimé par
+  `outils/generer-cv.sh` et non publié sur le site.
+
 ## [2.1.0] - 2026-12-03
 
 ### Ajouté

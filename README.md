@@ -98,6 +98,7 @@ documentée dans `README.docker.md`.
 | Le thème clair/sombre | `site/assets/js/theme.js` |
 | Les styles | `site/assets/css/site.css` |
 | Le CV téléchargeable | `outils/cv/cv.html`, puis `sh outils/generer-cv.sh` |
+| Le CV pour CVthèques (ATS, non publié) | `outils/cv/cv-ats.html`, puis `sh outils/generer-cv.sh` |
 
 Les cartes de projets, les compétences et plusieurs blocs de l'accueil sont
 construits en JavaScript à partir de données déclarées dans `assets/js/` :
