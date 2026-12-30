@@ -26,6 +26,8 @@ refonte visible par le visiteur, et non comme un changement d'API.
   Agile, sur le site et dans le CV.
 - CV PDF aéré : textes raccourcis, redites retirées, espacements augmentés,
   toujours sur deux pages.
+- CV PDF : compétences complétées (Doctrine, Gutenberg, API REST, Keycloak,
+  DSFR) et intitulé « développeuse web back-end PHP ».
 
 ## [2.1.0] - 2026-12-03
 
