@@ -9,6 +9,40 @@ refonte visible par le visiteur, et non comme un changement d'API.
 
 ## [Non publié]
 
+### Ajouté
+
+- CV en version ATS pour les CVthèques, organisé par compétences
+  (`outils/cv/cv-ats.html`), imprimé par
+  `outils/generer-cv.sh` et non publié sur le site.
+
+### Modifié
+
+- Accueil et CV : « de nombreux sites institutionnels » au lieu d'« une
+  vingtaine », qui ne comptait que les projets détaillés sur le site.
+- Projet « USH · Espaces Collaboratifs » : la vingtaine de sous-sites de la
+  plateforme est indiquée, sur le site et dans le CV.
+- Projet « MNHN · Publications scientifiques » : « en ligne depuis plus de
+  10 ans », sur le site et dans le CV.
+- Projet « Quartiers Plus » : suivi par tickets Jira, au lieu d'une gestion
+  Agile, sur le site et dans le CV.
+- CV PDF aéré : textes raccourcis, redites retirées, espacements augmentés,
+  toujours sur deux pages.
+- CV PDF : compétences complétées (Doctrine, Gutenberg, API REST, Keycloak,
+  DSFR) et intitulé « développeuse web back-end PHP ».
+- CV PDF : versions pratiquées (PHP 8, Drupal 10/11, Symfony 6/7), Docker
+  Compose, et projets personnels avec API Platform et PHPUnit.
+- Site aligné sur les CV : mêmes versions et outils, intitulé « développeuse
+  web back-end PHP » (titres, métadonnées, données structurées, `llms.txt`).
+- Image de partage refaite à la charte du site, générée par
+  `outils/generer-og.sh`.
+- Positionnement « Développeuse web back-end PHP : Drupal, Symfony, WordPress »
+  mis en tête de l'accueil, des CV et de l'image de partage.
+- « lead dev Drupal » remplace « lead dev Drupal 8+ », sur le site et dans le CV.
+
+### Retiré
+
+- Projet personnel « Chauffage ».
+
 ## [2.1.0] - 2026-12-03
 
 ### Ajouté

@@ -42,16 +42,6 @@ const PERSONAL_PROJECTS = [
         icon:  "fa-people-group",
     },
     {
-        id:    "chauffage",
-        title: "Chauffage",
-        desc:  "Dit quand chauffer et quand couper le chauffage d'un foyer sur 15 jours, à partir de relevés de température chauffage éteint, des prévisions Open-Meteo et des températures visées.",
-        stack: ["Symfony", "PostgreSQL", "FrankenPHP", "Tailwind CSS"],
-        status: "production",
-        url:   "https://github.com/mmagny89/chauffage",
-        demo:  "https://chauffage.mmagny.fr/",
-        icon:  "fa-temperature-half",
-    },
-    {
         id:    "aqoj",
         title: "À quoi on joue ?",
         desc:  "Plateforme de découverte et de recommandation de jeux de société selon les affinités des joueurs, alimentée par BoardGameGeek. Une couche d'IA affinera les suggestions.",

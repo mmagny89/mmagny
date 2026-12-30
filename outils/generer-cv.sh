@@ -1,5 +1,7 @@
 #!/usr/bin/env sh
-# generer-cv — produit site/assets/cv/mylene-magny-cv.pdf depuis outils/cv/cv.html.
+# generer-cv — produit les deux PDF du CV depuis outils/cv/ :
+#   cv.html      → site/assets/cv/mylene-magny-cv.pdf   (publié sur le site)
+#   cv-ats.html  → outils/cv/mylene-magny-cv-ats.pdf    (CVthèques, non publié)
 #
 #   Usage : sh outils/generer-cv.sh
 #
@@ -16,15 +18,21 @@ racine="$(cd "$(dirname "$0")/.." && pwd)"
 chrome="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
 [ -x "$chrome" ] || { echo "generer-cv: Chrome introuvable ($chrome), voir la variable CHROME" >&2; exit 2; }
 
-sortie="$racine/site/assets/cv/mylene-magny-cv.pdf"
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 
-"$chrome" --headless=new --disable-gpu --no-pdf-header-footer \
-  --user-data-dir="$tmp/profil" --virtual-time-budget=20000 \
-  --print-to-pdf="$tmp/cv.pdf" "file://$racine/outils/cv/cv.html" >"$tmp/chrome.log" 2>&1 \
-  || { tail -n 20 "$tmp/chrome.log" >&2; exit 1; }
+# imprimer <source HTML> <PDF de sortie>
+imprimer() {
+  rm -f "$tmp/cv.pdf"
+  "$chrome" --headless=new --disable-gpu --no-pdf-header-footer \
+    --user-data-dir="$tmp/profil" --virtual-time-budget=20000 \
+    --print-to-pdf="$tmp/cv.pdf" "file://$1" >"$tmp/chrome.log" 2>&1 \
+    || { tail -n 20 "$tmp/chrome.log" >&2; exit 1; }
 
-[ -s "$tmp/cv.pdf" ] || { echo "generer-cv: PDF vide" >&2; exit 1; }
-cp "$tmp/cv.pdf" "$sortie"
-echo "generer-cv: $sortie ($(wc -c <"$sortie" | tr -d ' ') octets)"
+  [ -s "$tmp/cv.pdf" ] || { echo "generer-cv: PDF vide ($1)" >&2; exit 1; }
+  cp "$tmp/cv.pdf" "$2"
+  echo "generer-cv: $2 ($(wc -c <"$2" | tr -d ' ') octets)"
+}
+
+imprimer "$racine/outils/cv/cv.html" "$racine/site/assets/cv/mylene-magny-cv.pdf"
+imprimer "$racine/outils/cv/cv-ats.html" "$racine/outils/cv/mylene-magny-cv-ats.pdf"

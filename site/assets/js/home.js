@@ -43,7 +43,7 @@ WHERE r.nid IS NULL;`],
 ['Candidature.php',`final readonly class Candidature
 {
     public function __construct(
-        public string $poste = 'Développeuse back-end PHP',
+        public string $poste = 'Développeuse web back-end PHP',
         public string $lieu = 'Yonne ou télétravail',
         public string $disponibilite = 'immédiate',
         public bool $humainAuCentre = true,
@@ -74,7 +74,7 @@ const APPORTS=[['drop','Une expertise Drupal','Usines à sites, modules sur-mesu
 $('#apports').innerHTML=APPORTS.map(a=>`<div class="card"><div class="top"><span class="tile">${svg(a[0])}</span><h3>${a[1]}</h3></div><p>${a[2]}</p></div>`).join('')
 $('#apports').insertAdjacentHTML('beforeend',`<article class="card link cta"><div class="top"><span class="tile">${svg('award')}</span><h3>Le détail, compétence par compétence</h3></div><p>Ancienneté, nombre de projets et exemples qui le prouvent</p><a class="more" href="./competences.html">Ouvrir le dossier de compétences ${svg('arrow')}</a></article>`);
 const L={
-resp:[['Lead dev Drupal 8+','une vingtaine de sites institutionnels livrés et maintenus : modules et thèmes sur-mesure, usines à sites'],['Développement et support Symfony','applications sur-mesure, reprise de projets existants'],['Développement et support WordPress','Gutenberg, Elementor, Genesis, thèmes enfants, extranets métier, API'],['Relectures techniques des cahiers fonctionnels','faisabilité, coût réel, alertes avant chiffrage'],['Recettes internes avant livraison','performance, accessibilité, sécurité, conformité au cahier']],
+resp:[['Lead dev Drupal','de nombreux sites institutionnels livrés et maintenus : modules et thèmes sur-mesure, usines à sites'],['Développement et support Symfony','applications sur-mesure, reprise de projets existants'],['Développement et support WordPress','Gutenberg, Elementor, Genesis, thèmes enfants, extranets métier, API'],['Relectures techniques des cahiers fonctionnels','faisabilité, coût réel, alertes avant chiffrage'],['Recettes internes avant livraison','performance, accessibilité, sécurité, conformité au cahier']],
 transv:[['Accompagnement des nouvelles recrues','montée en autonomie, revues de code, transmission des pratiques Drupal'],['Pilote RSE de l’agence','conditions de travail, impact, engagement collectif'],['Culture qualité et sécurité côté serveur','standards de code, mises à jour, veille sur les failles'],['Industrialisation du démarrage de projets','socle Docker, conventions d’infrastructure et outillage communs à Symfony, Drupal et WordPress']],
 fs1:[['Joomla, WordPress, Drupal 7, CodeIgniter','sites vitrines, boutiques, applications métier'],['Intégration et theming','maquettes converties en thèmes, responsive, compatibilité navigateurs'],['Support client et maintenance','correctifs, évolutions, montées de version']],
 fs2:[['Recueil des besoins','traduire une demande métier en spécifications tenables'],['Gestion de projet et cadrage','planning, arbitrages de périmètre, points d’avancement'],['Formation des clients','prise en main de l’administration, documentation, autonomie']],
@@ -96,7 +96,7 @@ const ST={production:'En ligne',beta:'Bêta',wip:'En cours',local:'En local',sta
 const pub=p=>[].concat(p.status??'wip').some(s=>s==='production'||s==='beta');
 const stat=p=>[].concat(p.status??'wip').map(s=>`<li class="status ${s}">${ST[s]||s}</li>`).join('')+(p.ai?`<li class="chip ia">${svg('sparkles')}IA</li>`:'')+(p.private?`<li class="status">${svg('lock')} Privé</li>`:'');
 const links=p=>`<div class="actions">${p.demo?`<a class="btn sm" href="${p.demo}" target="_blank" rel="noopener">${svg('ext')}Voir le site<span class="sr-only"> ${p.title} (nouvel onglet)</span></a>`:''}${p.private?'':`<a class="btn sm" href="${p.url}" target="_blank" rel="noopener">${svg('github')}GitHub<span class="sr-only"> de ${p.title} (nouvel onglet)</span></a>`}</div>`;
-const IC={mmagny:'idcard',niout:'landmark','bg-tcg':'layers',edj:'users',chauffage:'thermo',aqoj:'dice','dnd-oracle':'dragon',vigil:'eye',omraon:'orbit'};
+const IC={mmagny:'idcard',niout:'landmark','bg-tcg':'layers',edj:'users',aqoj:'dice','dnd-oracle':'dragon',vigil:'eye',omraon:'orbit'};
 const pcard=p=>`<article class="card"><div class="top"><span class="tile ${p.ai?'ia':''}">${svg(IC[p.id]||'code')}</span><h3>${p.title}</h3></div><ul class="tags">${stat(p)}</ul><p>${tx(p.desc)}</p><ul class="stackrow">${p.stack.slice(0,3).map(s=>`<li class="chip">${s}</li>`).join('')}</ul>${links(p)}</article>`;
 $('#perso-pub').innerHTML=PERSONAL_PROJECTS.filter(pub).map(pcard).join('');
 $('#perso-wip').innerHTML=PERSONAL_PROJECTS.filter(p=>!pub(p)).map(p=>`<div class="card" style="background:var(--bg)"><div class="top"><span class="tile sm ${p.ai?'ia':''}">${svg(IC[p.id]||'code')}</span><h4>${p.title}</h4></div><ul class="tags">${stat(p)}</ul><p>${tx(p.desc)}</p></div>`).join('');

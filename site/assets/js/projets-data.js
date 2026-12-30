@@ -192,7 +192,7 @@ const PROJECTS = [
             { icon:"fa-scale-balanced",    color:"text-purple-600", text:"Gestion de règles métier complexes (TVA, frais de port) via le module Rules." },
         ],
         stack:["Drupal Commerce","PHP","OAI-PMH","HTML2PDF","Rules","Drush","Git"],
-        highlight:"Toujours en production 10 ans après sa mise en ligne, refonte ultérieure confiée à la même équipe, avec rôle de référente technique et accompagnement à la montée en compétences."
+        highlight:"En ligne depuis plus de 10 ans, refonte ultérieure confiée à la même équipe, avec rôle de référente technique et accompagnement à la montée en compétences."
     },
 
     // --- Institutions ---
@@ -315,7 +315,7 @@ const PROJECTS = [
             { icon:"fa-comments",          color:"text-sky-600", text:"Mise en place d'un système de commentaires natif Drupal avec gestion des droits d'accès et modération, intégré au contexte collaboratif multi-espaces." },
         ],
         stack:["Drupal","PHP","Keycloak","SSO","Drush","GitLab"],
-        highlight:"Automatisation de la création d'espaces, centralisation de la maintenance, forte autonomie des équipes métiers."
+        highlight:"Une vingtaine de sous-sites sur la plateforme : automatisation de la création d'espaces, centralisation de la maintenance, forte autonomie des équipes métiers."
     },
 
     // --- Associatif ---
@@ -356,10 +356,10 @@ const PROJECTS = [
             { icon:"fa-file-export", color:"text-purple-600", text:"Développement de formulaires métier complexes (Symfony Form) et de fonctionnalités d'import/export multi-formats (CSV, Excel, PDF) via PhpSpreadsheet et DomPDF." },
             { icon:"fa-terminal",    color:"text-purple-600", text:"Mise en place de Console Commands pour l'exécution manuelle ou planifiée des traitements de mise à jour des référentiels." },
             { icon:"fa-chart-bar",   color:"text-purple-600", text:"Intégration de tableaux de bord et visualisations via Chart.js pour l'analyse des données métier." },
-            { icon:"fa-arrows-spin", color:"text-purple-600", text:"Chaîne CI/CD industrialisée, revues de code et tests automatisés ; gestion Agile/Jira avec échanges directs Product Owner." },
+            { icon:"fa-arrows-spin", color:"text-purple-600", text:"Chaîne CI/CD industrialisée, revues de code et tests automatisés ; demandes suivies par tickets Jira avec le Product Owner." },
         ],
         stack:["Symfony","PHP","Doctrine","PhpSpreadsheet","DomPDF","Chart.js","Git"],
-        highlight:"Projet en évolution continue avec livraisons mensuelles, en lien direct avec le Product Owner."
+        highlight:"Projet en évolution continue avec livraisons mensuelles, suivi par tickets Jira avec le Product Owner."
     },
 
     // --- Restauration ---
