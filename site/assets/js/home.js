@@ -44,7 +44,7 @@ WHERE r.nid IS NULL;`],
 {
     public function __construct(
         public string $poste = 'Développeuse web back-end PHP',
-        public string $lieu = 'Yonne ou télétravail',
+        public string $lieu = 'Télétravail complet ou Yonne',
         public string $disponibilite = 'immédiate',
         public bool $humainAuCentre = true,
     ) {}
@@ -83,7 +83,7 @@ st2:[['Support matériel et assistance interne','postes de travail, dépannage u
 document.querySelectorAll('[data-ul]').forEach(u=>u.innerHTML=L[u.dataset.ul].map(i=>`<li>${svg('check')}<span><b>${i[0]}</b> ${i[1]}</span></li>`).join(''));
 
 /* cartes projets phares */
-const PHARES=['polytechnique','mnhn','ush-collab','unml','charot','quartiers-plus','la-madeleine'];
+const PHARES=['polytechnique','mnhn','ush-collab','quartiers-plus','unml','charot','la-madeleine'];
 $('#featured').innerHTML=PHARES.map(byId).filter(Boolean).map(p=>`<article class="card link">
  <div class="top"><span class="tile">${svg(TECH[p.tech][1])}</span><div><h3>${p.title}</h3><span class="label">${TECH[p.tech][0]}</span></div></div>
  <p><b style="color:var(--fg);font-weight:600">${p.role}</b></p><p>${tx(p.highlight)}</p>
