@@ -38,6 +38,10 @@ refonte visible par le visiteur, et non comme un changement d'API.
   mis en tête de l'accueil, des CV et de l'image de partage.
 - « lead dev Drupal » remplace « lead dev Drupal 8+ », sur le site et dans le CV.
 
+### Retiré
+
+- Projet personnel « Chauffage ».
+
 ## [2.1.0] - 2026-12-03
 
 ### Ajouté
