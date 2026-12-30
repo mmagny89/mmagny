@@ -24,6 +24,8 @@ refonte visible par le visiteur, et non comme un changement d'API.
   10 ans », sur le site et dans le CV.
 - Projet « Quartiers Plus » : suivi par tickets Jira, au lieu d'une gestion
   Agile, sur le site et dans le CV.
+- CV PDF aéré : textes raccourcis, redites retirées, espacements augmentés,
+  toujours sur deux pages.
 
 ## [2.1.0] - 2026-12-03
 
