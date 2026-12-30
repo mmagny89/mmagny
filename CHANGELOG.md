@@ -32,6 +32,8 @@ refonte visible par le visiteur, et non comme un changement d'API.
   Compose, et projets personnels avec API Platform et PHPUnit.
 - Site aligné sur les CV : mêmes versions et outils, intitulé « développeuse
   web back-end PHP » (titres, métadonnées, données structurées, `llms.txt`).
+- Image de partage refaite à la charte du site, générée par
+  `outils/generer-og.sh`.
 
 ## [2.1.0] - 2026-12-03
 

@@ -99,6 +99,7 @@ documentée dans `README.docker.md`.
 | Les styles | `site/assets/css/site.css` |
 | Le CV téléchargeable | `outils/cv/cv.html`, puis `sh outils/generer-cv.sh` |
 | Le CV pour CVthèques (ATS, non publié) | `outils/cv/cv-ats.html`, puis `sh outils/generer-cv.sh` |
+| L'image de partage (LinkedIn, Slack) | `outils/og/og-image.html`, puis `sh outils/generer-og.sh` et le `?v=` des balises `og:image` |
 
 Les cartes de projets, les compétences et plusieurs blocs de l'accueil sont
 construits en JavaScript à partir de données déclarées dans `assets/js/` :
