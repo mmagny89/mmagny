@@ -356,10 +356,10 @@ const PROJECTS = [
             { icon:"fa-file-export", color:"text-purple-600", text:"Développement de formulaires métier complexes (Symfony Form) et de fonctionnalités d'import/export multi-formats (CSV, Excel, PDF) via PhpSpreadsheet et DomPDF." },
             { icon:"fa-terminal",    color:"text-purple-600", text:"Mise en place de Console Commands pour l'exécution manuelle ou planifiée des traitements de mise à jour des référentiels." },
             { icon:"fa-chart-bar",   color:"text-purple-600", text:"Intégration de tableaux de bord et visualisations via Chart.js pour l'analyse des données métier." },
-            { icon:"fa-arrows-spin", color:"text-purple-600", text:"Chaîne CI/CD industrialisée, revues de code et tests automatisés ; gestion Agile/Jira avec échanges directs Product Owner." },
+            { icon:"fa-arrows-spin", color:"text-purple-600", text:"Chaîne CI/CD industrialisée, revues de code et tests automatisés ; demandes suivies par tickets Jira avec le Product Owner." },
         ],
         stack:["Symfony","PHP","Doctrine","PhpSpreadsheet","DomPDF","Chart.js","Git"],
-        highlight:"Projet en évolution continue avec livraisons mensuelles, en lien direct avec le Product Owner."
+        highlight:"Projet en évolution continue avec livraisons mensuelles, suivi par tickets Jira avec le Product Owner."
     },
 
     // --- Restauration ---
