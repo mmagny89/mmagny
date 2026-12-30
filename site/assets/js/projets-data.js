@@ -315,7 +315,7 @@ const PROJECTS = [
             { icon:"fa-comments",          color:"text-sky-600", text:"Mise en place d'un système de commentaires natif Drupal avec gestion des droits d'accès et modération, intégré au contexte collaboratif multi-espaces." },
         ],
         stack:["Drupal","PHP","Keycloak","SSO","Drush","GitLab"],
-        highlight:"Automatisation de la création d'espaces, centralisation de la maintenance, forte autonomie des équipes métiers."
+        highlight:"Une vingtaine de sous-sites sur la plateforme : automatisation de la création d'espaces, centralisation de la maintenance, forte autonomie des équipes métiers."
     },
 
     // --- Associatif ---
