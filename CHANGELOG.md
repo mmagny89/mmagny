@@ -34,6 +34,8 @@ refonte visible par le visiteur, et non comme un changement d'API.
   web back-end PHP » (titres, métadonnées, données structurées, `llms.txt`).
 - Image de partage refaite à la charte du site, générée par
   `outils/generer-og.sh`.
+- Positionnement « Développeuse web back-end PHP : Drupal, Symfony, WordPress »
+  mis en tête de l'accueil, des CV et de l'image de partage.
 - « lead dev Drupal » remplace « lead dev Drupal 8+ », sur le site et dans le CV.
 
 ## [2.1.0] - 2026-12-03
