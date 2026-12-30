@@ -192,7 +192,7 @@ const PROJECTS = [
             { icon:"fa-scale-balanced",    color:"text-purple-600", text:"Gestion de règles métier complexes (TVA, frais de port) via le module Rules." },
         ],
         stack:["Drupal Commerce","PHP","OAI-PMH","HTML2PDF","Rules","Drush","Git"],
-        highlight:"Toujours en production 10 ans après sa mise en ligne, refonte ultérieure confiée à la même équipe, avec rôle de référente technique et accompagnement à la montée en compétences."
+        highlight:"En ligne depuis plus de 10 ans, refonte ultérieure confiée à la même équipe, avec rôle de référente technique et accompagnement à la montée en compétences."
     },
 
     // --- Institutions ---
