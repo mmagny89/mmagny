@@ -28,6 +28,8 @@ refonte visible par le visiteur, et non comme un changement d'API.
   toujours sur deux pages.
 - CV PDF : compétences complétées (Doctrine, Gutenberg, API REST, Keycloak,
   DSFR) et intitulé « développeuse web back-end PHP ».
+- CV PDF : versions pratiquées (PHP 8, Drupal 10/11, Symfony 6/7), Docker
+  Compose, et projets personnels avec API Platform et PHPUnit.
 
 ## [2.1.0] - 2026-12-03
 
