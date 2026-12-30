@@ -32,7 +32,7 @@ h1,h2,h3,h4{font-family:var(--f-display);line-height:1.1;letter-spacing:-.015em}
 .chip.php{background:var(--php-soft);border-color:transparent;color:var(--php)}
 .chip.ia{background:var(--ia-soft);border-color:transparent;color:var(--ia)}
 .tags{display:flex;flex-wrap:wrap;gap:3pt}
-ul.pl{list-style:none;padding:0;display:grid;gap:2.6pt}
+ul.pl{list-style:none;padding:0;display:grid;gap:4pt}
 ul.pl li{padding-left:8pt;position:relative;color:var(--muted)}
 ul.pl li::before{content:"";position:absolute;left:0;top:.62em;width:3.4pt;height:3.4pt;border-radius:50%;background:var(--php)}
 ul.pl li b{color:var(--fg);font-weight:600}
@@ -45,8 +45,8 @@ ul.pl.ia li::before{background:var(--ia)}
 .head h1{font:600 12pt/1.2 var(--f-display);letter-spacing:0;color:var(--muted)}
 .head .job{font:800 17.5pt/1.1 var(--f-display);letter-spacing:-.015em;color:var(--php);margin:1.6mm 0 3mm}
 .chip.ok{background:#E3F1E8;border-color:transparent;color:#2F7D4F}
-.glance{display:grid;grid-template-columns:1.15fr 1fr;gap:4mm;padding:0 14mm 5mm}
-.g{border:.6pt solid var(--line);border-radius:3pt;padding:3.4mm 4mm;display:grid;gap:1.9mm;align-content:start}
+.glance{display:grid;grid-template-columns:1fr 1.2fr;gap:5mm;padding:0 14mm 5mm}
+.g{border:.6pt solid var(--line);border-radius:3pt;padding:4mm 4.6mm;display:grid;gap:2.3mm;align-content:start}
 .g.do{background:var(--php-soft);border-color:transparent}
 .g.seek{border-color:var(--php);border-width:.9pt}
 .g h2{font-size:10.6pt;font-weight:700;line-height:1.2}
@@ -54,21 +54,24 @@ ul.pl.ia li::before{background:var(--ia)}
 .g.do p{color:#33385F}
 .g.do .chip{background:#fff}
 .cols{display:grid;grid-template-columns:62mm 1fr;flex:1;min-height:0;border-top:.6pt solid var(--line)}
-.side{background:var(--soft);padding:6mm 6mm 6mm 14mm;display:flex;flex-direction:column;gap:4.4mm;border-right:.6pt solid var(--line)}
-.main{padding:6mm 14mm 6mm 8mm;display:flex;flex-direction:column;gap:3.8mm}
-.sec{display:grid;gap:2.4mm}
+.side{background:var(--soft);padding:7mm 6mm 7mm 14mm;display:flex;flex-direction:column;gap:6mm;border-right:.6pt solid var(--line)}
+.main{padding:7mm 14mm 7mm 9mm;display:flex;flex-direction:column;gap:7.5mm}
+.sec{display:grid;gap:3mm}
+.side .sec{gap:3.6mm}
+.side .tags{gap:4pt}
 .sec>h2{font-size:10.5pt;font-weight:700;display:flex;align-items:center;gap:2mm}
 .sec>h2::after{content:"";flex:1;height:.6pt;background:var(--line)}
-.contact{display:grid;gap:1.6mm;font-size:8.2pt}
+.contact{display:grid;gap:2mm;font-size:8.2pt}
 .contact span{display:block;font:500 6.2pt/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.6mm}
-.sk{display:grid;gap:1.4mm}
+.sk{display:grid;gap:2.2mm}
 .sk p{color:var(--muted);font-size:8.2pt;line-height:1.35}
-.job-block{display:grid;gap:1.6mm}
+.job-block{display:grid;gap:2mm}
+.job-block+.job-block{margin-top:3mm}
 .job-block .top{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
 .job-block h3{font-size:9.6pt}
 .job-block .when{font:500 7pt/1 var(--f-mono);color:var(--php);white-space:nowrap}
 .job-block .org{font:500 7.2pt/1.2 var(--f-mono);color:var(--muted)}
-.edu{display:grid;grid-template-columns:20mm 1fr;gap:.6mm 3mm;padding-block:.9mm;border-top:.6pt solid var(--line)}
+.edu{display:grid;grid-template-columns:20mm 1fr;gap:.6mm 3mm;padding-block:1.6mm;border-top:.6pt solid var(--line)}
 .edu .y{font:500 6.8pt/1.5 var(--f-mono);color:var(--muted)}
 .edu b{font-weight:600}
 .edu p{color:var(--muted);font-size:7.7pt}
@@ -81,11 +84,11 @@ ul.pl.ia li::before{background:var(--ia)}
 .p2head{padding:12mm 14mm 5mm;display:flex;justify-content:space-between;align-items:baseline}
 .p2head h2{font-size:15pt;font-weight:800}
 .p2head .note{font:500 7pt/1 var(--f-mono);color:var(--muted)}
-.grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:5mm;padding:0 14mm;flex:1;min-height:0}
-.grid ul.pl{font-size:9pt;gap:3.4pt}
+.grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:6mm;padding:0 14mm;flex:1;min-height:0}
+.grid ul.pl{font-size:9pt;gap:5pt;align-content:start}
 .grid .res{font-size:8.4pt}
 .grid .card h3{font-size:10.4pt}
-.card{border:.6pt solid var(--line);border-radius:3pt;padding:4.2mm 4.6mm;display:grid;gap:2.2mm;align-content:space-between;grid-template-rows:auto auto auto 1fr auto;min-width:0}
+.card{border:.6pt solid var(--line);border-radius:3pt;padding:5mm 5.4mm;display:grid;gap:2.6mm;align-content:space-between;grid-template-rows:auto auto auto 1fr auto;min-width:0}
 .card h3{font-size:9.6pt}
 .card .role{font:500 6.8pt/1.35 var(--f-mono);color:var(--php)}
 .card.ia{background:var(--ia-soft);border-color:transparent}
@@ -124,7 +127,6 @@ ul.pl.ia li::before{background:var(--ia)}
     <div class="g do">
       <span class="label">Ce que je fais</span>
       <h2>Du back-end PHP pour des sites et des applications qui durent</h2>
-      <div class="tags"><span class="chip php">PHP</span><span class="chip php">Drupal 8+</span><span class="chip php">Symfony</span><span class="chip">WordPress</span><span class="chip">Docker</span><span class="chip">CI/CD</span><span class="chip ia">Claude Code</span></div>
       <p>Institutions, universités, musées : usines à sites, modules sur-mesure, migrations, montées de version, intégration d’API.</p>
     </div>
     <div class="g seek">
@@ -182,21 +184,21 @@ ul.pl.ia li::before{background:var(--ia)}
           <p class="org">Agence Net.Com, 100+ projets livrés en 15 ans</p>
           <ul class="pl">
             <li><b>De nombreux sites institutionnels Drupal</b> livrés et maintenus : modules et thèmes sur-mesure, usines à sites</li>
-            <li><b>Symfony et WordPress</b> : applications sur-mesure, reprise de projets existants, Elementor, Genesis, extranets métier, API</li>
-            <li><b>Relectures techniques</b> des cahiers fonctionnels (faisabilité, coût réel) et recettes avant livraison (performance, accessibilité, sécurité)</li>
-            <li><b>Transmission</b> : accompagnement des nouvelles recrues, revues de code, pilote de la démarche RSE de l’agence</li>
-            <li><b>Industrialisation</b> du démarrage de projets : socle Docker, conventions communes à Symfony, Drupal et WordPress, agents Claude Code</li>
+            <li><b>Symfony et WordPress</b> : applications sur-mesure, extranets métier, reprise de projets</li>
+            <li><b>Relectures techniques</b> des cahiers fonctionnels (faisabilité, coût), recettes avant livraison</li>
+            <li><b>Transmission</b> : accompagnement des nouvelles recrues, revues de code, pilote RSE</li>
+            <li><b>Industrialisation</b> des démarrages : socle Docker, conventions, agents Claude Code</li>
           </ul>
         </div>
-        <div class="job-block" style="margin-top:2mm">
+        <div class="job-block">
           <div class="top"><h3>Développeuse full-stack</h3><span class="when">2011 à 2017</span></div>
           <p class="org">Agence Net.Com</p>
           <ul class="pl">
             <li>Joomla, WordPress, Drupal 7, CodeIgniter : sites vitrines, boutiques, applications métier</li>
-            <li>Intégration de maquettes, support et maintenance, recueil des besoins, cadrage et suivi de projets, formation des clients</li>
+            <li>Maquettes, maintenance, cadrage et suivi de projets, formation des clients</li>
           </ul>
         </div>
-        <div class="job-block" style="margin-top:2mm">
+        <div class="job-block">
           <div class="top"><h3>Stages</h3><span class="when">2009 à 2011</span></div>
           <ul class="pl">
             <li><b>Éveil’O’Goût, Dijon (2011)</b> : premier site Joomla de bout en bout, refonte sous WordPress</li>
@@ -241,21 +243,20 @@ ul.pl.ia li::before{background:var(--ia)}
       <h3>Union sociale pour l’habitat, espaces collaboratifs</h3>
       <p class="role">Référente technique · Développeuse principale</p>
       <ul class="pl">
-        <li>Moteur d’usine à sites : création d’espaces métiers configurables (fonctionnalités, droits, identité visuelle)</li>
+        <li>Espaces métiers configurables : fonctionnalités, droits, identité visuelle</li>
         <li>Authentification unique (SSO) avec gestion des rôles et des permissions</li>
         <li>Commentaires avec droits d’accès et modération</li>
       </ul>
-      <p class="res">Une vingtaine de sous-sites, création d’espaces automatisée, maintenance centralisée, équipes métiers autonomes</p>
+      <p class="res">Une vingtaine de sous-sites, création automatisée, équipes métiers autonomes</p>
     </article>
     <article class="card">
       <span class="label">Drupal Commerce</span>
       <h3>MNHN, publications scientifiques</h3>
       <p class="role">Référente technique · Développeuse principale</p>
       <ul class="pl">
-        <li>Plateforme e-commerce et éditoriale : catalogue, stocks, règles de vente</li>
+        <li>E-commerce éditorial : catalogue, stocks, règles de vente, TVA et frais de port</li>
         <li>Flux OAI-PMH pour alimenter et synchroniser le catalogue</li>
         <li>PDF à la volée (HTML2PDF) et Print on Demand avec couvertures personnalisées</li>
-        <li>Règles métier (TVA, frais de port) via le module Rules</li>
       </ul>
       <p class="res">En ligne depuis plus de 10 ans, refonte confiée à la même équipe</p>
     </article>
@@ -264,7 +265,7 @@ ul.pl.ia li::before{background:var(--ia)}
       <h3>Charot, site vitrine et extranet métier</h3>
       <p class="role">Développeuse principale</p>
       <ul class="pl">
-        <li>Refonte du site sur Genesis : thème enfant, hooks et filtres, thème parent intact</li>
+        <li>Refonte du site sur Genesis avec un thème enfant</li>
         <li>Extranet d’aide à la décision sur mesure, entités complexes avec Pods</li>
         <li>Moteur de recommandation produit à base de questionnaires Gravity Forms</li>
         <li>Imports et synchronisation quotidienne des données</li>
@@ -276,7 +277,7 @@ ul.pl.ia li::before{background:var(--ia)}
       <h3>Quartiers Plus, outil métier</h3>
       <p class="role">Développeuse · Interlocutrice technique</p>
       <ul class="pl">
-        <li>Plateforme de gestion et d’analyse de données du parc immobilier social, architecture modulaire, Doctrine</li>
+        <li>Gestion et analyse de données du parc immobilier social, Doctrine</li>
         <li>Formulaires complexes, import / export CSV, Excel, PDF (PhpSpreadsheet, DomPDF)</li>
         <li>Commandes console, tableaux de bord Chart.js</li>
         <li>CI/CD, revues de code, tests automatisés, suivi par tickets Jira avec le Product Owner</li>
@@ -289,10 +290,10 @@ ul.pl.ia li::before{background:var(--ia)}
       <p class="role">Claude Code au quotidien</p>
       <ul class="pl ia">
         <li>Je cadre, Claude dégrossit, je relis ligne à ligne, la CI tranche</li>
-        <li>Mes propres agents, règles et skills pour démarrer un projet Symfony, Drupal ou WordPress selon mes conventions</li>
-        <li>Le métier, l’arbitrage et la responsabilité de ce qui part en ligne restent de mon côté</li>
+        <li>Mes propres agents, règles et skills pour démarrer un projet selon mes conventions</li>
+        <li>Le métier, l’arbitrage et la responsabilité restent de mon côté</li>
       </ul>
-      <p class="res">Deux générations successives donnent la même arborescence, les mêmes noms, les mêmes ports</p>
+      <p class="res">Des projets démarrés sur un socle identique à chaque fois</p>
     </article>
   </div>
 
